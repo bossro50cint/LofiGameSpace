@@ -1,7 +1,8 @@
 .gradle/
 .idea/
-.cg/
-.androidide/
+.kotlin/
 build/
+signing/
+results/
 local.properties
 *.apk

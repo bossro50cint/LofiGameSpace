@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Title"
+            android:text="@string/tile_settings" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchAutoSidebar"
+            style="@style/Widget.LofiGameSpace.Switch"
+            android:text="@string/auto_sidebar" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchRight"
+            style="@style/Widget.LofiGameSpace.Switch"
+            android:text="@string/sidebar_right" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchAnimations"
+            style="@style/Widget.LofiGameSpace.Switch"
+            android:text="@string/animations" />
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Section"
+            android:text="@string/handle_size" />
+
+        <SeekBar
+            android:id="@+id/handleSizeBar"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:max="36" />
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Section"
+            android:text="@string/handle_opacity" />
+
+        <SeekBar
+            android:id="@+id/handleOpacityBar"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:max="70" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnQuickApps"
+            style="@style/Widget.LofiGameSpace.Button.Wide"
+            android:text="@string/quick_apps" />
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Section"
+            android:text="@string/language" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnArabic"
+            style="@style/Widget.LofiGameSpace.Button.Wide"
+            android:text="العربية" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEnglish"
+            style="@style/Widget.LofiGameSpace.Button.Wide"
+            android:text="English" />
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Section"
+            android:text="@string/permissions" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOverlayPermission"
+            style="@style/Widget.LofiGameSpace.Button.Wide"
+            android:text="@string/permission_overlay" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDndPermission"
+            style="@style/Widget.LofiGameSpace.Button.Wide"
+            android:text="@string/permission_dnd" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBrightnessPermission"
+            style="@style/Widget.LofiGameSpace.Button.Wide"
+            android:text="@string/permission_brightness" />
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Note"
+            android:text="@string/limitations" />
+    </LinearLayout>
+</ScrollView>

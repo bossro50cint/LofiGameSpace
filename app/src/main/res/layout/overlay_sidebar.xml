@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sidebarPanel"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_panel">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/app_name"
+                android:textColor="@color/neon_red"
+                android:textStyle="bold|italic" />
+
+            <TextView
+                android:id="@+id/btnClosePanel"
+                style="@style/Widget.LofiGameSpace.Key"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="@string/close"
+                android:text="✕" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/sidebarStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout style="@style/Widget.LofiGameSpace.Row">
+            <TextView android:id="@+id/btnCalculator" style="@style/Widget.LofiGameSpace.Action" android:text="@string/calculator" />
+            <TextView android:id="@+id/btnNotes" style="@style/Widget.LofiGameSpace.Action" android:text="@string/notes" />
+            <TextView android:id="@+id/btnBrowser" style="@style/Widget.LofiGameSpace.Action" android:text="@string/browser" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Widget.LofiGameSpace.Row">
+            <TextView android:id="@+id/btnScreenshot" style="@style/Widget.LofiGameSpace.Action" android:text="@string/screenshot" />
+            <TextView android:id="@+id/btnRecord" style="@style/Widget.LofiGameSpace.Action" />
+            <TextView android:id="@+id/btnDnd" style="@style/Widget.LofiGameSpace.Action" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Note"
+            android:text="@string/brightness" />
+
+        <SeekBar
+            android:id="@+id/sidebarBrightness"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:max="100" />
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Note"
+            android:text="@string/media_volume" />
+
+        <SeekBar
+            android:id="@+id/sidebarVolume"
+            android:layout_width="match_parent"
+            android:layout_height="36dp" />
+
+        <TextView
+            style="@style/Widget.LofiGameSpace.Note"
+            android:text="@string/quick_apps" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/quickApps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </HorizontalScrollView>
+
+        <LinearLayout style="@style/Widget.LofiGameSpace.Row">
+            <TextView android:id="@+id/btnEditApps" style="@style/Widget.LofiGameSpace.Action" android:text="@string/edit_apps" />
+            <TextView android:id="@+id/btnOpenHub" style="@style/Widget.LofiGameSpace.Action" android:text="@string/open_hub" />
+            <TextView android:id="@+id/btnStopSidebar" style="@style/Widget.LofiGameSpace.Action" android:text="@string/stop" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

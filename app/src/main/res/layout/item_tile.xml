@@ -30,10 +30,11 @@
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/tileStage"
+            android:id="@+id/tileSubtitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
+            android:gravity="center"
             android:textColor="@color/text_secondary"
             android:textSize="11sp" />
     </LinearLayout>

@@ -16,8 +16,8 @@ object UiAnimations {
             child.animate()
                 .alpha(1f)
                 .translationY(0f)
-                .setStartDelay(i * 60L)
-                .setDuration(300L)
+                .setStartDelay(i * 40L)
+                .setDuration(250L)
                 .setInterpolator(DecelerateInterpolator())
                 .start()
         }

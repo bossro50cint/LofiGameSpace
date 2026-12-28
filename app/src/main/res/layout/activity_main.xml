@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainScroll"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/black_bg"
@@ -90,55 +91,62 @@
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- ألعابي -->
-        <TextView
-            style="@style/TextAppearance.LofiGameSpace.Section"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/my_games" />
-
-        <com.google.android.material.card.MaterialCardView
-            style="@style/Widget.LofiGameSpace.Card"
+        <!-- لُعبت مؤخرًا -->
+        <LinearLayout
+            android:id="@+id/recentSection"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
 
-            <LinearLayout
+            <TextView
+                style="@style/Widget.LofiGameSpace.Section"
+                android:text="@string/recent_games" />
+
+            <HorizontalScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:gravity="center_horizontal"
-                android:orientation="vertical"
-                android:padding="24dp">
+                android:scrollbars="none">
 
-                <ImageView
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:importantForAccessibility="no"
-                    android:src="@drawable/ic_gamepad" />
-
-                <TextView
+                <LinearLayout
+                    android:id="@+id/recentRow"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:gravity="center"
-                    android:text="@string/no_games"
-                    android:textColor="@color/text_secondary" />
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+        </LinearLayout>
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/addGameButton"
-                    style="@style/Widget.LofiGameSpace.Button"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:text="@string/add_game"
-                    app:icon="@drawable/ic_add" />
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- أقسام التطبيق: عمودان بالطول وأربعة بالعرض -->
+        <!-- ألعابي -->
         <TextView
-            style="@style/TextAppearance.LofiGameSpace.Section"
+            style="@style/Widget.LofiGameSpace.Section"
+            android:text="@string/my_games" />
+
+        <TextView
+            android:id="@+id/gamesHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <GridLayout
+            android:id="@+id/gamesGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="@integer/game_columns" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/addGameButton"
+            style="@style/Widget.LofiGameSpace.Button"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:text="@string/add_game"
+            app:icon="@drawable/ic_add" />
+
+        <!-- أقسام التطبيق -->
+        <TextView
+            style="@style/Widget.LofiGameSpace.Section"
             android:text="@string/control_center" />
 
         <GridLayout

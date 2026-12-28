@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sidebarHandle"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_handle"
+    android:clickable="true"
+    android:contentDescription="@string/tile_sidebar"
+    android:padding="10dp"
+    android:src="@drawable/ic_gamepad" />

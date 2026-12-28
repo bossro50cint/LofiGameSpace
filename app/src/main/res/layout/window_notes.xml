@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EditText xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/notesField"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@null"
+    android:gravity="top|start"
+    android:hint="@string/notes_hint"
+    android:importantForAutofill="no"
+    android:inputType="textMultiLine|textCapSentences"
+    android:padding="10dp"
+    android:textColor="@color/text_primary"
+    android:textColorHint="@color/text_secondary" />

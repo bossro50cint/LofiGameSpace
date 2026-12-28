@@ -1,42 +1,71 @@
 package com.lofi.gamespace
 
-import android.os.BatteryManager
+import android.Manifest
+import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
+import android.provider.Settings
 import android.view.View
 import android.view.ViewGroup
-import android.widget.GridLayout
 import android.widget.TextView
-import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.lofi.gamespace.overlay.FloatingWindowManager
+import com.lofi.gamespace.overlay.OverlayService
 import com.lofi.gamespace.ui.DashboardTiles
+import com.lofi.gamespace.ui.GameCards
+import com.lofi.gamespace.ui.Tile
 import com.lofi.gamespace.ui.UiAnimations
+import com.lofi.gamespace.ui.toast
+import java.util.concurrent.Executors
 
 /** الشاشة الرئيسية للتطبيق */
 class MainActivity : AppCompatActivity() {
 
+    private lateinit var games: GameManager
+    private lateinit var settings: SettingsManager
+    private lateinit var tools: GamingToolsManager
+    private lateinit var monitor: PerformanceMonitor
+    private val background = Executors.newSingleThreadExecutor()
+    private var sidebarRequested = false
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
+        games = GameManager(this)
+        settings = SettingsManager(this)
+        tools = GamingToolsManager(this)
+        monitor = PerformanceMonitor(this)
 
-        setupLanguageButton()
-        setupAddGameButton()
-        DashboardTiles.fill(findViewById<GridLayout>(R.id.tilesGrid)) { stage ->
-            showComingSoon(stage)
+        findViewById<View>(R.id.languageButton).setOnClickListener { switchLanguage() }
+        findViewById<View>(R.id.addGameButton).setOnClickListener {
+            AppPickerActivity.start(this, AppPickerActivity.MODE_GAMES)
         }
 
         // الحركة تظهر عند أول فتح فقط، وليس عند تدوير الشاشة
-        if (savedInstanceState == null) {
+        if (savedInstanceState == null && settings.animations) {
             UiAnimations.playEntrance(findViewById<ViewGroup>(R.id.content))
         }
     }
 
     override fun onResume() {
         super.onResume()
-        // نحدّث المعلومات كلما رجع المستخدم للتطبيق (بدون خدمة في الخلفية)
+        // انتهت جلسة اللعب: نعيد إعدادات الهاتف كما كانت
+        tools.restore(settings)
         showDeviceInfo()
+        showTiles()
+        loadGames()
+
+        // رجع المستخدم من صفحة الإذن
+        if (sidebarRequested && Settings.canDrawOverlays(this)) startSidebar()
+        sidebarRequested = false
+    }
+
+    override fun onDestroy() {
+        background.shutdown()
+        super.onDestroy()
     }
 
     private fun showDeviceInfo() {
@@ -44,29 +73,133 @@ class MainActivity : AppCompatActivity() {
             getString(R.string.device_name, Build.MANUFACTURER, Build.MODEL)
         findViewById<TextView>(R.id.androidVersion).text =
             getString(R.string.android_version, Build.VERSION.RELEASE)
-
-        val batteryManager = getSystemService(BATTERY_SERVICE) as BatteryManager
-        val level = batteryManager.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY)
+        val percent = monitor.battery().percent
         findViewById<TextView>(R.id.batteryLevel).text =
-            if (level in 0..100) getString(R.string.battery_level, level)
+            if (percent != null) getString(R.string.battery_level, percent)
             else getString(R.string.battery_unknown)
     }
 
-    private fun setupLanguageButton() {
-        findViewById<View>(R.id.languageButton).setOnClickListener {
-            val current = resources.configuration.locales[0].language
-            val next = if (current == "ar") "en" else "ar"
-            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(next))
+    private fun showTiles() {
+        val running = OverlayService.instance != null
+        DashboardTiles.fill(
+            findViewById(R.id.tilesGrid),
+            listOf(
+                Tile(R.drawable.ic_speed, R.string.tile_performance, R.string.tile_performance_sub) {
+                    PerformanceActivity.start(this)
+                },
+                Tile(R.drawable.ic_tools, R.string.tile_toolbox, R.string.tile_toolbox_sub) {
+                    ToolboxActivity.start(this)
+                },
+                Tile(R.drawable.ic_sidebar, R.string.tile_sidebar, if (running) R.string.on else R.string.off) {
+                    toggleSidebar()
+                },
+                Tile(R.drawable.ic_settings, R.string.tile_settings, R.string.tile_settings_sub) {
+                    SettingsActivity.start(this)
+                }
+            )
+        )
+    }
+
+    private fun loadGames() {
+        background.execute {
+            val library = games.loadLibrary()
+            runOnUiThread {
+                if (isDestroyed) return@runOnUiThread
+                GameCards.fillGrid(findViewById(R.id.gamesGrid), library.games, ::play, ::showGameMenu)
+                GameCards.fillRow(findViewById(R.id.recentRow), library.recent, ::play, ::showGameMenu)
+                findViewById<View>(R.id.recentSection).visibility =
+                    if (library.recent.isEmpty()) View.GONE else View.VISIBLE
+                findViewById<TextView>(R.id.gamesHint)
+                    .setText(if (library.games.isEmpty()) R.string.no_games else R.string.games_hint)
+            }
         }
     }
 
-    private fun setupAddGameButton() {
-        findViewById<View>(R.id.addGameButton).setOnClickListener {
-            showComingSoon(2)
+    private fun play(game: InstalledApp) {
+        tools.applyProfile(settings.gameProfile(game.packageName) ?: settings.defaultProfile, settings)
+        if (settings.autoSidebar && Settings.canDrawOverlays(this)) OverlayService.start(this)
+        if (!games.launch(game.packageName)) {
+            tools.restore(settings)
+            toast(R.string.launch_failed)
         }
     }
 
-    private fun showComingSoon(stage: Int) {
-        Toast.makeText(this, getString(R.string.coming_in_stage, stage), Toast.LENGTH_SHORT).show()
+    private fun showGameMenu(game: InstalledApp) {
+        val options = arrayOf(
+            getString(R.string.play),
+            getString(R.string.open_in_window),
+            getString(R.string.game_profile),
+            getString(R.string.remove_game)
+        )
+        MaterialAlertDialogBuilder(this)
+            .setTitle(game.label)
+            .setItems(options) { _, which ->
+                when (which) {
+                    0 -> play(game)
+                    1 -> openInWindow(game)
+                    2 -> chooseProfile(game)
+                    else -> {
+                        games.remove(game.packageName)
+                        loadGames()
+                    }
+                }
+            }
+            .show()
+    }
+
+    private fun openInWindow(game: InstalledApp) {
+        val windows = FloatingWindowManager(this)
+        if (!windows.supportsFreeform()) toast(R.string.no_freeform)
+        if (!windows.launchExternalApp(game.packageName)) toast(R.string.launch_failed)
+    }
+
+    private fun chooseProfile(game: InstalledApp) {
+        val profiles = GamingProfile.values()
+        val names = arrayOf(getString(R.string.profile_default)) + profiles.map { getString(it.title) }
+        val current = settings.gameProfile(game.packageName)
+        MaterialAlertDialogBuilder(this)
+            .setTitle(R.string.game_profile)
+            .setSingleChoiceItems(names, if (current == null) 0 else current.ordinal + 1) { dialog, which ->
+                settings.setGameProfile(game.packageName, profiles.getOrNull(which - 1))
+                dialog.dismiss()
+            }
+            .show()
+    }
+
+    private fun toggleSidebar() {
+        if (OverlayService.instance != null) {
+            OverlayService.stop(this)
+            findViewById<View>(R.id.tilesGrid).postDelayed({ showTiles() }, 300L)
+            return
+        }
+        if (!Settings.canDrawOverlays(this)) {
+            MaterialAlertDialogBuilder(this)
+                .setTitle(R.string.permission_needed)
+                .setMessage(R.string.overlay_explanation)
+                .setPositiveButton(R.string.open_settings) { _, _ ->
+                    sidebarRequested = true
+                    tools.openSettings(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, forThisApp = true)
+                }
+                .setNegativeButton(android.R.string.cancel, null)
+                .show()
+            return
+        }
+        startSidebar()
+    }
+
+    private fun startSidebar() {
+        if (Build.VERSION.SDK_INT >= 33 &&
+            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) {
+            requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
+        }
+        OverlayService.start(this)
+        findViewById<View>(R.id.tilesGrid).postDelayed({ showTiles() }, 500L)
+    }
+
+    private fun switchLanguage() {
+        val current = resources.configuration.locales[0].language
+        val next = if (current == "ar") "en" else "ar"
+        AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(next))
     }
 }
