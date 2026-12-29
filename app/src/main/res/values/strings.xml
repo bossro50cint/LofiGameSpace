@@ -107,11 +107,11 @@
     <string name="profile_default">Use default</string>
     <string name="profile_line">%1$s\n%2$s</string>
     <string name="profile_performance">Performance</string>
-    <string name="profile_performance_desc">Silences notifications, brightness 85%%, screen stays on</string>
+    <string name="profile_performance_desc" formatted="false">Silences notifications, brightness 85%, screen stays on</string>
     <string name="profile_balanced">Balanced</string>
     <string name="profile_balanced_desc">Keeps your settings, screen stays on</string>
     <string name="profile_saver">Battery Saver</string>
-    <string name="profile_saver_desc">Brightness 35%%, slower updates</string>
+    <string name="profile_saver_desc" formatted="false">Brightness 35%, slower updates</string>
     <string name="profile_note">Profiles do not change CPU or GPU speed. Silence and brightness need their permissions, and are restored when you return here.</string>
 
     <string name="auto_sidebar">Show sidebar when a game starts</string>

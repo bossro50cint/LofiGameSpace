@@ -133,9 +133,11 @@ class SmokeTest {
         shot("11-browser")
         find(By.res(pkg, "windowClose")).click()
 
-        // الوضع العرضي
+        // الوضع العرضي (الشاشة الرئيسية للمحاكي لا تدور، لذلك نفتح التطبيق أولًا)
+        openHome()
         device.setOrientationLeft()
         Thread.sleep(2000L)
+        assertTrue("screen did not rotate", device.displayWidth > device.displayHeight)
         openPanel()
         shot("12-sidebar-landscape")
         find(By.res(pkg, "btnClosePanel")).click()
@@ -172,6 +174,14 @@ class SmokeTest {
             device.setOrientationLeft()
             Thread.sleep(2000L)
             shot("14-arabic-landscape")
+            device.setOrientationNatural()
+            Thread.sleep(1500L)
+            com.lofi.gamespace.overlay.OverlayService.start(context)
+            openPanel()
+            shot("15-arabic-sidebar")
+            find(By.res(pkg, "btnCalculator")).click()
+            find(By.res(pkg, "calcDisplay"))
+            shot("16-arabic-calculator")
         } finally {
             shell("cmd locale set-app-locales $pkg --locales en")
         }

@@ -106,11 +106,11 @@
     <string name="profile_default">استخدم الافتراضي</string>
     <string name="profile_line">%1$s\n%2$s</string>
     <string name="profile_performance">الأداء</string>
-    <string name="profile_performance_desc">يُسكت الإشعارات، سطوع 85%%، الشاشة تبقى مضاءة</string>
+    <string name="profile_performance_desc" formatted="false">يُسكت الإشعارات، سطوع 85%، الشاشة تبقى مضاءة</string>
     <string name="profile_balanced">متوازن</string>
     <string name="profile_balanced_desc">يبقي إعداداتك، الشاشة تبقى مضاءة</string>
     <string name="profile_saver">توفير البطارية</string>
-    <string name="profile_saver_desc">سطوع 35%%، تحديث أبطأ للمعلومات</string>
+    <string name="profile_saver_desc" formatted="false">سطوع 35%، تحديث أبطأ للمعلومات</string>
     <string name="profile_note">الملفات لا تغيّر سرعة المعالج أو كرت الشاشة. الصامت والسطوع يحتاجان إذنهما، ويعودان كما كانا عند رجوعك إلى هنا.</string>
 
     <string name="auto_sidebar">إظهار الشريط عند تشغيل لعبة</string>

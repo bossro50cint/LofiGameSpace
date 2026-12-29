@@ -63,7 +63,7 @@ class PerformanceMonitor(context: Context) {
     fun cpuFrequencies(): List<Int> = (0 until cpuCores).mapNotNull { core ->
         try {
             val file = File("/sys/devices/system/cpu/cpu$core/cpufreq/scaling_cur_freq")
-            file.readText().trim().toIntOrNull()?.div(1000)
+            file.readText().trim().toIntOrNull()?.div(1000)?.takeIf { it > 0 }
         } catch (e: IOException) {
             null
         } catch (e: SecurityException) {
