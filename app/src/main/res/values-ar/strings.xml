@@ -100,7 +100,7 @@
     <string name="thermal_normal">عادية</string>
     <string name="thermal_warm">دافئ</string>
     <string name="thermal_hot">ساخن</string>
-    <string name="fps_note">أندرويد لا يسمح للتطبيق بقراءة FPS لعبة أخرى أو نسبة استخدام المعالج بدون روت، لذلك لا نعرضهما.</string>
+    <string name="fps_note">عداد FPS موجود في الشريط الجانبي ويحتاج Shizuku. لا نعرض نسبة استخدام المعالج لتطبيقات أخرى.</string>
 
     <string name="default_profile">ملف اللعب الافتراضي</string>
     <string name="profile_default">استخدم الافتراضي</string>
@@ -123,5 +123,47 @@
     <string name="permission_overlay">الظهور فوق التطبيقات</string>
     <string name="permission_dnd">الوصول إلى عدم الإزعاج</string>
     <string name="permission_brightness">تعديل إعدادات النظام</string>
-    <string name="limitations">أندرويد لا يسمح بوضع تطبيقات أخرى داخل نوافذنا. الحاسبة والملاحظات والمتصفح مدمجة، وباقي التطبيقات تفتح في نافذة فقط إذا كان هاتفك يدعم ذلك.</string>
+    <string name="limitations">أندرويد لا يسمح بوضع تطبيقات أخرى داخل نوافذنا. الحاسبة والملاحظات والمتصفح مدمجة، وفتح التطبيقات الأخرى في نافذة يعتمد على هاتفك.</string>
+
+    <string name="boost_button">⚡ التسريع وأدوات إضافية</string>
+    <string name="boost_title">التسريع (Shizuku)</string>
+    <string name="shizuku_not_installed">تطبيق Shizuku غير مثبت. هو تطبيق مجاني يفتح هذه الأدوات بدون روت ولا كمبيوتر.</string>
+    <string name="shizuku_not_running">تطبيق Shizuku مثبت لكنه لا يعمل.</string>
+    <string name="shizuku_needs_permission">تطبيق Shizuku يعمل. اسمح لـ LOFI GAME SPACE باستخدامه.</string>
+    <string name="shizuku_ready">Shizuku متصل ✓</string>
+    <string name="shizuku_get">تثبيت Shizuku</string>
+    <string name="shizuku_open">فتح Shizuku</string>
+    <string name="shizuku_allow">السماح</string>
+    <string name="shizuku_steps">1. ثبّت Shizuku من Google Play.\n2. الإعدادات ← حول الهاتف ← اضغط «رقم الإصدار» 7 مرات.\n3. اتصل بأي شبكة Wi-Fi.\n4. في Shizuku اضغط «Pairing» تحت «Start via Wireless debugging».\n5. في خيارات المطور فعّل «تصحيح الأخطاء اللاسلكي»، ثم «إقران الجهاز برمز»، واكتب الرمز في إشعار Shizuku.\n6. ارجع إلى Shizuku واضغط «Start».\n\nبعد كل إعادة تشغيل للهاتف: فعّل التصحيح اللاسلكي واضغط «Start» من جديد.</string>
+    <string name="floating_button">الزر العائم</string>
+    <string name="overlay_allowed">الظهور فوق التطبيقات: مسموح ✓</string>
+    <string name="overlay_not_allowed">الظهور فوق التطبيقات: غير مسموح بعد</string>
+    <string name="grant_permissions">منح كل الأذونات</string>
+    <string name="grant_done">مُنحت الأذونات</string>
+    <string name="action_failed">لم ينجح. تأكد أن Shizuku يعمل.</string>
+    <string name="performance_tools">الأداء</string>
+    <string name="free_memory">تفريغ الرام</string>
+    <string name="freed_memory">تحرر حوالي %1$d MB</string>
+    <string name="memory_cleared">أُغلقت تطبيقات الخلفية</string>
+    <string name="lock_refresh_rate">محاولة تثبيت الشاشة على %1$d Hz</string>
+    <string name="boost_help">لتسريع لعبة: اضغط عليها مطولًا ثم «تسريع اللعبة». عداد FPS تجده في الشريط الجانبي.\nهذه الأدوات لا ترفع سرعة المعالج. تقليل الدقة يخفف العمل على الهاتف، والنتيجة تختلف من لعبة لأخرى.</string>
+    <string name="app_windows">نوافذ التطبيقات</string>
+    <string name="try_windows">تجربة فتح التطبيقات في نوافذ (تجريبي)</string>
+    <string name="windows_note">بعد التفعيل أعد تشغيل الهاتف ثم شغّل Shizuku من جديد. قد لا يعمل على كل الهواتف.</string>
+    <string name="windows_restart">تم الحفظ. أعد تشغيل الهاتف ليسري.</string>
+    <string name="go_note">أندرويد يعطّل نوافذ التطبيقات على هذا الهاتف (Android Go قليل الذاكرة)، لذلك تُفتح التطبيقات الأخرى بملء الشاشة.</string>
+    <string name="reset_boosts">إلغاء كل التغييرات</string>
+    <string name="reset_done">عاد كل شيء كما كان</string>
+    <string name="need_shizuku">هذه الميزة تحتاج Shizuku</string>
+    <string name="shizuku_lost">توقف Shizuku</string>
+    <string name="fps_show">إظهار FPS</string>
+    <string name="fps_hide">إخفاء FPS</string>
+    <string name="game_boost">تسريع اللعبة</string>
+    <string name="boost_off">متوقف (الدقة الكاملة)</string>
+    <string name="boost_medium" formatted="false">متوسط: دقة 70%</string>
+    <string name="boost_strong" formatted="false">قوي: دقة 50%</string>
+    <string name="boost_applied">تم الحفظ. شغّل اللعبة من جديد.</string>
+    <string name="boost_not_game">هذا التطبيق لا يعرّف نفسه كلعبة، لذلك لن يسرّعه أندرويد</string>
+    <string name="use_shizuku">استخدم Shizuku</string>
+    <string name="overlay_explanation_go">الشريط الجانبي يحتاج إذن «الظهور فوق التطبيقات». على Android Go تكون صفحة الإذن غير متاحة أحيانًا، وعندها يمنحه Shizuku.</string>
 </resources>

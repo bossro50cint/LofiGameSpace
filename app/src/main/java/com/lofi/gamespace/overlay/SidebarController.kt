@@ -14,12 +14,16 @@ import android.widget.LinearLayout
 import android.widget.SeekBar
 import android.widget.TextView
 import com.lofi.gamespace.AppPickerActivity
+import com.lofi.gamespace.BoostActivity
 import com.lofi.gamespace.GamingToolsManager
 import com.lofi.gamespace.PerformanceMonitor
 import com.lofi.gamespace.R
 import com.lofi.gamespace.SettingsManager
 import com.lofi.gamespace.capture.CaptureRequestActivity
 import com.lofi.gamespace.capture.CaptureService
+import com.lofi.gamespace.shell.Booster
+import com.lofi.gamespace.shell.ShizukuShell
+import com.lofi.gamespace.shell.ShizukuState
 import com.lofi.gamespace.ui.onSeek
 import com.lofi.gamespace.ui.toast
 
@@ -27,6 +31,7 @@ import com.lofi.gamespace.ui.toast
 class SidebarController(
     private val context: Context,
     private val windows: FloatingWindowManager,
+    private val service: OverlayService,
     private val onStopRequested: () -> Unit
 ) {
     private val windowManager = context.getSystemService(Context.WINDOW_SERVICE) as WindowManager
@@ -206,6 +211,22 @@ class SidebarController(
         volume.progress = tools.volume()
         volume.onSeek { tools.setVolume(it) }
 
+        val fps = view.findViewById<TextView>(R.id.btnFps)
+        fps.setText(if (service.isFpsShown) R.string.fps_hide else R.string.fps_show)
+        fps.setOnClickListener {
+            closePanel()
+            if (service.isFpsShown || ShizukuShell.state(context) == ShizukuState.READY) service.toggleFps()
+            else needShizuku()
+        }
+        click(R.id.btnFreeRam) {
+            closePanel()
+            if (ShizukuShell.state(context) == ShizukuState.READY) {
+                Booster(context).freeMemory { ok ->
+                    context.toast(if (ok) R.string.memory_cleared else R.string.action_failed)
+                }
+            } else needShizuku()
+        }
+
         fillQuickApps(view.findViewById(R.id.quickApps))
         click(R.id.btnEditApps) {
             closePanel()
@@ -217,6 +238,11 @@ class SidebarController(
             if (intent != null) context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         }
         click(R.id.btnStopSidebar) { onStopRequested() }
+    }
+
+    private fun needShizuku() {
+        context.toast(R.string.need_shizuku)
+        BoostActivity.start(context)
     }
 
     private fun fillQuickApps(row: LinearLayout) {

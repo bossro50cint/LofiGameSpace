@@ -91,6 +91,11 @@
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/boostButton"
+            style="@style/Widget.LofiGameSpace.Button.Wide"
+            android:text="@string/boost_button" />
+
         <!-- لُعبت مؤخرًا -->
         <LinearLayout
             android:id="@+id/recentSection"

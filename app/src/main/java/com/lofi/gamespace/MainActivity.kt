@@ -14,6 +14,9 @@ import androidx.core.os.LocaleListCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.lofi.gamespace.overlay.FloatingWindowManager
 import com.lofi.gamespace.overlay.OverlayService
+import com.lofi.gamespace.shell.Booster
+import com.lofi.gamespace.shell.ShizukuShell
+import com.lofi.gamespace.shell.ShizukuState
 import com.lofi.gamespace.ui.DashboardTiles
 import com.lofi.gamespace.ui.GameCards
 import com.lofi.gamespace.ui.Tile
@@ -28,6 +31,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var settings: SettingsManager
     private lateinit var tools: GamingToolsManager
     private lateinit var monitor: PerformanceMonitor
+    private lateinit var booster: Booster
     private val background = Executors.newSingleThreadExecutor()
     private var sidebarRequested = false
 
@@ -38,8 +42,10 @@ class MainActivity : AppCompatActivity() {
         settings = SettingsManager(this)
         tools = GamingToolsManager(this)
         monitor = PerformanceMonitor(this)
+        booster = Booster(this)
 
         findViewById<View>(R.id.languageButton).setOnClickListener { switchLanguage() }
+        findViewById<View>(R.id.boostButton).setOnClickListener { BoostActivity.start(this) }
         findViewById<View>(R.id.addGameButton).setOnClickListener {
             AppPickerActivity.start(this, AppPickerActivity.MODE_GAMES)
         }
@@ -69,8 +75,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun showDeviceInfo() {
+        // بعض الهواتف تكتب اسم الشركة داخل اسم الموديل أيضًا
         findViewById<TextView>(R.id.deviceName).text =
-            getString(R.string.device_name, Build.MANUFACTURER, Build.MODEL)
+            if (Build.MODEL.startsWith(Build.MANUFACTURER, ignoreCase = true)) Build.MODEL
+            else getString(R.string.device_name, Build.MANUFACTURER, Build.MODEL)
         findViewById<TextView>(R.id.androidVersion).text =
             getString(R.string.android_version, Build.VERSION.RELEASE)
         val percent = monitor.battery().percent
@@ -129,6 +137,7 @@ class MainActivity : AppCompatActivity() {
             getString(R.string.play),
             getString(R.string.open_in_window),
             getString(R.string.game_profile),
+            getString(R.string.game_boost),
             getString(R.string.remove_game)
         )
         MaterialAlertDialogBuilder(this)
@@ -138,7 +147,9 @@ class MainActivity : AppCompatActivity() {
                     0 -> play(game)
                     1 -> openInWindow(game)
                     2 -> chooseProfile(game)
+                    3 -> chooseBoost(game)
                     else -> {
+                        if (settings.boost(game.packageName) != 0) booster.setBoost(game.packageName, 0) {}
                         games.remove(game.packageName)
                         loadGames()
                     }
@@ -166,6 +177,33 @@ class MainActivity : AppCompatActivity() {
             .show()
     }
 
+    /** تقليل دقة اللعبة يخفف الحمل على كرت الشاشة */
+    private fun chooseBoost(game: InstalledApp) {
+        if (ShizukuShell.state(this) != ShizukuState.READY) {
+            toast(R.string.need_shizuku)
+            BoostActivity.start(this)
+            return
+        }
+        if (!booster.canBoost(game.packageName)) {
+            toast(R.string.boost_not_game)
+            return
+        }
+        val levels = intArrayOf(0, 70, 50)
+        val names = arrayOf(
+            getString(R.string.boost_off), getString(R.string.boost_medium), getString(R.string.boost_strong)
+        )
+        val current = levels.indexOf(settings.boost(game.packageName)).coerceAtLeast(0)
+        MaterialAlertDialogBuilder(this)
+            .setTitle(R.string.game_boost)
+            .setSingleChoiceItems(names, current) { dialog, which ->
+                dialog.dismiss()
+                booster.setBoost(game.packageName, levels[which]) { ok ->
+                    toast(if (ok) R.string.boost_applied else R.string.action_failed)
+                }
+            }
+            .show()
+    }
+
     private fun toggleSidebar() {
         if (OverlayService.instance != null) {
             OverlayService.stop(this)
@@ -173,18 +211,30 @@ class MainActivity : AppCompatActivity() {
             return
         }
         if (!Settings.canDrawOverlays(this)) {
-            MaterialAlertDialogBuilder(this)
-                .setTitle(R.string.permission_needed)
-                .setMessage(R.string.overlay_explanation)
-                .setPositiveButton(R.string.open_settings) { _, _ ->
-                    sidebarRequested = true
-                    tools.openSettings(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, forThisApp = true)
-                }
-                .setNegativeButton(android.R.string.cancel, null)
-                .show()
+            askForOverlay()
             return
         }
         startSidebar()
+    }
+
+    private fun askForOverlay() {
+        val dialog = MaterialAlertDialogBuilder(this)
+            .setTitle(R.string.permission_needed)
+            .setNegativeButton(android.R.string.cancel, null)
+        val openSettings = {
+            sidebarRequested = true
+            tools.openSettings(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, forThisApp = true)
+        }
+        if (booster.isLowRamDevice) {
+            // صفحة الإذن معطّلة غالبًا على Android Go
+            dialog.setMessage(R.string.overlay_explanation_go)
+                .setPositiveButton(R.string.use_shizuku) { _, _ -> BoostActivity.start(this) }
+                .setNeutralButton(R.string.open_settings) { _, _ -> openSettings() }
+        } else {
+            dialog.setMessage(R.string.overlay_explanation)
+                .setPositiveButton(R.string.open_settings) { _, _ -> openSettings() }
+        }
+        dialog.show()
     }
 
     private fun startSidebar() {

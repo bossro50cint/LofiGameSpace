@@ -14,12 +14,16 @@ import android.view.ContextThemeWrapper
 import androidx.core.content.ContextCompat
 import com.lofi.gamespace.MainActivity
 import com.lofi.gamespace.R
+import com.lofi.gamespace.ui.toast
 
 /** خدمة تعمل فقط عندما يشغّل المستخدم الشريط الجانبي، وتتوقف بإغلاقه */
 class OverlayService : Service() {
 
     private var sidebar: SidebarController? = null
     private var windows: FloatingWindowManager? = null
+    private var fps: FpsMeter? = null
+
+    val isFpsShown: Boolean get() = fps != null
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -44,7 +48,25 @@ class OverlayService : Service() {
             ContextCompat.getContextForLanguage(this), R.style.Theme_LofiGameSpace
         )
         val manager = windows ?: FloatingWindowManager(themed).also { windows = it }
-        sidebar = SidebarController(themed, manager) { stopSelf() }.also { it.show() }
+        sidebar = SidebarController(themed, manager, this) { stopSelf() }.also { it.show() }
+    }
+
+    /** يُظهر عداد الإطارات أو يخفيه */
+    fun toggleFps() {
+        if (fps != null) {
+            stopFps()
+            return
+        }
+        fps = FpsMeter(ContextThemeWrapper(this, R.style.Theme_LofiGameSpace)) {
+            // توقف Shizuku
+            stopFps()
+            toast(R.string.shizuku_lost)
+        }.also { it.start() }
+    }
+
+    private fun stopFps() {
+        fps?.stop()
+        fps = null
     }
 
     /** يطبّق الإعدادات الجديدة على المقبض */
@@ -56,6 +78,7 @@ class OverlayService : Service() {
     fun setHidden(hidden: Boolean) {
         sidebar?.setHidden(hidden)
         windows?.setHidden(hidden)
+        fps?.setHidden(hidden)
     }
 
     override fun onConfigurationChanged(newConfig: Configuration) {
@@ -71,6 +94,7 @@ class OverlayService : Service() {
     override fun onDestroy() {
         sidebar?.destroy()
         windows?.closeAll()
+        stopFps()
         sidebar = null
         windows = null
         instance = null

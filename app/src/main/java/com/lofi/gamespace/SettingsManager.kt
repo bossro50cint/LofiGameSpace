@@ -77,6 +77,28 @@ class SettingsManager(context: Context) {
         get() = prefs.getInt("saved_dnd", -1)
         set(value) = prefs.edit().putInt("saved_dnd", value).apply()
 
+    /** دقة اللعبة المسرّعة بالمئة، و0 تعني بدون تسريع */
+    fun boost(packageName: String): Int = prefs.getInt("boost_$packageName", 0)
+
+    fun setBoost(packageName: String, percent: Int) {
+        val edit = prefs.edit()
+        if (percent == 0) edit.remove("boost_$packageName") else edit.putInt("boost_$packageName", percent)
+        edit.apply()
+    }
+
+    fun boostedGames(): List<String> =
+        prefs.all.keys.filter { it.startsWith("boost_") }.map { it.removePrefix("boost_") }
+
+    var highRefreshRate: Boolean
+        get() = prefs.getBoolean("high_refresh", false)
+        set(value) = prefs.edit().putBoolean("high_refresh", value).apply()
+
+    fun originalSetting(key: String): String? = prefs.getString("original_$key", null)
+
+    fun setOriginalSetting(key: String, value: String) {
+        prefs.edit().putString("original_$key", value).apply()
+    }
+
     private fun profileOf(name: String?): GamingProfile? =
         GamingProfile.values().firstOrNull { it.name == name }
 }

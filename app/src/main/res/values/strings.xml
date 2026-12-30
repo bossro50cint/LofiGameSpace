@@ -101,7 +101,7 @@
     <string name="thermal_normal">normal</string>
     <string name="thermal_warm">warm</string>
     <string name="thermal_hot">hot</string>
-    <string name="fps_note">Android does not let an app read another game’s FPS or CPU usage without root, so they are not shown.</string>
+    <string name="fps_note">The FPS counter is in the sidebar and needs Shizuku. CPU usage of other apps is not shown.</string>
 
     <string name="default_profile">Default gaming profile</string>
     <string name="profile_default">Use default</string>
@@ -124,5 +124,47 @@
     <string name="permission_overlay">Display over other apps</string>
     <string name="permission_dnd">Do Not Disturb access</string>
     <string name="permission_brightness">Modify system settings</string>
-    <string name="limitations">Android does not allow putting other apps inside our windows. Calculator, notes and browser are built in. Other apps open in a window only if your phone supports it.</string>
+    <string name="limitations">Android does not allow putting other apps inside our windows. Calculator, notes and browser are built in. Window mode for other apps depends on your phone.</string>
+
+    <string name="boost_button">⚡ Boost and extra tools</string>
+    <string name="boost_title">Boost (Shizuku)</string>
+    <string name="shizuku_not_installed">Shizuku is not installed. It is a free app that unlocks these tools without root or a computer.</string>
+    <string name="shizuku_not_running">Shizuku is installed but not running.</string>
+    <string name="shizuku_needs_permission">Shizuku is running. Allow LOFI GAME SPACE to use it.</string>
+    <string name="shizuku_ready">Shizuku connected ✓</string>
+    <string name="shizuku_get">Get Shizuku</string>
+    <string name="shizuku_open">Open Shizuku</string>
+    <string name="shizuku_allow">Allow</string>
+    <string name="shizuku_steps">1. Install Shizuku from Google Play.\n2. Settings → About phone → tap “Build number” 7 times.\n3. Connect to any Wi-Fi.\n4. In Shizuku tap “Pairing” under “Start via Wireless debugging”.\n5. In Developer options turn on “Wireless debugging”, tap “Pair device with pairing code”, and type the code into the Shizuku notification.\n6. Back in Shizuku tap “Start”.\n\nAfter every phone restart, turn on Wireless debugging and tap “Start” again.</string>
+    <string name="floating_button">Floating button</string>
+    <string name="overlay_allowed">Display over other apps: allowed ✓</string>
+    <string name="overlay_not_allowed">Display over other apps: not allowed yet</string>
+    <string name="grant_permissions">Grant all permissions</string>
+    <string name="grant_done">Permissions granted</string>
+    <string name="action_failed">It did not work. Check that Shizuku is running.</string>
+    <string name="performance_tools">Performance</string>
+    <string name="free_memory">Free RAM</string>
+    <string name="freed_memory">Freed about %1$d MB</string>
+    <string name="memory_cleared">Background apps closed</string>
+    <string name="lock_refresh_rate">Try to keep the screen at %1$d Hz</string>
+    <string name="boost_help">To boost one game: long-press it, then “Speed boost”. The FPS counter is in the sidebar.\nThese tools do not overclock the processor. A lower resolution means less work for the phone, and the result differs from game to game.</string>
+    <string name="app_windows">App windows</string>
+    <string name="try_windows">Try opening apps in windows (experimental)</string>
+    <string name="windows_note">After turning this on, restart the phone and start Shizuku again. It may not work on every phone.</string>
+    <string name="windows_restart">Saved. Restart your phone to apply.</string>
+    <string name="go_note">Android turns app windows off on this phone (low-memory Android Go), so other apps open full screen.</string>
+    <string name="reset_boosts">Undo all changes</string>
+    <string name="reset_done">Everything is back to normal</string>
+    <string name="need_shizuku">This needs Shizuku</string>
+    <string name="shizuku_lost">Shizuku stopped</string>
+    <string name="fps_show">Show FPS</string>
+    <string name="fps_hide">Hide FPS</string>
+    <string name="game_boost">Speed boost</string>
+    <string name="boost_off">Off (full resolution)</string>
+    <string name="boost_medium" formatted="false">Medium: 70% resolution</string>
+    <string name="boost_strong" formatted="false">Strong: 50% resolution</string>
+    <string name="boost_applied">Saved. Start the game again.</string>
+    <string name="boost_not_game">This app does not identify itself as a game, so Android will not boost it</string>
+    <string name="use_shizuku">Use Shizuku</string>
+    <string name="overlay_explanation_go">The sidebar needs “Display over other apps”. On Android Go this page is sometimes unavailable; if so, Shizuku can grant it.</string>
 </resources>

@@ -16,3 +16,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "LofiGameSpace"
 include(":app")
+// للاختبار على المحاكي فقط
+include(":testgame")
+project(":testgame").projectDir = file("tools/testgame")

@@ -1,6 +1,7 @@
 package com.lofi.gamespace.overlay
 
 import android.annotation.SuppressLint
+import android.app.ActivityManager
 import android.app.ActivityOptions
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -25,6 +26,10 @@ import android.widget.TextView
 import com.lofi.gamespace.Calculator
 import com.lofi.gamespace.R
 import com.lofi.gamespace.SettingsManager
+import com.lofi.gamespace.shell.Booster
+import com.lofi.gamespace.shell.ShizukuShell
+import com.lofi.gamespace.shell.ShizukuState
+import com.lofi.gamespace.ui.toast
 
 enum class WindowType(val title: Int, val widthDp: Int, val heightDp: Int) {
     CALCULATOR(R.string.calculator, 260, 360),
@@ -198,14 +203,26 @@ class FloatingWindowManager(private val context: Context) {
 
     // ---------- التطبيقات الأخرى ----------
     /** هل يدعم الهاتف النوافذ الحرة؟ معظم الهواتف لا تدعمها */
-    fun supportsFreeform(): Boolean =
-        context.packageManager.hasSystemFeature(PackageManager.FEATURE_FREEFORM_WINDOW_MANAGEMENT) ||
+    fun supportsFreeform(): Boolean {
+        // أندرويد يعطّل النوافذ على هواتف الذاكرة القليلة (Go) مهما كانت الإعدادات
+        val activity = context.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
+        if (activity.isLowRamDevice) return false
+        return context.packageManager.hasSystemFeature(PackageManager.FEATURE_FREEFORM_WINDOW_MANAGEMENT) ||
             Settings.Global.getInt(context.contentResolver, "enable_freeform_support", 0) != 0
+    }
 
     /** يفتح التطبيق في نافذة إن أمكن، وإلا بملء الشاشة */
     fun launchExternalApp(packageName: String): Boolean {
         val intent = context.packageManager.getLaunchIntentForPackage(packageName) ?: return false
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        val component = intent.component
+        if (supportsFreeform() && component != null && ShizukuShell.state(context) == ShizukuState.READY) {
+            // أضمن طريقة لفتح نافذة هي أمر النظام عن طريق Shizuku
+            Booster(context).startInWindow(component) { ok ->
+                if (!ok) context.toast(R.string.launch_failed)
+            }
+            return true
+        }
         var options: ActivityOptions? = null
         if (supportsFreeform()) {
             val screen = context.resources.displayMetrics
