@@ -66,8 +66,7 @@ class BoostTest {
         shot("22-boost-levels")
         find(By.text("Medium: 70% resolution")).click()
         waitUntil("overlay config missing") {
-            shell("device_config get game_overlay $game").contains("downscaleFactor=0.70")
-                || shell("device_config get game_overlay $game").contains("downscaleFactor=0.7")
+            shell("device_config get game_overlay $game").trim() == "mode=2,downscaleFactor=0.7"
         }
         Thread.sleep(3000L)
         val boosted = gameWidth()

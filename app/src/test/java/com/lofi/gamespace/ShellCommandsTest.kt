@@ -38,6 +38,12 @@ class ShellCommandsTest {
     }
 
     @Test
+    fun writesScaleTheWayAndroidReadsIt() {
+        assertEquals("mode=2,downscaleFactor=0.7", ShellCommands.setOverlay("a.b", 70).last())
+        assertEquals("mode=2,downscaleFactor=0.5", ShellCommands.setOverlay("a.b", 50).last())
+    }
+
+    @Test
     fun rejectsBadPackageNames() {
         assertTrue(ShellCommands.isValidPackage("com.tencent.ig"))
         assertFalse(ShellCommands.isValidPackage("com.a b"))

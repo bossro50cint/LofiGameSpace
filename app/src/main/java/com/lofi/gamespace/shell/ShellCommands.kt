@@ -21,8 +21,11 @@ object ShellCommands {
 
     // ---------- تسريع اللعبة (Game Mode في أندرويد 13) ----------
     fun setOverlay(pkg: String, percent: Int): Array<String> = command(
-        "device_config", "put", "game_overlay", pkg, "mode=2,downscaleFactor=0.$percent"
+        "device_config", "put", "game_overlay", pkg, "mode=2,downscaleFactor=${scale(percent)}"
     )
+
+    /** النظام يقبل "0.7" و"0.5" بالضبط، ويتجاهل "0.70" */
+    private fun scale(percent: Int): String = "0." + percent.toString().trimEnd('0')
 
     fun deleteOverlay(pkg: String): Array<String> = command("device_config", "delete", "game_overlay", pkg)
 
