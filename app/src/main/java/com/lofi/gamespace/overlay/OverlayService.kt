@@ -24,6 +24,7 @@ class OverlayService : Service() {
     private var fps: FpsMeter? = null
 
     val isFpsShown: Boolean get() = fps != null
+    val fpsLabel: String get() = fps?.label.orEmpty()
 
     override fun onBind(intent: Intent?): IBinder? = null
 

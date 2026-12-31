@@ -84,7 +84,9 @@ class BoostTest {
         find(By.res(pkg, "btnFps")).click()
         var fps = 0
         waitUntil("FPS stayed at zero") {
-            val text = device.findObject(By.res(pkg, "fpsText"))?.text.orEmpty()
+            // العداد لا يستقبل اللمس، لذلك لا تراه أداة الاختبار؛ نقرأ نصه من الخدمة
+            var text = ""
+            instrumentation.runOnMainSync { text = OverlayService.instance?.fpsLabel.orEmpty() }
             fps = text.removePrefix("FPS ").toIntOrNull() ?: 0
             fps > 0
         }

@@ -53,6 +53,9 @@ class FpsMeter(private val context: Context, private val onLost: () -> Unit) {
         handler.postDelayed(sample, INTERVAL_MS)
     }
 
+    /** النص الظاهر الآن */
+    val label: String get() = view?.text?.toString().orEmpty()
+
     fun start() {
         if (view != null) return
         val text = TextView(context)
