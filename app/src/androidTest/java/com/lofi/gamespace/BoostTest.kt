@@ -134,7 +134,9 @@ class BoostTest {
         val status = find(By.res(pkg, "shizukuStatus"))
         if (status.text.contains("✓")) return
         // اتصال Shizuku قد يصل بعد لحظة من فتح التطبيق
-        val allow = device.wait(Until.findObject(By.res(pkg, "btnShizuku").text("Allow")), 15000L)
+        // أزرار Material تعرض النص بحروف كبيرة، لذلك لا نفرّق بين الحالتين
+        val button = By.res(pkg, "btnShizuku").text(Pattern.compile("(?i)allow"))
+        val allow = device.wait(Until.findObject(button), 15000L)
         if (allow != null) {
             allow.click()
             find(By.text(Pattern.compile("(?i)allow all the time"))).click()

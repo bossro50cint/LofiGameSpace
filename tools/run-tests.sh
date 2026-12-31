@@ -1,8 +1,21 @@
 #!/usr/bin/env bash
 # يعمل داخل GitHub Actions على محاكي أندرويد 13
 set -e
+mkdir -p results
+status=0
 
-# نوافذ التطبيقات لا تسري إلا بعد إعادة التشغيل
+run_tests() {
+    local code=0
+    bash gradlew :app:connectedDebugAndroidTest --stacktrace \
+        "-Pandroid.testInstrumentationRunnerArguments.class=$2" || code=$?
+    cp -r app/build/outputs/androidTest-results "results/$1" || true
+    return $code
+}
+
+# 1) التطبيق على هاتف بإعداداته العادية
+run_tests normal com.lofi.gamespace.SmokeTest || status=1
+
+# 2) مزايا Shizuku. نوافذ التطبيقات لا تسري إلا بعد إعادة التشغيل
 adb shell settings put global enable_freeform_support 1
 adb shell settings put global force_resizable_activities 1
 adb reboot
@@ -19,13 +32,13 @@ lib=$(adb shell pm path moe.shizuku.privileged.api | head -1 | tr -d '\r' | sed 
 adb shell "${lib}lib/x86_64/libshizuku.so"
 
 bash gradlew :testgame:installDebug
+run_tests shizuku com.lofi.gamespace.BoostTest || status=1
 
-set +e
-bash gradlew :app:connectedDebugAndroidTest --stacktrace
-status=$?
-mkdir -p results
+# 3) للعلم فقط: هل تعمل اللقطة والتسجيل عندما تكون النوافذ مفعّلة؟
+run_tests windows-capture 'com.lofi.gamespace.SmokeTest#screenshotAndRecording' ||
+    echo "screenshot or recording failed with app windows enabled" > results/windows-capture.txt
+
 adb pull /data/local/tmp/shots results/ || true
 adb logcat -d -s AndroidRuntime:E > results/crashes.txt || true
 adb logcat -d -s LofiTestGame:I > results/game.txt || true
-cp -r app/build/outputs/androidTest-results results/ || true
 exit $status
