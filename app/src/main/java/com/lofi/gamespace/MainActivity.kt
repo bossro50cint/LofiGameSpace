@@ -8,7 +8,7 @@ import android.provider.Settings
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
+import com.lofi.gamespace.ui.ThemedActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -17,6 +17,7 @@ import com.lofi.gamespace.overlay.OverlayService
 import com.lofi.gamespace.shell.Booster
 import com.lofi.gamespace.shell.ShizukuShell
 import com.lofi.gamespace.shell.ShizukuState
+import com.lofi.gamespace.triggers.TriggersActivity
 import com.lofi.gamespace.ui.DashboardTiles
 import com.lofi.gamespace.ui.GameCards
 import com.lofi.gamespace.ui.Tile
@@ -25,7 +26,7 @@ import com.lofi.gamespace.ui.toast
 import java.util.concurrent.Executors
 
 /** الشاشة الرئيسية للتطبيق */
-class MainActivity : AppCompatActivity() {
+class MainActivity : ThemedActivity() {
 
     private lateinit var games: GameManager
     private lateinit var settings: SettingsManager
@@ -46,6 +47,7 @@ class MainActivity : AppCompatActivity() {
 
         findViewById<View>(R.id.languageButton).setOnClickListener { switchLanguage() }
         findViewById<View>(R.id.boostButton).setOnClickListener { BoostActivity.start(this) }
+        findViewById<View>(R.id.triggersButton).setOnClickListener { TriggersActivity.start(this) }
         findViewById<View>(R.id.addGameButton).setOnClickListener {
             AppPickerActivity.start(this, AppPickerActivity.MODE_GAMES)
         }

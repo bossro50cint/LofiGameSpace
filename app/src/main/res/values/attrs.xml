@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان تتغير حسب الثيم المختار -->
+    <attr name="accentStroke" format="color" />
+    <attr name="appBg" format="color" />
+    <attr name="appCard" format="color" />
+</resources>

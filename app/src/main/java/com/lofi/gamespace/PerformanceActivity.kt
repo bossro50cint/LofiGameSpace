@@ -10,10 +10,10 @@ import android.view.View
 import android.widget.RadioButton
 import android.widget.RadioGroup
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
+import com.lofi.gamespace.ui.ThemedActivity
 
 /** مركز الأداء: معلومات حقيقية فقط وملفات اللعب */
-class PerformanceActivity : AppCompatActivity() {
+class PerformanceActivity : ThemedActivity() {
 
     private lateinit var monitor: PerformanceMonitor
     private lateinit var settings: SettingsManager

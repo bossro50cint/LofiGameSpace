@@ -10,15 +10,15 @@
         android:padding="@dimen/screen_padding">
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Title"
+            style="@style/Widget.Neonix.Title"
             android:text="@string/tile_toolbox" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnDnd"
-            style="@style/Widget.LofiGameSpace.Button.Wide" />
+            style="@style/Widget.Neonix.Button.Wide" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/brightness" />
 
         <SeekBar
@@ -28,7 +28,7 @@
             android:max="100" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/media_volume" />
 
         <SeekBar
@@ -38,52 +38,52 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnScreenshot"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/screenshot" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnRecord"
-            style="@style/Widget.LofiGameSpace.Button.Wide" />
+            style="@style/Widget.Neonix.Button.Wide" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:text="@string/capture_note" />
 
-        <TextView android:id="@+id/batteryInfo" style="@style/Widget.LofiGameSpace.Stat" />
-        <TextView android:id="@+id/networkInfo" style="@style/Widget.LofiGameSpace.Stat" />
+        <TextView android:id="@+id/batteryInfo" style="@style/Widget.Neonix.Stat" />
+        <TextView android:id="@+id/networkInfo" style="@style/Widget.Neonix.Stat" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/shortcuts" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnNotificationSettings"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/notification_settings" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSoundSettings"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/sound_settings" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnTouchSettings"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/touch_settings" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnDeveloperSettings"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/developer_settings" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnNetworkSettings"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/network_settings" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnBatterySettings"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/battery_settings" />
     </LinearLayout>
 </ScrollView>

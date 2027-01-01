@@ -13,11 +13,11 @@ import android.widget.EditText
 import android.widget.ImageView
 import android.widget.ListView
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
+import com.lofi.gamespace.ui.ThemedActivity
 import java.util.concurrent.Executors
 
 /** اختيار الألعاب أو تطبيقات الوصول السريع من قائمة التطبيقات */
-class AppPickerActivity : AppCompatActivity() {
+class AppPickerActivity : ThemedActivity() {
 
     private lateinit var games: GameManager
     private lateinit var settings: SettingsManager

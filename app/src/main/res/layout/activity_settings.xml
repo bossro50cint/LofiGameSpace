@@ -10,26 +10,81 @@
         android:padding="@dimen/screen_padding">
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Title"
+            style="@style/Widget.Neonix.Title"
             android:text="@string/tile_settings" />
+
+        <TextView
+            style="@style/Widget.Neonix.Section"
+            android:layout_marginTop="0dp"
+            android:text="@string/theme_title" />
+
+        <LinearLayout
+            android:id="@+id/themeList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/Widget.Neonix.Section"
+            android:text="@string/auto_title" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchAutoMode"
+            style="@style/Widget.Neonix.Switch"
+            android:text="@string/auto_mode" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchAutoRam"
+            style="@style/Widget.Neonix.Switch"
+            android:text="@string/auto_ram" />
+
+        <TextView
+            style="@style/Widget.Neonix.Note"
+            android:text="@string/auto_note" />
+
+        <TextView
+            style="@style/Widget.Neonix.Section"
+            android:text="@string/crosshair_title" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCrosshairStyle"
+            style="@style/Widget.Neonix.Button.Wide" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCrosshairColor"
+            style="@style/Widget.Neonix.Button.Wide" />
+
+        <TextView
+            style="@style/Widget.Neonix.Note"
+            android:text="@string/crosshair_size" />
+
+        <SeekBar
+            android:id="@+id/crosshairSizeBar"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:max="52" />
+
+        <TextView
+            style="@style/Widget.Neonix.Section"
+            android:text="@string/tile_sidebar" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchAutoSidebar"
-            style="@style/Widget.LofiGameSpace.Switch"
+            style="@style/Widget.Neonix.Switch"
             android:text="@string/auto_sidebar" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchRight"
-            style="@style/Widget.LofiGameSpace.Switch"
+            style="@style/Widget.Neonix.Switch"
             android:text="@string/sidebar_right" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchAnimations"
-            style="@style/Widget.LofiGameSpace.Switch"
+            style="@style/Widget.Neonix.Switch"
             android:text="@string/animations" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/handle_size" />
 
         <SeekBar
@@ -39,7 +94,7 @@
             android:max="36" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/handle_opacity" />
 
         <SeekBar
@@ -50,44 +105,44 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnQuickApps"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/quick_apps" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/language" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnArabic"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="العربية" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnEnglish"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="English" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/permissions" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnOverlayPermission"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/permission_overlay" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnDndPermission"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/permission_dnd" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnBrightnessPermission"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/permission_brightness" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:text="@string/limitations" />
     </LinearLayout>
 </ScrollView>

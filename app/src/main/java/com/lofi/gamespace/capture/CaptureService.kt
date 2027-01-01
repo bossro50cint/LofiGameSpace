@@ -124,7 +124,7 @@ class CaptureService : Service() {
         )
         padded.copyPixelsFromBuffer(plane.buffer)
         val bitmap = Bitmap.createBitmap(padded, 0, 0, image.width, image.height)
-        val name = "LOFI_${System.currentTimeMillis()}.png"
+        val name = "Neonix_${System.currentTimeMillis()}.png"
         fun write(stream: OutputStream) = stream.use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
 
         return try {
@@ -152,7 +152,7 @@ class CaptureService : Service() {
         val scale = minOf(1f, 720f / minOf(screen.x, screen.y))
         val width = (screen.x * scale).toInt() / 16 * 16
         val height = (screen.y * scale).toInt() / 16 * 16
-        val name = "LOFI_${System.currentTimeMillis()}.mp4"
+        val name = "Neonix_${System.currentTimeMillis()}.mp4"
 
         @Suppress("DEPRECATION")
         val media = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) MediaRecorder(this) else MediaRecorder()
@@ -224,7 +224,7 @@ class CaptureService : Service() {
             put(MediaStore.MediaColumns.DISPLAY_NAME, name)
             put(MediaStore.MediaColumns.MIME_TYPE, type)
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                put(MediaStore.MediaColumns.RELATIVE_PATH, "$folder/LofiGameSpace")
+                put(MediaStore.MediaColumns.RELATIVE_PATH, "$folder/Neonix")
                 put(MediaStore.MediaColumns.IS_PENDING, 1)
             }
         }

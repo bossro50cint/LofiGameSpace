@@ -5,8 +5,11 @@ import android.content.Intent
 import android.os.Bundle
 import android.provider.Settings
 import android.view.View
+import android.widget.Button
+import android.widget.LinearLayout
 import android.widget.SeekBar
-import androidx.appcompat.app.AppCompatActivity
+import com.lofi.gamespace.ui.AppTheme
+import com.lofi.gamespace.ui.ThemedActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import com.google.android.material.switchmaterial.SwitchMaterial
@@ -14,7 +17,7 @@ import com.lofi.gamespace.overlay.OverlayService
 import com.lofi.gamespace.ui.onSeek
 
 /** إعدادات التطبيق والتخصيص */
-class SettingsActivity : AppCompatActivity() {
+class SettingsActivity : ThemedActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -48,6 +51,51 @@ class SettingsActivity : AppCompatActivity() {
         opacity.progress = settings.handleOpacity - 30
         opacity.onSeek {
             settings.handleOpacity = it + 30
+            apply()
+        }
+
+        switch(R.id.switchAutoMode, settings.autoMode) { settings.autoMode = it }
+        switch(R.id.switchAutoRam, settings.autoFreeRam) { settings.autoFreeRam = it }
+
+        // زر لكل ثيم
+        val themes = findViewById<LinearLayout>(R.id.themeList)
+        for (theme in AppTheme.values()) {
+            val button = layoutInflater.inflate(R.layout.item_theme, themes, false) as Button
+            button.text = getString(
+                if (theme == settings.theme) R.string.theme_selected else theme.title, getString(theme.title)
+            )
+            button.setOnClickListener {
+                if (theme == settings.theme) return@setOnClickListener
+                settings.theme = theme
+                OverlayService.instance?.rebuild()
+                recreate()
+            }
+            themes.addView(button)
+        }
+
+        val styles = resources.getStringArray(R.array.crosshair_styles)
+        val colors = resources.getStringArray(R.array.crosshair_colors)
+        val style = findViewById<Button>(R.id.btnCrosshairStyle)
+        val color = findViewById<Button>(R.id.btnCrosshairColor)
+        fun showCrosshair() {
+            style.text = getString(R.string.crosshair_style, styles[settings.crosshairStyle.mod(styles.size)])
+            color.text = getString(R.string.crosshair_color, colors[settings.crosshairColor.mod(colors.size)])
+        }
+        showCrosshair()
+        style.setOnClickListener {
+            settings.crosshairStyle = (settings.crosshairStyle + 1) % styles.size
+            showCrosshair()
+            apply()
+        }
+        color.setOnClickListener {
+            settings.crosshairColor = (settings.crosshairColor + 1) % colors.size
+            showCrosshair()
+            apply()
+        }
+        val crosshairSize = findViewById<SeekBar>(R.id.crosshairSizeBar)
+        crosshairSize.progress = settings.crosshairSize - 12
+        crosshairSize.onSeek {
+            settings.crosshairSize = it + 12
             apply()
         }
 

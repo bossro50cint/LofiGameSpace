@@ -14,7 +14,7 @@
             android:id="@+id/windowTitleBar"
             android:layout_width="match_parent"
             android:layout_height="40dp"
-            android:background="@color/card_bg"
+            android:background="?attr/appCard"
             android:gravity="center_vertical">
 
             <TextView
@@ -24,12 +24,12 @@
                 android:layout_weight="1"
                 android:paddingStart="10dp"
                 android:paddingEnd="10dp"
-                android:textColor="@color/neon_red"
+                android:textColor="?attr/colorPrimary"
                 android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/windowMinimize"
-                style="@style/Widget.LofiGameSpace.Key"
+                style="@style/Widget.Neonix.Key"
                 android:layout_width="40dp"
                 android:layout_height="36dp"
                 android:contentDescription="@string/minimize"
@@ -37,7 +37,7 @@
 
             <TextView
                 android:id="@+id/windowClose"
-                style="@style/Widget.LofiGameSpace.Key"
+                style="@style/Widget.Neonix.Key"
                 android:layout_width="40dp"
                 android:layout_height="36dp"
                 android:contentDescription="@string/close"
@@ -59,5 +59,5 @@
         android:contentDescription="@string/resize"
         android:gravity="center"
         android:text="◢"
-        android:textColor="@color/neon_red" />
+        android:textColor="?attr/colorPrimary" />
 </FrameLayout>

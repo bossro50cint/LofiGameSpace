@@ -7,7 +7,7 @@
 
     <TextView
         android:id="@+id/pickerTitle"
-        style="@style/Widget.LofiGameSpace.Title" />
+        style="@style/Widget.Neonix.Title" />
 
     <EditText
         android:id="@+id/searchField"

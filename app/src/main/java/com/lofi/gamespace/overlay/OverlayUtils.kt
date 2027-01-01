@@ -2,6 +2,7 @@ package com.lofi.gamespace.overlay
 
 import android.content.Context
 import android.graphics.PixelFormat
+import android.os.Build
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
@@ -60,4 +61,19 @@ class DragListener(
         }
         return true
     }
+}
+
+/** تغطي النافذة الشاشة كلها بما فيها الأشرطة والنوتش، حتى تطابق أماكنُها أماكنَ اللمس */
+fun WindowManager.LayoutParams.useWholeScreen(): WindowManager.LayoutParams {
+    flags = flags or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN or
+        WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS
+    if (Build.VERSION.SDK_INT >= 28) {
+        layoutInDisplayCutoutMode =
+            WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+    }
+    if (Build.VERSION.SDK_INT >= 30) {
+        fitInsetsTypes = 0
+        layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+    }
+    return this
 }

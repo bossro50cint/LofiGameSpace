@@ -4,7 +4,7 @@
     android:id="@+id/mainScroll"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/black_bg"
+    android:background="?attr/appBg"
     android:fillViewport="true">
 
     <LinearLayout
@@ -31,10 +31,10 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-condensed"
-                    android:shadowColor="@color/neon_red"
+                    android:shadowColor="?attr/colorPrimary"
                     android:shadowRadius="16"
                     android:text="@string/app_name"
-                    android:textColor="@color/neon_red"
+                    android:textColor="?attr/colorPrimary"
                     android:textSize="26sp"
                     android:textStyle="bold|italic" />
 
@@ -48,7 +48,7 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/languageButton"
-                style="@style/Widget.LofiGameSpace.Button.Outlined"
+                style="@style/Widget.Neonix.Button.Outlined"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/switch_language" />
@@ -56,7 +56,7 @@
 
         <!-- معلومات الجهاز -->
         <com.google.android.material.card.MaterialCardView
-            style="@style/Widget.LofiGameSpace.Card"
+            style="@style/Widget.Neonix.Card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp">
@@ -87,14 +87,19 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:textColor="@color/neon_red" />
+                    android:textColor="?attr/colorPrimary" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/boostButton"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/boost_button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/triggersButton"
+            style="@style/Widget.Neonix.Button.Wide"
+            android:text="@string/triggers_button" />
 
         <!-- لُعبت مؤخرًا -->
         <LinearLayout
@@ -105,7 +110,7 @@
             android:visibility="gone">
 
             <TextView
-                style="@style/Widget.LofiGameSpace.Section"
+                style="@style/Widget.Neonix.Section"
                 android:text="@string/recent_games" />
 
             <HorizontalScrollView
@@ -123,7 +128,7 @@
 
         <!-- ألعابي -->
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/my_games" />
 
         <TextView
@@ -141,7 +146,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/addGameButton"
-            style="@style/Widget.LofiGameSpace.Button"
+            style="@style/Widget.Neonix.Button"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center_horizontal"
@@ -151,7 +156,7 @@
 
         <!-- أقسام التطبيق -->
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/control_center" />
 
         <GridLayout

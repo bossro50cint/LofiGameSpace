@@ -51,6 +51,19 @@ class GameManager(context: Context) {
             .apply()
     }
 
+    /** هل هذا التطبيق في قائمة الألعاب؟ */
+    @Suppress("DEPRECATION")
+    fun isGame(packageName: String): Boolean {
+        if (packageName == appContext.packageName) return false
+        if (packageName in read(KEY_ADDED)) return true
+        if (packageName in read(KEY_REMOVED)) return false
+        return try {
+            isDeclaredGame(packageManager.getApplicationInfo(packageName, 0))
+        } catch (e: android.content.pm.PackageManager.NameNotFoundException) {
+            false
+        }
+    }
+
     /** يشغّل اللعبة ويعيد false إذا تعذّر ذلك */
     fun launch(packageName: String): Boolean {
         val intent = packageManager.getLaunchIntentForPackage(packageName) ?: return false

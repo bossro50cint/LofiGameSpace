@@ -7,6 +7,7 @@ import android.graphics.Color;
 import android.graphics.Paint;
 import android.os.Bundle;
 import android.util.Log;
+import android.view.MotionEvent;
 import android.view.View;
 
 /** ترسم بلا توقف مثل اللعبة، وتكتب حجم شاشتها في السجل */
@@ -28,6 +29,20 @@ public class GameActivity extends Activity {
         @Override
         protected void onSizeChanged(int width, int height, int oldWidth, int oldHeight) {
             Log.i("LofiTestGame", "size " + width + "x" + height);
+        }
+
+        // تكتب اللمسات في السجل حتى يتأكد الاختبار منها
+        @Override
+        public boolean onTouchEvent(MotionEvent event) {
+            if (event.getActionMasked() != MotionEvent.ACTION_MOVE) {
+                int[] at = new int[2];
+                getLocationOnScreen(at);
+                int i = event.getActionIndex();
+                Log.i("LofiTestGame", "touch " + MotionEvent.actionToString(event.getActionMasked())
+                        + " count=" + event.getPointerCount()
+                        + " at=" + Math.round(at[0] + event.getX(i)) + "," + Math.round(at[1] + event.getY(i)));
+            }
+            return true;
         }
 
         @Override

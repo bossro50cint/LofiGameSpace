@@ -14,7 +14,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LofiGameSpace"
+rootProject.name = "Neonix"
 include(":app")
 // للاختبار على المحاكي فقط
 include(":testgame")

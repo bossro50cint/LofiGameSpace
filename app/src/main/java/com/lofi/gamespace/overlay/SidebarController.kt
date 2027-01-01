@@ -24,6 +24,9 @@ import com.lofi.gamespace.capture.CaptureService
 import com.lofi.gamespace.shell.Booster
 import com.lofi.gamespace.shell.ShizukuShell
 import com.lofi.gamespace.shell.ShizukuState
+import com.lofi.gamespace.triggers.GameAccessService
+import com.lofi.gamespace.triggers.Triggers
+import com.lofi.gamespace.triggers.TriggersActivity
 import com.lofi.gamespace.ui.onSeek
 import com.lofi.gamespace.ui.toast
 
@@ -218,6 +221,37 @@ class SidebarController(
             if (service.isFpsShown || ShizukuShell.state(context) == ShizukuState.READY) service.toggleFps()
             else needShizuku()
         }
+        val info = view.findViewById<TextView>(R.id.btnHud)
+        info.setText(if (service.isInfoShown) R.string.info_hide else R.string.info_show)
+        info.setOnClickListener {
+            closePanel()
+            service.toggleInfo()
+        }
+        val aim = view.findViewById<TextView>(R.id.btnCrosshair)
+        aim.setText(if (service.isCrosshairShown) R.string.crosshair_hide else R.string.crosshair_show)
+        aim.setOnClickListener {
+            closePanel()
+            service.toggleCrosshair()
+        }
+
+        val triggers = view.findViewById<TextView>(R.id.btnTriggers)
+        triggers.setText(if (Triggers.isArmed) R.string.triggers_stop else R.string.triggers_start)
+        triggers.setOnClickListener {
+            closePanel()
+            when {
+                Triggers.isArmed -> service.stopTriggers()
+                ShizukuShell.state(context) != ShizukuState.READY || GameAccessService.instance == null -> {
+                    context.toast(R.string.triggers_need_setup)
+                    TriggersActivity.start(context)
+                }
+                else -> service.startTriggers()
+            }
+        }
+        click(R.id.btnTriggerEdit) {
+            closePanel()
+            service.editTriggers()
+        }
+
         click(R.id.btnFreeRam) {
             closePanel()
             if (ShizukuShell.state(context) == ShizukuState.READY) {

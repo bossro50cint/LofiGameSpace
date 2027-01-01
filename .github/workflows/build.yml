@@ -65,14 +65,14 @@ jobs:
           mkdir -p signing
           test -f signing/app.keystore || keytool -genkeypair -keystore signing/app.keystore \
             -storepass android -keypass android -alias androiddebugkey \
-            -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=LOFI GAME SPACE"
+            -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Neonix"
       - name: Build APK
         run: bash gradlew :app:assembleRelease --stacktrace
       - name: Publish APK
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp app/build/outputs/apk/release/app-release.apk LofiGameSpace.apk
-          gh release create "build-${{ github.run_number }}" LofiGameSpace.apk \
-            --title "LOFI GAME SPACE build ${{ github.run_number }}" \
-            --notes "LOFI GAME SPACE 1.1" --latest
+          cp app/build/outputs/apk/release/app-release.apk Neonix.apk
+          gh release create "build-${{ github.run_number }}" Neonix.apk \
+            --title "Neonix build ${{ github.run_number }}" \
+            --notes "Neonix 2.0" --latest

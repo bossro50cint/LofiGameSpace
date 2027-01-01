@@ -12,6 +12,7 @@ import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicReference
 import java.util.concurrent.CountDownLatch
+import java.util.concurrent.Executor
 
 enum class ShizukuState { NOT_INSTALLED, NOT_RUNNING, NEEDS_PERMISSION, READY }
 
@@ -53,11 +54,15 @@ object ShizukuShell {
      * تكون النتيجة null إذا لم يكن Shizuku متصلًا.
      */
     fun <T> execute(context: Context, work: ((Array<String>) -> ShellResult) -> T, done: (T?) -> Unit) {
+        call(context, executor, { shell -> work { command -> parse(shell.run(command)) } }, done)
+    }
+
+    /** مثل execute لكن على خيط يحدده المستدعي، حتى لا تنتظر اللمسات قراءة FPS */
+    fun <T> call(context: Context, on: Executor, work: (IShellService) -> T, done: (T?) -> Unit) {
         val appContext = context.applicationContext
-        executor.execute {
+        on.execute {
             val result = try {
-                val shell = connect(appContext)
-                if (shell == null) null else work { command -> parse(shell.run(command)) }
+                connect(appContext)?.let(work)
             } catch (e: Exception) {
                 // انقطع الاتصال، مثلًا لأن Shizuku توقف
                 service = null
@@ -71,6 +76,7 @@ object ShizukuShell {
         ShellResult(raw.substringBefore('\n').toIntOrNull() ?: -1, raw.substringAfter('\n', ""))
 
     /** يُستدعى من الخيط الخلفي فقط */
+    @Synchronized
     private fun connect(context: Context): IShellService? {
         service?.let { if (it.asBinder().pingBinder()) return it }
         if (state(context) != ShizukuState.READY) return null

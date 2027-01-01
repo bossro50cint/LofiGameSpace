@@ -152,7 +152,7 @@ class SmokeTest {
         openPanel()
         find(By.res(pkg, "btnScreenshot")).click()
         approveCapture()
-        waitForFile("/sdcard/Pictures/LofiGameSpace", ".png")
+        waitForFile("/sdcard/Pictures/Neonix", ".png")
 
         Thread.sleep(2000L)
         openPanel()
@@ -161,7 +161,7 @@ class SmokeTest {
         Thread.sleep(4000L)
         openPanel()
         find(By.res(pkg, "btnRecord")).click()
-        waitForFile("/sdcard/Movies/LofiGameSpace", ".mp4")
+        waitForFile("/sdcard/Movies/Neonix", ".mp4")
     }
 
     @Test
@@ -184,6 +184,40 @@ class SmokeTest {
             shot("16-arabic-calculator")
         } finally {
             shell("cmd locale set-app-locales $pkg --locales en")
+        }
+    }
+
+    @Test
+    fun themeCrosshairAndInfoBar() {
+        val settings = SettingsManager(context)
+        settings.theme = com.lofi.gamespace.ui.AppTheme.BLUE
+        try {
+            openHome()
+            shot("17-blue-home")
+            start(SettingsActivity::class.java)
+            find(By.res(pkg, "switchAutoMode"))
+            shot("18-blue-settings")
+            com.lofi.gamespace.overlay.OverlayService.start(context)
+            device.pressHome()
+            openPanel()
+            shot("19a-blue-sidebar")
+            find(By.res(pkg, "btnCrosshair")).click()
+            openPanel()
+            find(By.res(pkg, "btnHud")).click()
+            var text = ""
+            repeat(20) {
+                if (!text.contains("ms")) {
+                    Thread.sleep(500L)
+                    instrumentation.runOnMainSync {
+                        text = com.lofi.gamespace.overlay.OverlayService.instance?.fpsLabel.orEmpty()
+                    }
+                }
+            }
+            // بدون Shizuku لا يوجد FPS، لكن البطارية وping يظهران
+            assertTrue("info bar shows: $text", text.contains("%") && text.contains("ping"))
+            shot("19b-crosshair-info")
+        } finally {
+            settings.theme = com.lofi.gamespace.ui.AppTheme.RED
         }
     }
 

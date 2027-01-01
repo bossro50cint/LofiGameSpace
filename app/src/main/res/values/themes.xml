@@ -1,49 +1,109 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.LofiGameSpace" parent="Theme.MaterialComponents.NoActionBar">
+    <style name="Theme.Neonix" parent="Theme.MaterialComponents.NoActionBar">
         <item name="colorPrimary">@color/neon_red</item>
         <item name="colorPrimaryVariant">@color/dark_red</item>
         <item name="colorOnPrimary">@color/text_primary</item>
         <item name="colorSecondary">@color/neon_red</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+        <item name="accentStroke">@color/card_stroke</item>
+        <item name="appBg">@color/black_bg</item>
+        <item name="appCard">@color/card_bg</item>
         <item name="android:windowBackground">@color/black_bg</item>
         <item name="android:statusBarColor">@color/black_bg</item>
         <item name="android:navigationBarColor">@color/black_bg</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Card" parent="Widget.MaterialComponents.CardView">
-        <item name="cardBackgroundColor">@color/card_bg</item>
+    <style name="Theme.Neonix.Blue">
+        <item name="colorPrimary">#FF00B8FF</item>
+        <item name="colorPrimaryVariant">#FF005F85</item>
+        <item name="colorOnPrimary">#FF00131C</item>
+        <item name="colorSecondary">#FF00B8FF</item>
+        <item name="colorOnSecondary">#FF00131C</item>
+        <item name="accentStroke">#6600B8FF</item>
+        <item name="appBg">#FF070B12</item>
+        <item name="appCard">#FF111A26</item>
+        <item name="android:windowBackground">#FF070B12</item>
+        <item name="android:statusBarColor">#FF070B12</item>
+        <item name="android:navigationBarColor">#FF070B12</item>
+    </style>
+
+    <style name="Theme.Neonix.Green">
+        <item name="colorPrimary">#FF00E676</item>
+        <item name="colorPrimaryVariant">#FF00753C</item>
+        <item name="colorOnPrimary">#FF00170B</item>
+        <item name="colorSecondary">#FF00E676</item>
+        <item name="colorOnSecondary">#FF00170B</item>
+        <item name="accentStroke">#6600E676</item>
+        <item name="appBg">#FF060D09</item>
+        <item name="appCard">#FF101C16</item>
+        <item name="android:windowBackground">#FF060D09</item>
+        <item name="android:statusBarColor">#FF060D09</item>
+        <item name="android:navigationBarColor">#FF060D09</item>
+    </style>
+
+    <style name="Theme.Neonix.Purple">
+        <item name="colorPrimary">#FFC04DFF</item>
+        <item name="colorPrimaryVariant">#FF5E1A85</item>
+        <item name="colorOnPrimary">#FF16001F</item>
+        <item name="colorSecondary">#FFC04DFF</item>
+        <item name="colorOnSecondary">#FF16001F</item>
+        <item name="accentStroke">#66C04DFF</item>
+        <item name="appBg">#FF0C0713</item>
+        <item name="appCard">#FF1C1328</item>
+        <item name="android:windowBackground">#FF0C0713</item>
+        <item name="android:statusBarColor">#FF0C0713</item>
+        <item name="android:navigationBarColor">#FF0C0713</item>
+    </style>
+
+    <style name="Theme.Neonix.Gold">
+        <item name="colorPrimary">#FFFFB300</item>
+        <item name="colorPrimaryVariant">#FF8A5F00</item>
+        <item name="colorOnPrimary">#FF1B1200</item>
+        <item name="colorSecondary">#FFFFB300</item>
+        <item name="colorOnSecondary">#FF1B1200</item>
+        <item name="accentStroke">#66FFB300</item>
+        <item name="appBg">#FF0D0A05</item>
+        <item name="appCard">#FF1E180D</item>
+        <item name="android:windowBackground">#FF0D0A05</item>
+        <item name="android:statusBarColor">#FF0D0A05</item>
+        <item name="android:navigationBarColor">#FF0D0A05</item>
+    </style>
+
+    <style name="Widget.Neonix.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">?attr/appCard</item>
         <item name="cardCornerRadius">16dp</item>
         <item name="cardElevation">0dp</item>
-        <item name="strokeColor">@color/card_stroke</item>
+        <item name="strokeColor">?attr/accentStroke</item>
         <item name="strokeWidth">1dp</item>
-        <item name="rippleColor">@color/card_stroke</item>
+        <item name="rippleColor">?attr/accentStroke</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Button" parent="Widget.MaterialComponents.Button">
+    <style name="Widget.Neonix.Button" parent="Widget.MaterialComponents.Button">
         <item name="cornerRadius">24dp</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+    <style name="Widget.Neonix.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
         <item name="cornerRadius">24dp</item>
-        <item name="strokeColor">@color/neon_red</item>
+        <item name="strokeColor">?attr/colorPrimary</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Button.Wide" parent="Widget.LofiGameSpace.Button">
+    <style name="Widget.Neonix.Button.Wide" parent="Widget.Neonix.Button">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">6dp</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Title" parent="">
+    <style name="Widget.Neonix.Title" parent="">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginBottom">12dp</item>
-        <item name="android:textColor">@color/neon_red</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
         <item name="android:textSize">22sp</item>
         <item name="android:textStyle">bold</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Section" parent="">
+    <style name="Widget.Neonix.Section" parent="">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">18dp</item>
@@ -53,7 +113,7 @@
         <item name="android:textStyle">bold</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Stat" parent="">
+    <style name="Widget.Neonix.Stat" parent="">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">6dp</item>
@@ -62,7 +122,7 @@
         <item name="android:textColor">@color/text_primary</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Note" parent="">
+    <style name="Widget.Neonix.Note" parent="">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">8dp</item>
@@ -70,13 +130,13 @@
         <item name="android:textSize">12sp</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Switch" parent="">
+    <style name="Widget.Neonix.Switch" parent="">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">48dp</item>
         <item name="android:textColor">@color/text_primary</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Key" parent="">
+    <style name="Widget.Neonix.Key" parent="">
         <item name="android:background">@drawable/bg_key</item>
         <item name="android:clickable">true</item>
         <item name="android:focusable">true</item>
@@ -84,13 +144,13 @@
         <item name="android:textColor">@color/text_primary</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Row" parent="">
+    <style name="Widget.Neonix.Row" parent="">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:baselineAligned">false</item>
     </style>
 
-    <style name="Widget.LofiGameSpace.Action" parent="Widget.LofiGameSpace.Key">
+    <style name="Widget.Neonix.Action" parent="Widget.Neonix.Key">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">56dp</item>
         <item name="android:layout_weight">1</item>

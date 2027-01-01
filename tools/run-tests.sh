@@ -34,6 +34,10 @@ adb shell "${lib}lib/x86_64/libshizuku.so"
 bash gradlew :testgame:installDebug
 run_tests shizuku com.lofi.gamespace.BoostTest || status=1
 
+# أزرار الصوت كأزرار لعب (خدمة الوصول وشاشة اللمس الحقيقية للمحاكي)
+adb shell getevent -lp > results/input-devices.txt || true
+run_tests triggers com.lofi.gamespace.TriggerTest || status=1
+
 # 3) للعلم فقط: هل تعمل اللقطة والتسجيل عندما تكون النوافذ مفعّلة؟
 run_tests windows-capture 'com.lofi.gamespace.SmokeTest#screenshotAndRecording' ||
     echo "screenshot or recording failed with app windows enabled" > results/windows-capture.txt

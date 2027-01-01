@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">LOFI GAME SPACE</string>
+    <string name="app_name" translatable="false">Neonix</string>
     <string name="subtitle">Your gaming hub</string>
     <string name="switch_language">العربية</string>
     <string name="device_name">%1$s %2$s</string>
@@ -37,7 +37,7 @@
     <string name="off">Off</string>
 
     <string name="permission_needed">Permission needed</string>
-    <string name="overlay_explanation">The sidebar and floating windows need “Display over other apps”. Turn it on for LOFI GAME SPACE, then come back.</string>
+    <string name="overlay_explanation">The sidebar and floating windows need “Display over other apps”. Turn it on for Neonix, then come back.</string>
     <string name="open_settings">Open settings</string>
 
     <string name="sidebar_channel">Gaming sidebar</string>
@@ -60,11 +60,11 @@
     <string name="open_hub">Home</string>
 
     <string name="screenshot">Screenshot</string>
-    <string name="screenshot_saved">Screenshot saved in Pictures/LofiGameSpace</string>
+    <string name="screenshot_saved">Screenshot saved in Pictures/Neonix</string>
     <string name="record">Record</string>
     <string name="stop_recording">Stop recording</string>
     <string name="recording_started">Recording started (no sound)</string>
-    <string name="recording_saved">Video saved in Movies/LofiGameSpace</string>
+    <string name="recording_saved">Video saved in Movies/Neonix</string>
     <string name="capture_failed">Screen capture failed</string>
     <string name="capture_channel">Screen capture</string>
     <string name="capture_running">Capturing the screen</string>
@@ -130,7 +130,7 @@
     <string name="boost_title">Boost (Shizuku)</string>
     <string name="shizuku_not_installed">Shizuku is not installed. It is a free app that unlocks these tools without root or a computer.</string>
     <string name="shizuku_not_running">Shizuku is installed but not running.</string>
-    <string name="shizuku_needs_permission">Shizuku is running. Allow LOFI GAME SPACE to use it.</string>
+    <string name="shizuku_needs_permission">Shizuku is running. Allow Neonix to use it.</string>
     <string name="shizuku_ready">Shizuku connected ✓</string>
     <string name="shizuku_get">Get Shizuku</string>
     <string name="shizuku_open">Open Shizuku</string>
@@ -167,4 +167,60 @@
     <string name="boost_not_game">This app does not identify itself as a game, so Android will not boost it</string>
     <string name="use_shizuku">Use Shizuku</string>
     <string name="overlay_explanation_go">The sidebar needs “Display over other apps”. On Android Go this page is sometimes unavailable; if so, Shizuku can grant it.</string>
+    <string name="triggers_button">🎮 Game buttons (L1 / R1)</string>
+    <string name="triggers_title">Game buttons</string>
+    <string name="triggers_explain">In a game, volume down touches L1 and volume up touches R1. Open the sidebar and tap “L1/R1 places” to drag them onto the game buttons, then “Turn on L1/R1”. When off, the volume buttons work as usual.</string>
+    <string name="triggers_warning">Some games (for example PUBG or Free Fire) may treat this as cheating and ban the account. Use it at your own risk. Some bank apps refuse to open while an accessibility service is on. This was not tested on every phone, so try the test pad first.</string>
+    <string name="service_on">Button service is on ✓</string>
+    <string name="service_off">Button service is off</string>
+    <string name="service_stuck">Button service is stuck. Turn it off and on in Accessibility settings.</string>
+    <string name="service_enable">Turn on the button service</string>
+    <string name="service_settings">Accessibility settings</string>
+    <string name="access_description">Lets Neonix use the volume buttons as game buttons while you turn them on, and see which app is open to apply your game settings. It does not read what is on the screen.</string>
+    <string name="triggers_test_title">Test</string>
+    <string name="triggers_test">Start test</string>
+    <string name="triggers_test_stop">Stop test</string>
+    <string name="triggers_test_hint">Press the volume buttons: each circle should light up. Then keep a finger on the middle of the panel, move it, and press again: the count should show 2.</string>
+    <string name="triggers_fingers">Fingers: %1$d</string>
+    <string name="triggers_start">Turn on L1/R1</string>
+    <string name="triggers_stop">Turn off L1/R1</string>
+    <string name="triggers_edit">L1/R1 places</string>
+    <string name="triggers_edit_hint">Drag L1 and R1 onto the game buttons</string>
+    <string name="triggers_on">Volume buttons are now L1 and R1</string>
+    <string name="triggers_off">Volume buttons are back to volume</string>
+    <string name="triggers_need_setup">Set up the game buttons first</string>
+    <string name="triggers_failed">Game buttons do not work: %1$s</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="info_show">Info bar</string>
+    <string name="info_hide">Hide info bar</string>
+    <string name="crosshair_show">Crosshair</string>
+    <string name="crosshair_hide">Hide crosshair</string>
+    <string name="crosshair_title">Crosshair</string>
+    <string name="crosshair_style">Shape: %1$s</string>
+    <string name="crosshair_color">Color: %1$s</string>
+    <string name="crosshair_size">Size</string>
+    <string-array name="crosshair_styles">
+        <item>Dot</item>
+        <item>Cross</item>
+        <item>Circle</item>
+    </string-array>
+    <string-array name="crosshair_colors">
+        <item>Red</item>
+        <item>Green</item>
+        <item>Blue</item>
+        <item>White</item>
+        <item>Yellow</item>
+    </string-array>
+    <string name="theme_title">Theme</string>
+    <string name="theme_red">Neon red</string>
+    <string name="theme_blue">Ice blue</string>
+    <string name="theme_green">Matrix green</string>
+    <string name="theme_purple">Purple</string>
+    <string name="theme_gold">Gold</string>
+    <string name="theme_selected">✓ %1$s</string>
+    <string name="auto_title">Auto game mode</string>
+    <string name="auto_mode">Apply game settings when a game opens</string>
+    <string name="auto_ram">Also free RAM (needs Shizuku)</string>
+    <string name="auto_note">Needs the button service (Game buttons page). Silence and brightness follow the game profile (Performance silences notifications), and are restored when you leave the game.</string>
 </resources>

@@ -1,6 +1,8 @@
 package com.lofi.gamespace
 
 import android.content.Context
+import com.lofi.gamespace.triggers.TriggerPositions
+import com.lofi.gamespace.ui.AppTheme
 
 /** يحفظ تفضيلات المستخدم */
 class SettingsManager(context: Context) {
@@ -97,6 +99,39 @@ class SettingsManager(context: Context) {
 
     fun setOriginalSetting(key: String, value: String) {
         prefs.edit().putString("original_$key", value).apply()
+    }
+
+    var theme: AppTheme
+        get() = AppTheme.values().getOrElse(prefs.getInt("theme", 0)) { AppTheme.RED }
+        set(value) = prefs.edit().putInt("theme", value.ordinal).apply()
+
+    var autoMode: Boolean
+        get() = prefs.getBoolean("auto_mode", true)
+        set(value) = prefs.edit().putBoolean("auto_mode", value).apply()
+
+    var autoFreeRam: Boolean
+        get() = prefs.getBoolean("auto_free_ram", true)
+        set(value) = prefs.edit().putBoolean("auto_free_ram", value).apply()
+
+    var crosshairStyle: Int
+        get() = prefs.getInt("crosshair_style", 0)
+        set(value) = prefs.edit().putInt("crosshair_style", value).apply()
+
+    var crosshairColor: Int
+        get() = prefs.getInt("crosshair_color", 0)
+        set(value) = prefs.edit().putInt("crosshair_color", value).apply()
+
+    /** حجم مؤشر التصويب بوحدة dp */
+    var crosshairSize: Int
+        get() = prefs.getInt("crosshair_size", 24)
+        set(value) = prefs.edit().putInt("crosshair_size", value).apply()
+
+    /** أماكن L1 وR1 محفوظة لكل لعبة */
+    fun triggerPositions(packageName: String): TriggerPositions =
+        TriggerPositions.decode(prefs.getString("triggers_$packageName", null))
+
+    fun setTriggerPositions(packageName: String, positions: TriggerPositions) {
+        prefs.edit().putString("triggers_$packageName", positions.encode()).apply()
     }
 
     private fun profileOf(name: String?): GamingProfile? =

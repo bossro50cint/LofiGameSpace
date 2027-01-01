@@ -12,7 +12,7 @@ android {
         minSdk = 26      // أندرويد 8 فما فوق
         targetSdk = 33   // أندرويد 13
         versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
-        versionName = "1.1"
+        versionName = "2.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

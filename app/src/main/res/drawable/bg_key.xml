@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/card_stroke">
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="?attr/accentStroke">
     <item>
         <shape>
-            <solid android:color="@color/card_bg" />
+            <solid android:color="?attr/appCard" />
             <corners android:radius="8dp" />
         </shape>
     </item>

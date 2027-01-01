@@ -8,7 +8,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.view.View
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
+import com.lofi.gamespace.ui.ThemedActivity
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.switchmaterial.SwitchMaterial
 import com.lofi.gamespace.shell.Booster
@@ -18,7 +18,7 @@ import com.lofi.gamespace.ui.toast
 import rikka.shizuku.Shizuku
 
 /** شاشة التسريع: الاتصال بـ Shizuku وما يفتحه من مزايا */
-class BoostActivity : AppCompatActivity() {
+class BoostActivity : ThemedActivity() {
 
     private lateinit var booster: Booster
     private lateinit var settings: SettingsManager

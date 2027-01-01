@@ -22,12 +22,12 @@
                 android:layout_weight="1"
                 android:text="@string/app_name"
                 android:textAlignment="viewStart"
-                android:textColor="@color/neon_red"
+                android:textColor="?attr/colorPrimary"
                 android:textStyle="bold|italic" />
 
             <TextView
                 android:id="@+id/btnClosePanel"
-                style="@style/Widget.LofiGameSpace.Key"
+                style="@style/Widget.Neonix.Key"
                 android:layout_width="40dp"
                 android:layout_height="40dp"
                 android:contentDescription="@string/close"
@@ -42,25 +42,35 @@
             android:textColor="@color/text_secondary"
             android:textSize="12sp" />
 
-        <LinearLayout style="@style/Widget.LofiGameSpace.Row">
-            <TextView android:id="@+id/btnCalculator" style="@style/Widget.LofiGameSpace.Action" android:text="@string/calculator" />
-            <TextView android:id="@+id/btnNotes" style="@style/Widget.LofiGameSpace.Action" android:text="@string/notes" />
-            <TextView android:id="@+id/btnBrowser" style="@style/Widget.LofiGameSpace.Action" android:text="@string/browser" />
+        <LinearLayout style="@style/Widget.Neonix.Row">
+            <TextView android:id="@+id/btnTriggers" style="@style/Widget.Neonix.Action" />
+            <TextView android:id="@+id/btnTriggerEdit" style="@style/Widget.Neonix.Action" android:text="@string/triggers_edit" />
         </LinearLayout>
 
-        <LinearLayout style="@style/Widget.LofiGameSpace.Row">
-            <TextView android:id="@+id/btnScreenshot" style="@style/Widget.LofiGameSpace.Action" android:text="@string/screenshot" />
-            <TextView android:id="@+id/btnRecord" style="@style/Widget.LofiGameSpace.Action" />
-            <TextView android:id="@+id/btnDnd" style="@style/Widget.LofiGameSpace.Action" />
+        <LinearLayout style="@style/Widget.Neonix.Row">
+            <TextView android:id="@+id/btnCrosshair" style="@style/Widget.Neonix.Action" />
+            <TextView android:id="@+id/btnHud" style="@style/Widget.Neonix.Action" />
         </LinearLayout>
 
-        <LinearLayout style="@style/Widget.LofiGameSpace.Row">
-            <TextView android:id="@+id/btnFps" style="@style/Widget.LofiGameSpace.Action" />
-            <TextView android:id="@+id/btnFreeRam" style="@style/Widget.LofiGameSpace.Action" android:text="@string/free_memory" />
+        <LinearLayout style="@style/Widget.Neonix.Row">
+            <TextView android:id="@+id/btnCalculator" style="@style/Widget.Neonix.Action" android:text="@string/calculator" />
+            <TextView android:id="@+id/btnNotes" style="@style/Widget.Neonix.Action" android:text="@string/notes" />
+            <TextView android:id="@+id/btnBrowser" style="@style/Widget.Neonix.Action" android:text="@string/browser" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Widget.Neonix.Row">
+            <TextView android:id="@+id/btnScreenshot" style="@style/Widget.Neonix.Action" android:text="@string/screenshot" />
+            <TextView android:id="@+id/btnRecord" style="@style/Widget.Neonix.Action" />
+            <TextView android:id="@+id/btnDnd" style="@style/Widget.Neonix.Action" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Widget.Neonix.Row">
+            <TextView android:id="@+id/btnFps" style="@style/Widget.Neonix.Action" />
+            <TextView android:id="@+id/btnFreeRam" style="@style/Widget.Neonix.Action" android:text="@string/free_memory" />
         </LinearLayout>
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:text="@string/brightness" />
 
         <SeekBar
@@ -70,7 +80,7 @@
             android:max="100" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:text="@string/media_volume" />
 
         <SeekBar
@@ -79,7 +89,7 @@
             android:layout_height="36dp" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:text="@string/quick_apps" />
 
         <HorizontalScrollView
@@ -92,10 +102,10 @@
                 android:layout_height="wrap_content" />
         </HorizontalScrollView>
 
-        <LinearLayout style="@style/Widget.LofiGameSpace.Row">
-            <TextView android:id="@+id/btnEditApps" style="@style/Widget.LofiGameSpace.Action" android:text="@string/edit_apps" />
-            <TextView android:id="@+id/btnOpenHub" style="@style/Widget.LofiGameSpace.Action" android:text="@string/open_hub" />
-            <TextView android:id="@+id/btnStopSidebar" style="@style/Widget.LofiGameSpace.Action" android:text="@string/stop" />
+        <LinearLayout style="@style/Widget.Neonix.Row">
+            <TextView android:id="@+id/btnEditApps" style="@style/Widget.Neonix.Action" android:text="@string/edit_apps" />
+            <TextView android:id="@+id/btnOpenHub" style="@style/Widget.Neonix.Action" android:text="@string/open_hub" />
+            <TextView android:id="@+id/btnStopSidebar" style="@style/Widget.Neonix.Action" android:text="@string/stop" />
         </LinearLayout>
     </LinearLayout>
 </ScrollView>

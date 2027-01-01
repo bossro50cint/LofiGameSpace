@@ -10,74 +10,74 @@
         android:padding="@dimen/screen_padding">
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Title"
+            style="@style/Widget.Neonix.Title"
             android:text="@string/boost_title" />
 
         <TextView
             android:id="@+id/shizukuStatus"
-            style="@style/Widget.LofiGameSpace.Stat" />
+            style="@style/Widget.Neonix.Stat" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnShizuku"
-            style="@style/Widget.LofiGameSpace.Button.Wide" />
+            style="@style/Widget.Neonix.Button.Wide" />
 
         <TextView
             android:id="@+id/shizukuSteps"
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:text="@string/shizuku_steps"
             android:textSize="14sp" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/floating_button" />
 
         <TextView
             android:id="@+id/overlayStatus"
-            style="@style/Widget.LofiGameSpace.Note" />
+            style="@style/Widget.Neonix.Note" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnGrant"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/grant_permissions" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/performance_tools" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnFreeMemory"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/free_memory" />
 
         <TextView
             android:id="@+id/memoryResult"
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:visibility="gone" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchRefresh"
-            style="@style/Widget.LofiGameSpace.Switch" />
+            style="@style/Widget.Neonix.Switch" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Note"
+            style="@style/Widget.Neonix.Note"
             android:text="@string/boost_help" />
 
         <TextView
-            style="@style/Widget.LofiGameSpace.Section"
+            style="@style/Widget.Neonix.Section"
             android:text="@string/app_windows" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchWindows"
-            style="@style/Widget.LofiGameSpace.Switch"
+            style="@style/Widget.Neonix.Switch"
             android:text="@string/try_windows" />
 
         <TextView
             android:id="@+id/windowsNote"
-            style="@style/Widget.LofiGameSpace.Note" />
+            style="@style/Widget.Neonix.Note" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnReset"
-            style="@style/Widget.LofiGameSpace.Button.Wide"
+            style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/reset_boosts" />
     </LinearLayout>
 </ScrollView>

@@ -8,14 +8,14 @@ import android.provider.Settings
 import android.view.View
 import android.widget.SeekBar
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
+import com.lofi.gamespace.ui.ThemedActivity
 import com.lofi.gamespace.capture.CaptureRequestActivity
 import com.lofi.gamespace.capture.CaptureService
 import com.lofi.gamespace.ui.onSeek
 import com.lofi.gamespace.ui.toast
 
 /** صندوق أدوات اللعب */
-class ToolboxActivity : AppCompatActivity() {
+class ToolboxActivity : ThemedActivity() {
 
     private lateinit var tools: GamingToolsManager
     private lateinit var monitor: PerformanceMonitor

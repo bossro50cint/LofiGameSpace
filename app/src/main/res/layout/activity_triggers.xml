@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/triggersScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <TextView
+            style="@style/Widget.Neonix.Title"
+            android:text="@string/triggers_title" />
+
+        <TextView
+            style="@style/Widget.Neonix.Note"
+            android:text="@string/triggers_explain" />
+
+        <TextView
+            android:id="@+id/triggerShizukuStatus"
+            style="@style/Widget.Neonix.Stat" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTriggerShizuku"
+            style="@style/Widget.Neonix.Button.Wide"
+            android:text="@string/boost_title" />
+
+        <TextView
+            android:id="@+id/serviceStatus"
+            style="@style/Widget.Neonix.Stat" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEnableService"
+            style="@style/Widget.Neonix.Button.Wide"
+            android:text="@string/service_enable" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAccessSettings"
+            style="@style/Widget.Neonix.Button.Wide"
+            android:text="@string/service_settings" />
+
+        <TextView
+            style="@style/Widget.Neonix.Section"
+            android:text="@string/triggers_test_title" />
+
+        <com.lofi.gamespace.triggers.TriggerTestView
+            android:id="@+id/testPad"
+            android:layout_width="match_parent"
+            android:layout_height="180dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTriggerTest"
+            style="@style/Widget.Neonix.Button.Wide"
+            android:text="@string/triggers_test" />
+
+        <TextView
+            android:id="@+id/testResult"
+            style="@style/Widget.Neonix.Note" />
+
+        <TextView
+            style="@style/Widget.Neonix.Note"
+            android:text="@string/triggers_warning" />
+    </LinearLayout>
+</ScrollView>
