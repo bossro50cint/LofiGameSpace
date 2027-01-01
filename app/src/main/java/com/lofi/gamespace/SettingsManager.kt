@@ -1,7 +1,6 @@
 package com.lofi.gamespace
 
 import android.content.Context
-import com.lofi.gamespace.triggers.TriggerPositions
 import com.lofi.gamespace.ui.AppTheme
 
 /** يحفظ تفضيلات المستخدم */
@@ -125,14 +124,6 @@ class SettingsManager(context: Context) {
     var crosshairSize: Int
         get() = prefs.getInt("crosshair_size", 24)
         set(value) = prefs.edit().putInt("crosshair_size", value).apply()
-
-    /** أماكن L1 وR1 محفوظة لكل لعبة */
-    fun triggerPositions(packageName: String): TriggerPositions =
-        TriggerPositions.decode(prefs.getString("triggers_$packageName", null))
-
-    fun setTriggerPositions(packageName: String, positions: TriggerPositions) {
-        prefs.edit().putString("triggers_$packageName", positions.encode()).apply()
-    }
 
     private fun profileOf(name: String?): GamingProfile? =
         GamingProfile.values().firstOrNull { it.name == name }

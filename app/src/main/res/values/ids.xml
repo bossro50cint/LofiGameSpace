@@ -2,10 +2,4 @@
 <resources>
     <item name="fpsText" type="id" />
     <item name="crosshair" type="id" />
-    <item name="markerL1" type="id" />
-    <item name="markerR1" type="id" />
-    <item name="editL1" type="id" />
-    <item name="editR1" type="id" />
-    <item name="editSave" type="id" />
-    <item name="editCancel" type="id" />
 </resources>

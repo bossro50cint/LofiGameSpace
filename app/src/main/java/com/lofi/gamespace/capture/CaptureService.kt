@@ -10,6 +10,7 @@ import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
 import android.graphics.Bitmap
+import android.graphics.Color
 import android.graphics.PixelFormat
 import android.graphics.Point
 import android.hardware.display.DisplayManager
@@ -27,7 +28,11 @@ import android.os.IBinder
 import android.os.Looper
 import android.os.ParcelFileDescriptor
 import android.provider.MediaStore
+import android.provider.Settings
+import android.util.Log
 import android.view.Display
+import android.view.View
+import android.view.WindowManager
 import com.lofi.gamespace.R
 import com.lofi.gamespace.overlay.OverlayService
 import com.lofi.gamespace.ui.toast
@@ -113,7 +118,29 @@ class CaptureService : Service() {
             "screenshot", size.x, size.y, resources.displayMetrics.densityDpi,
             DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR, images.surface, null, null
         )
+        // الشاشة الساكنة قد لا ترسل أي صورة، لذلك نطلب إعادة الرسم حتى تصل
+        for (attempt in 1..3) {
+            handler.postDelayed({ if (!done) redraw(images) }, attempt * 1000L)
+        }
         handler.postDelayed({ if (!done) fail() }, 5000L)
+    }
+
+    private fun redraw(images: ImageReader) {
+        Log.i(TAG, "no frame yet, asking for a redraw")
+        display?.surface = null
+        display?.surface = images.surface
+        if (!Settings.canDrawOverlays(this)) return
+        // نقطة شفافة تظهر وتختفي فيعيد أندرويد رسم الشاشة
+        val windows = getSystemService(Context.WINDOW_SERVICE) as WindowManager
+        val dot = View(this).apply { setBackgroundColor(Color.argb(1, 0, 0, 0)) }
+        val params = WindowManager.LayoutParams(
+            1, 1, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
+            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE,
+            PixelFormat.TRANSLUCENT
+        )
+        windows.addView(dot, params)
+        // معالج منفصل حتى تُزال النقطة ولو توقفت الخدمة قبلها
+        Handler(Looper.getMainLooper()).postDelayed({ windows.removeView(dot) }, 100L)
     }
 
     private fun saveScreenshot(image: Image): Boolean {
@@ -278,6 +305,7 @@ class CaptureService : Service() {
         private const val EXTRA_MODE = "mode"
         private const val EXTRA_CODE = "code"
         private const val EXTRA_DATA = "data"
+        private const val TAG = "NeonixCapture"
         private const val CHANNEL = "capture"
         private const val NOTIFICATION_ID = 2
 

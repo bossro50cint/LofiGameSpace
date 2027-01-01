@@ -15,8 +15,6 @@ import androidx.core.content.ContextCompat
 import com.lofi.gamespace.MainActivity
 import com.lofi.gamespace.R
 import com.lofi.gamespace.SettingsManager
-import com.lofi.gamespace.triggers.Foreground
-import com.lofi.gamespace.triggers.Triggers
 import com.lofi.gamespace.ui.toast
 
 /** خدمة تعمل فقط عندما يشغّل المستخدم الشريط الجانبي، وتتوقف بإغلاقه */
@@ -26,11 +24,6 @@ class OverlayService : Service() {
     private var windows: FloatingWindowManager? = null
     private var hud: HudBar? = null
     private var crosshair: Crosshair? = null
-    private var markers: TriggerMarkers? = null
-    private var editor: TriggerEditor? = null
-    private var hidden = false
-
-    private val onAppChanged: (String) -> Unit = { updateMarkers() }
 
     val isFpsShown: Boolean get() = hud?.full == false
     val isInfoShown: Boolean get() = hud?.full == true
@@ -49,7 +42,6 @@ class OverlayService : Service() {
             return
         }
         instance = this
-        Foreground.add(onAppChanged)
         createViews()
     }
 
@@ -77,7 +69,6 @@ class OverlayService : Service() {
             it.hide()
             crosshair = Crosshair(themed()).also { new -> new.show() }
         }
-        updateMarkers()
     }
 
     /** يُظهر عداد الإطارات أو يخفيه */
@@ -112,55 +103,6 @@ class OverlayService : Service() {
         }
     }
 
-    // ---------- أزرار اللعب ----------
-
-    /** اللعبة الحالية، أو null إذا لم تخبرنا خدمة الوصول بعد */
-    private fun currentGame(): String? = Foreground.current?.takeIf { it != packageName }
-
-    fun startTriggers() {
-        val game = currentGame()
-        val positions = SettingsManager(this).triggerPositions(game ?: ANY_GAME)
-        Triggers.arm(this, game, positions) { error ->
-            if (error == null) {
-                updateMarkers()
-                toast(R.string.triggers_on)
-            } else {
-                android.widget.Toast.makeText(
-                    this, themed().getString(R.string.triggers_failed, error), android.widget.Toast.LENGTH_LONG
-                ).show()
-            }
-        }
-    }
-
-    fun stopTriggers() {
-        Triggers.disarm(this)
-        updateMarkers()
-        toast(R.string.triggers_off)
-    }
-
-    fun editTriggers() {
-        if (editor != null) return
-        val game = currentGame()
-        val settings = SettingsManager(this)
-        markers?.hide()
-        editor = TriggerEditor(themed(), settings.triggerPositions(game ?: ANY_GAME)) { positions ->
-            editor = null
-            if (positions != null) {
-                settings.setTriggerPositions(game ?: ANY_GAME, positions)
-                if (Triggers.isArmed && Triggers.target == game) Triggers.positions = positions
-            }
-            updateMarkers()
-        }.also { it.show() }
-    }
-
-    /** العلامات تظهر فقط داخل اللعبة التي شُغّلت فيها الأزرار */
-    private fun updateMarkers() {
-        markers?.hide()
-        val visible = Triggers.isArmed && editor == null && !hidden &&
-            (Triggers.target == null || Triggers.target == Foreground.current)
-        if (visible) markers = TriggerMarkers(themed()).also { it.show(Triggers.positions) }
-    }
-
     /** يطبّق الإعدادات الجديدة على المقبض والمؤشر */
     fun refresh() {
         sidebar?.refresh()
@@ -169,12 +111,10 @@ class OverlayService : Service() {
 
     /** يخفي كل الطبقات، مثلًا أثناء أخذ لقطة الشاشة */
     fun setHidden(value: Boolean) {
-        hidden = value
         sidebar?.setHidden(value)
         windows?.setHidden(value)
         hud?.setHidden(value)
         crosshair?.setHidden(value)
-        markers?.setHidden(value)
     }
 
     override fun onConfigurationChanged(newConfig: Configuration) {
@@ -185,18 +125,12 @@ class OverlayService : Service() {
     }
 
     override fun onDestroy() {
-        Foreground.remove(onAppChanged)
-        Triggers.disarm(this)
-        editor?.close()
-        markers?.hide()
         crosshair?.hide()
         sidebar?.destroy()
         windows?.closeAll()
         stopHud()
         sidebar = null
         windows = null
-        editor = null
-        markers = null
         crosshair = null
         instance = null
         super.onDestroy()
@@ -226,9 +160,6 @@ class OverlayService : Service() {
         private const val CHANNEL = "sidebar"
         private const val NOTIFICATION_ID = 1
         private const val ACTION_STOP = "com.lofi.gamespace.STOP_SIDEBAR"
-
-        /** أماكن الأزرار عندما لا نعرف اللعبة */
-        private const val ANY_GAME = "default"
 
         var instance: OverlayService? = null
             private set

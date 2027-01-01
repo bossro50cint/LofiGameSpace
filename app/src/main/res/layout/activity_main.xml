@@ -96,11 +96,6 @@
             style="@style/Widget.Neonix.Button.Wide"
             android:text="@string/boost_button" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/triggersButton"
-            style="@style/Widget.Neonix.Button.Wide"
-            android:text="@string/triggers_button" />
-
         <!-- لُعبت مؤخرًا -->
         <LinearLayout
             android:id="@+id/recentSection"

@@ -1,21 +1,19 @@
-package com.lofi.gamespace.triggers
+package com.lofi.gamespace.auto
 
 import android.accessibilityservice.AccessibilityService
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.provider.Settings
-import android.view.KeyEvent
 import android.view.accessibility.AccessibilityEvent
-import com.lofi.gamespace.AutoMode
+import com.lofi.gamespace.capture.CaptureRequestActivity
 
 /**
- * خدمة الوصول تفعل شيئين فقط: تأخذ أزرار الصوت عندما تكون أزرار اللعب مشغّلة،
- * وتعرف اسم التطبيق الظاهر. لا تقرأ محتوى الشاشة.
+ * خدمة الوصول لوضع اللعب التلقائي: تعرف اسم التطبيق الظاهر فقط.
+ * لا تقرأ محتوى الشاشة ولا تلمسها.
  */
 class GameAccessService : AccessibilityService() {
 
-    private val consumed = mutableSetOf<Int>()
     private lateinit var auto: AutoMode
 
     override fun onServiceConnected() {
@@ -26,41 +24,18 @@ class GameAccessService : AccessibilityService() {
     override fun onAccessibilityEvent(event: AccessibilityEvent) {
         if (event.eventType != AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED) return
         val name = event.packageName?.toString() ?: return
-        if (!isApp(name, event.className?.toString().orEmpty())) return
-        Foreground.update(name)
-        auto.onApp(name)
+        if (isApp(name, event.className?.toString().orEmpty())) auto.onApp(name)
     }
 
-    /** نتجاهل لوحة المفاتيح وشريط الإشعارات ونوافذنا العائمة */
+    /** نتجاهل لوحة المفاتيح وشريط الإشعارات ونوافذنا العائمة وطلب تصوير الشاشة */
     private fun isApp(name: String, className: String): Boolean {
-        if (name == packageName) return className.endsWith("Activity")
+        if (className.endsWith("SoftInputWindow")) return false
+        if (name == packageName) {
+            return className.endsWith("Activity") && className != CaptureRequestActivity::class.java.name
+        }
         if (packageManager.getLaunchIntentForPackage(name) != null) return true
         val home = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
         return packageManager.resolveActivity(home, 0)?.activityInfo?.packageName == name
-    }
-
-    override fun onKeyEvent(event: KeyEvent): Boolean {
-        val finger = when (event.keyCode) {
-            KeyEvent.KEYCODE_VOLUME_DOWN -> Triggers.L1
-            KeyEvent.KEYCODE_VOLUME_UP -> Triggers.R1
-            else -> return false
-        }
-        return when (event.action) {
-            KeyEvent.ACTION_DOWN -> {
-                if (finger !in consumed) {
-                    if (!Triggers.shouldConsume(this)) return false
-                    consumed += finger
-                    Triggers.press(this, finger, true)
-                }
-                true
-            }
-            KeyEvent.ACTION_UP -> {
-                if (!consumed.remove(finger)) return false
-                Triggers.press(this, finger, false)
-                true
-            }
-            else -> false
-        }
     }
 
     override fun onInterrupt() {}
@@ -78,9 +53,6 @@ class GameAccessService : AccessibilityService() {
     private fun stop() {
         if (instance !== this) return
         instance = null
-        consumed.clear()
-        Triggers.disarm(this)
-        Foreground.clear()
         auto.leave()
     }
 

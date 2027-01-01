@@ -43,11 +43,6 @@
             android:textSize="12sp" />
 
         <LinearLayout style="@style/Widget.Neonix.Row">
-            <TextView android:id="@+id/btnTriggers" style="@style/Widget.Neonix.Action" />
-            <TextView android:id="@+id/btnTriggerEdit" style="@style/Widget.Neonix.Action" android:text="@string/triggers_edit" />
-        </LinearLayout>
-
-        <LinearLayout style="@style/Widget.Neonix.Row">
             <TextView android:id="@+id/btnCrosshair" style="@style/Widget.Neonix.Action" />
             <TextView android:id="@+id/btnHud" style="@style/Widget.Neonix.Action" />
         </LinearLayout>

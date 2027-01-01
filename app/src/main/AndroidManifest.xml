@@ -46,11 +46,10 @@
         <activity android:name=".ToolboxActivity" android:exported="false" />
         <activity android:name=".SettingsActivity" android:exported="false" />
         <activity android:name=".BoostActivity" android:exported="false" />
-        <activity android:name=".triggers.TriggersActivity" android:exported="false" />
 
-        <!-- أزرار الصوت كأزرار لعب ووضع اللعب التلقائي. يفعّلها المستخدم بنفسه -->
+        <!-- وضع اللعب التلقائي. يفعّل المستخدم الخدمة بنفسه -->
         <service
-            android:name=".triggers.GameAccessService"
+            android:name=".auto.GameAccessService"
             android:exported="false"
             android:label="@string/app_name"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">

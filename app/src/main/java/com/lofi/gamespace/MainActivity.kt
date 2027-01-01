@@ -17,7 +17,6 @@ import com.lofi.gamespace.overlay.OverlayService
 import com.lofi.gamespace.shell.Booster
 import com.lofi.gamespace.shell.ShizukuShell
 import com.lofi.gamespace.shell.ShizukuState
-import com.lofi.gamespace.triggers.TriggersActivity
 import com.lofi.gamespace.ui.DashboardTiles
 import com.lofi.gamespace.ui.GameCards
 import com.lofi.gamespace.ui.Tile
@@ -47,7 +46,6 @@ class MainActivity : ThemedActivity() {
 
         findViewById<View>(R.id.languageButton).setOnClickListener { switchLanguage() }
         findViewById<View>(R.id.boostButton).setOnClickListener { BoostActivity.start(this) }
-        findViewById<View>(R.id.triggersButton).setOnClickListener { TriggersActivity.start(this) }
         findViewById<View>(R.id.addGameButton).setOnClickListener {
             AppPickerActivity.start(this, AppPickerActivity.MODE_GAMES)
         }

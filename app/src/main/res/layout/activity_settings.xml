@@ -43,6 +43,20 @@
             android:text="@string/auto_note" />
 
         <TextView
+            android:id="@+id/autoStatus"
+            style="@style/Widget.Neonix.Note" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEnableService"
+            style="@style/Widget.Neonix.Button.Wide"
+            android:text="@string/service_enable" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAccessSettings"
+            style="@style/Widget.Neonix.Button.Wide"
+            android:text="@string/service_settings" />
+
+        <TextView
             style="@style/Widget.Neonix.Section"
             android:text="@string/crosshair_title" />
 

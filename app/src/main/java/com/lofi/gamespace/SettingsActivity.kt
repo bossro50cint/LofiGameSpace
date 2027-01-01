@@ -10,6 +10,12 @@ import android.widget.LinearLayout
 import android.widget.SeekBar
 import com.lofi.gamespace.ui.AppTheme
 import com.lofi.gamespace.ui.ThemedActivity
+import android.widget.TextView
+import com.lofi.gamespace.auto.GameAccessService
+import com.lofi.gamespace.shell.ShellCommands
+import com.lofi.gamespace.shell.ShizukuShell
+import com.lofi.gamespace.shell.ShizukuState
+import com.lofi.gamespace.ui.toast
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import com.google.android.material.switchmaterial.SwitchMaterial
@@ -56,6 +62,11 @@ class SettingsActivity : ThemedActivity() {
 
         switch(R.id.switchAutoMode, settings.autoMode) { settings.autoMode = it }
         switch(R.id.switchAutoRam, settings.autoFreeRam) { settings.autoFreeRam = it }
+
+        findViewById<Button>(R.id.btnEnableService).setOnClickListener { enableService() }
+        findViewById<Button>(R.id.btnAccessSettings).setOnClickListener {
+            tools.openSettings(Settings.ACTION_ACCESSIBILITY_SETTINGS)
+        }
 
         // زر لكل ثيم
         val themes = findViewById<LinearLayout>(R.id.themeList)
@@ -113,6 +124,43 @@ class SettingsActivity : ThemedActivity() {
         }
         click(R.id.btnBrightnessPermission) {
             tools.openSettings(Settings.ACTION_MANAGE_WRITE_SETTINGS, forThisApp = true)
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        showServiceState()
+        // الخدمة قد تتصل بعد لحظة
+        findViewById<TextView>(R.id.autoStatus).postDelayed({ showServiceState() }, 1000L)
+    }
+
+    private fun showServiceState() {
+        findViewById<TextView>(R.id.autoStatus).setText(
+            when {
+                GameAccessService.instance != null -> R.string.service_on
+                GameAccessService.isEnabled(this) -> R.string.service_stuck
+                else -> R.string.service_off
+            }
+        )
+    }
+
+    /** يفعّل خدمة الوصول عن طريق Shizuku، دون المرور بصفحات الإعدادات */
+    private fun enableService() {
+        if (ShizukuShell.state(this) != ShizukuState.READY) {
+            toast(R.string.need_shizuku)
+            BoostActivity.start(this)
+            return
+        }
+        val component = GameAccessService.component(this)
+        ShizukuShell.execute(this, { run ->
+            val key = "enabled_accessibility_services"
+            val current = run(ShellCommands.getSecure(key))
+            if (!current.success) return@execute false
+            run(ShellCommands.putSecure(key, ShellCommands.addService(current.output, component))).success &&
+                run(ShellCommands.putSecure("accessibility_enabled", "1")).success
+        }) { ok ->
+            if (ok != true) toast(R.string.action_failed)
+            findViewById<TextView>(R.id.autoStatus).postDelayed({ showServiceState() }, 800L)
         }
     }
 

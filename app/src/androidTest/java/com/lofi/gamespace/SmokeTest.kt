@@ -59,7 +59,7 @@ class SmokeTest {
         device.waitForIdle()
         find(By.res(pkg, "btnDnd")).click()
         start(SettingsActivity::class.java)
-        find(By.res(pkg, "switchAutoSidebar"))
+        find(By.res(pkg, "switchAutoMode"))
         shot("04-settings")
     }
 

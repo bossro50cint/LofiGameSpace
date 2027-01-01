@@ -1,7 +1,10 @@
-package com.lofi.gamespace
+package com.lofi.gamespace.auto
 
 import android.content.Context
 import android.provider.Settings
+import com.lofi.gamespace.GameManager
+import com.lofi.gamespace.GamingToolsManager
+import com.lofi.gamespace.SettingsManager
 import com.lofi.gamespace.overlay.OverlayService
 import com.lofi.gamespace.shell.Booster
 import com.lofi.gamespace.shell.ShizukuShell
