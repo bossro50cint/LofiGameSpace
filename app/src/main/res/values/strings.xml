@@ -167,12 +167,6 @@
     <string name="boost_not_game">This app does not identify itself as a game, so Android will not boost it</string>
     <string name="use_shizuku">Use Shizuku</string>
     <string name="overlay_explanation_go">The sidebar needs “Display over other apps”. On Android Go this page is sometimes unavailable; if so, Shizuku can grant it.</string>
-    <string name="service_on">Auto mode service is on ✓</string>
-    <string name="service_off">Auto mode service is off</string>
-    <string name="service_stuck">The service is stuck. Turn it off and on in Accessibility settings.</string>
-    <string name="service_enable">Turn on with Shizuku</string>
-    <string name="service_settings">Accessibility settings</string>
-    <string name="access_description">Lets Neonix see which app is open, to apply your game settings. It does not read what is on the screen and does not touch it.</string>
     <string name="save">Save</string>
     <string name="cancel">Cancel</string>
     <string name="info_show">Info bar</string>
@@ -202,8 +196,4 @@
     <string name="theme_purple">Purple</string>
     <string name="theme_gold">Gold</string>
     <string name="theme_selected">✓ %1$s</string>
-    <string name="auto_title">Auto game mode</string>
-    <string name="auto_mode">Apply game settings when a game opens</string>
-    <string name="auto_ram">Also free RAM (needs Shizuku)</string>
-    <string name="auto_note">Needs the service below. Silence and brightness follow the game profile (Performance silences notifications), and are restored when you leave the game. Without Shizuku, Android 13 may say “Restricted setting”: open the app info page for Neonix, tap ⋮, then “Allow restricted settings”.</string>
 </resources>

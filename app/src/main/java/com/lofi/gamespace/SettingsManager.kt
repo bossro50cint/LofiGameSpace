@@ -104,14 +104,6 @@ class SettingsManager(context: Context) {
         get() = AppTheme.values().getOrElse(prefs.getInt("theme", 0)) { AppTheme.RED }
         set(value) = prefs.edit().putInt("theme", value.ordinal).apply()
 
-    var autoMode: Boolean
-        get() = prefs.getBoolean("auto_mode", true)
-        set(value) = prefs.edit().putBoolean("auto_mode", value).apply()
-
-    var autoFreeRam: Boolean
-        get() = prefs.getBoolean("auto_free_ram", true)
-        set(value) = prefs.edit().putBoolean("auto_free_ram", value).apply()
-
     var crosshairStyle: Int
         get() = prefs.getInt("crosshair_style", 0)
         set(value) = prefs.edit().putInt("crosshair_style", value).apply()

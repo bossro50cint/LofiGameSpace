@@ -59,7 +59,7 @@ class SmokeTest {
         device.waitForIdle()
         find(By.res(pkg, "btnDnd")).click()
         start(SettingsActivity::class.java)
-        find(By.res(pkg, "switchAutoMode"))
+        find(By.res(pkg, "themeList"))
         shot("04-settings")
     }
 
@@ -195,7 +195,7 @@ class SmokeTest {
             openHome()
             shot("17-blue-home")
             start(SettingsActivity::class.java)
-            find(By.res(pkg, "switchAutoMode"))
+            find(By.res(pkg, "themeList"))
             shot("18-blue-settings")
             com.lofi.gamespace.overlay.OverlayService.start(context)
             device.pressHome()

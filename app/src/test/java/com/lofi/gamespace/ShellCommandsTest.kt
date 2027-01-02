@@ -51,11 +51,4 @@ class ShellCommandsTest {
         assertFalse(ShellCommands.isValidPackage("nodots"))
     }
 
-    @Test
-    fun addsOurServiceWithoutRemovingOthers() {
-        val ours = "com.lofi.gamespace/com.lofi.gamespace.auto.GameAccessService"
-        assertEquals(ours, ShellCommands.addService("null\n", ours))
-        assertEquals("a.b/.C:$ours", ShellCommands.addService("a.b/.C\n", ours))
-        assertEquals("a.b/.C:$ours", ShellCommands.addService("a.b/.C:$ours", ours))
-    }
 }

@@ -89,14 +89,4 @@ object ShellCommands {
         return ((newest.coerceAtLeast(0L) * 1000 + millis / 2) / millis).toInt()
     }
 
-    // ---------- خدمة الوصول ----------
-    fun getSecure(key: String): Array<String> = command("settings", "get", "secure", key)
-
-    fun putSecure(key: String, value: String): Array<String> = command("settings", "put", "secure", key, value)
-
-    /** يضيف خدمتنا إلى القائمة دون حذف خدمات المستخدم الأخرى */
-    fun addService(current: String, component: String): String {
-        val services = current.trim().split(':').filter { it.isNotEmpty() && it != "null" }
-        return (if (component in services) services else services + component).joinToString(":")
-    }
 }

@@ -26,38 +26,6 @@
 
         <TextView
             style="@style/Widget.Neonix.Section"
-            android:text="@string/auto_title" />
-
-        <com.google.android.material.switchmaterial.SwitchMaterial
-            android:id="@+id/switchAutoMode"
-            style="@style/Widget.Neonix.Switch"
-            android:text="@string/auto_mode" />
-
-        <com.google.android.material.switchmaterial.SwitchMaterial
-            android:id="@+id/switchAutoRam"
-            style="@style/Widget.Neonix.Switch"
-            android:text="@string/auto_ram" />
-
-        <TextView
-            style="@style/Widget.Neonix.Note"
-            android:text="@string/auto_note" />
-
-        <TextView
-            android:id="@+id/autoStatus"
-            style="@style/Widget.Neonix.Note" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnEnableService"
-            style="@style/Widget.Neonix.Button.Wide"
-            android:text="@string/service_enable" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnAccessSettings"
-            style="@style/Widget.Neonix.Button.Wide"
-            android:text="@string/service_settings" />
-
-        <TextView
-            style="@style/Widget.Neonix.Section"
             android:text="@string/crosshair_title" />
 
         <com.google.android.material.button.MaterialButton

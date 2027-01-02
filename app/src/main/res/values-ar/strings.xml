@@ -166,12 +166,6 @@
     <string name="boost_not_game">هذا التطبيق لا يعرّف نفسه كلعبة، لذلك لن يسرّعه أندرويد</string>
     <string name="use_shizuku">استخدم Shizuku</string>
     <string name="overlay_explanation_go">الشريط الجانبي يحتاج إذن «الظهور فوق التطبيقات». على Android Go تكون صفحة الإذن غير متاحة أحيانًا، وعندها يمنحه Shizuku.</string>
-    <string name="service_on">خدمة الوضع التلقائي مفعّلة ✓</string>
-    <string name="service_off">خدمة الوضع التلقائي غير مفعّلة</string>
-    <string name="service_stuck">الخدمة متوقفة. أطفئها ثم شغّلها من إعدادات إمكانية الوصول.</string>
-    <string name="service_enable">تفعيل عن طريق Shizuku</string>
-    <string name="service_settings">إعدادات إمكانية الوصول</string>
-    <string name="access_description">تسمح لـ Neonix بمعرفة التطبيق المفتوح لتطبيق إعدادات اللعبة. لا تقرأ ما في الشاشة ولا تلمسها.</string>
     <string name="save">حفظ</string>
     <string name="cancel">إلغاء</string>
     <string name="info_show">شريط المعلومات</string>
@@ -201,8 +195,4 @@
     <string name="theme_purple">بنفسجي</string>
     <string name="theme_gold">ذهبي</string>
     <string name="theme_selected">✓ %1$s</string>
-    <string name="auto_title">وضع اللعب التلقائي</string>
-    <string name="auto_mode">تطبيق إعدادات اللعبة عند فتحها</string>
-    <string name="auto_ram">وتفريغ الرام أيضًا (يحتاج Shizuku)</string>
-    <string name="auto_note">يحتاج الخدمة التي بالأسفل. الصامت والسطوع حسب ملف اللعبة (ملف الأداء يُسكت الإشعارات)، وتعود إعداداتك عند الخروج من اللعبة. بدون Shizuku قد يظهر في أندرويد 13 «إعداد مقيّد»: افتح معلومات تطبيق Neonix واضغط ⋮ ثم «السماح بالإعدادات المقيّدة».</string>
 </resources>

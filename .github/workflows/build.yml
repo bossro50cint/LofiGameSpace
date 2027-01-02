@@ -14,6 +14,12 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+      - name: Restore signing key
+        uses: actions/cache/restore@v5
+        with:
+          path: signing
+          key: signing-key-v1
+          fail-on-cache-miss: true
       - name: Unit tests
         run: bash gradlew :app:testDebugUnitTest
       - name: Enable KVM
@@ -75,4 +81,4 @@ jobs:
           cp app/build/outputs/apk/release/app-release.apk Neonix.apk
           gh release create "build-${{ github.run_number }}" Neonix.apk \
             --title "Neonix build ${{ github.run_number }}" \
-            --notes "Neonix 2.0" --latest
+            --notes "Neonix 2.0.1" --latest

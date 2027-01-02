@@ -12,6 +12,17 @@ run_tests() {
     return $code
 }
 
+# ملف APK النهائي يجب أن يثبَّت فوق النسخة 9 التي عند المستخدمين، وعلى هاتف نظيف
+bash gradlew :app:assembleRelease
+apk=app/build/outputs/apk/release/app-release.apk
+gh release download build-9 -p '*.apk' -O "$RUNNER_TEMP/old.apk"
+{ adb install "$RUNNER_TEMP/old.apk" && adb install -r "$apk" && echo "update over build 9: ok"; } \
+    > results/install.txt 2>&1 || status=1
+adb uninstall com.lofi.gamespace
+{ adb install "$apk" && echo "clean install: ok"; } >> results/install.txt 2>&1 || status=1
+adb uninstall com.lofi.gamespace
+cat results/install.txt
+
 # 1) التطبيق على هاتف بإعداداته العادية
 run_tests normal com.lofi.gamespace.SmokeTest || status=1
 
@@ -33,9 +44,6 @@ adb shell "${lib}lib/x86_64/libshizuku.so"
 
 bash gradlew :testgame:installDebug
 run_tests shizuku com.lofi.gamespace.BoostTest || status=1
-
-# وضع اللعب التلقائي (خدمة الوصول)
-run_tests auto com.lofi.gamespace.AutoModeTest || status=1
 
 # 3) للعلم فقط: هل تعمل اللقطة والتسجيل عندما تكون النوافذ مفعّلة؟
 run_tests windows-capture 'com.lofi.gamespace.SmokeTest#screenshotAndRecording' ||
