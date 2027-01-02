@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="6" failures="0" errors="0" skipped="0" time="134.397" timestamp="2027-01-02T08:37:22" hostname="localhost">
+  <testsuite name="com.lofi.gamespace.SmokeTest" tests="6" failures="0" errors="0" skipped="0" time="131.702" timestamp="2027-01-02T08:37:22" hostname="localhost">
+    <properties>
+      <property name="device" value="test(AVD) - 13" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="addAndRemoveGame" classname="com.lofi.gamespace.SmokeTest" time="24.46" />
+    <testcase name="screenshotAndRecording" classname="com.lofi.gamespace.SmokeTest" time="25.193" />
+    <testcase name="themeCrosshairAndInfoBar" classname="com.lofi.gamespace.SmokeTest" time="18.064" />
+    <testcase name="screensOpen" classname="com.lofi.gamespace.SmokeTest" time="10.688" />
+    <testcase name="floatingWindows" classname="com.lofi.gamespace.SmokeTest" time="39.532" />
+    <testcase name="arabicAndLandscape" classname="com.lofi.gamespace.SmokeTest" time="13.765" />
+  </testsuite>
+</testsuites>

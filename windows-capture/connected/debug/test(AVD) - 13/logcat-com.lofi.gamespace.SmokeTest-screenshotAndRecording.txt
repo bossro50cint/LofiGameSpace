@@ -1,0 +1,917 @@
+01-02 08:39:35.940  5776  5793 I TestRunner: started: screenshotAndRecording(com.lofi.gamespace.SmokeTest)
+01-02 08:39:35.943  5776  5793 I UiDevice: Creating a new instance, old instance exists: false
+01-02 08:39:35.948  1414  4148 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+01-02 08:39:35.949  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:35.949  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:35.963  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:35.963  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:35.963  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:35.963  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:35.969  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:35.970  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:35.970  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:35.970  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:35.970  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:35.971  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:35.971  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:35.971  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:35.971  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:35.972  5776  5795 V UiAutomation: Init UiAutomation@869b53f[id=2, flags=0]
+01-02 08:39:35.978  5063  5099 I A       : NGA disabled due to not being eligible.
+01-02 08:39:35.982  5776  5793 D UiDevice: Setting accessibility service flags: 65618
+01-02 08:39:35.983  1414  2322 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+01-02 08:39:35.983   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:35.983   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:35.983   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:35.984  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:35.984  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:35.984  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:35.984  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:35.984  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:35.988  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:35.988  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:35.989  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:35.995  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:35.995  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:35.996   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:35.996  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:35.996  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:35.997   764   764 V SafetyCenterAccessibilityListener: accessibility event occurred, safety center feature not enabled.
+01-02 08:39:35.997   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:36.000  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:36.000  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:36.000  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:36.001   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:36.009  5776  5793 D UiDevice: Executing shell command: appops set com.lofi.gamespace SYSTEM_ALERT_WINDOW allow
+01-02 08:39:36.035  5776  5793 D UiDevice: Executing shell command: appops set com.lofi.gamespace WRITE_SETTINGS allow
+01-02 08:39:36.047  5776  5793 D UiDevice: Executing shell command: cmd notification allow_dnd com.lofi.gamespace
+01-02 08:39:36.056  5776  5793 D UiDevice: Executing shell command: pm grant com.lofi.gamespace android.permission.POST_NOTIFICATIONS
+01-02 08:39:36.057  5776  5793 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+01-02 08:39:36.075  5776  5793 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+01-02 08:39:36.082  5776  5793 D UiDevice: Turning on screen.
+01-02 08:39:36.095   678   793 D SplashScreenView: Build android.window.SplashScreenView{d763212 V.E...... ......ID 0,0-0,0}
+01-02 08:39:36.095   678   793 D SplashScreenView: Icon: view: null drawable: null size: 0
+01-02 08:39:36.095   678   793 D SplashScreenView: Branding: view: android.view.View{a80fde3 G.ED..... ......I. 0,0-0,0 #10204dc android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+01-02 08:39:36.096   678   800 W Parcel  : Expecting binder but got null!
+01-02 08:39:36.098  1095  1095 D MainContentCaptureSession: Flushing 22 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:36.100  4212  4253 V Service : Add 0:com.lofi.gamespace to power save temp whitelist for 30s
+01-02 08:39:36.102  5776  5788 D ShizukuProvider: sendBinder is called when already a living binder
+01-02 08:39:36.102  4212  4253 I Service : send binder to user app com.lofi.gamespace in user 0
+01-02 08:39:36.116  5776  5825 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+01-02 08:39:36.120  5776  5825 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+01-02 08:39:36.122  5776  5825 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+01-02 08:39:36.154  1095  1497 D EGL_emulation: app_time_stats: avg=613.27ms min=228.56ms max=997.97ms count=2
+01-02 08:39:36.243  5776  5776 W .lofi.gamespace: Verification of void com.lofi.gamespace.MainActivity.askForOverlay() took 113.809ms (852.30 bytecodes/s) (3504B approximate peak alloc)
+01-02 08:39:36.254   490  2066 W Binder  : Caught a RuntimeException from the binder stub implementation.
+01-02 08:39:36.254   490  2066 W Binder  : java.lang.ArrayIndexOutOfBoundsException: Array index out of range: 0
+01-02 08:39:36.254   490  2066 W Binder  : 	at android.util.ArraySet.valueAt(ArraySet.java:422)
+01-02 08:39:36.254   490  2066 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.updateContentCaptureOptions(ContentCapturePerUserService.java:733)
+01-02 08:39:36.254   490  2066 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.setContentCaptureWhitelist(ContentCapturePerUserService.java:646)
+01-02 08:39:36.254   490  2066 W Binder  : 	at android.service.contentcapture.IContentCaptureServiceCallback$Stub.onTransact(IContentCaptureServiceCallback.java:115)
+01-02 08:39:36.254   490  2066 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+01-02 08:39:36.254   490  2066 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1244)
+01-02 08:39:36.288   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7930
+01-02 08:39:36.289   362   374 W TransactionTracing: Could not find layer handle 0x722c235a5a10
+01-02 08:39:36.289   362   374 W TransactionTracing: Could not find layer handle 0x722c235a5a10
+01-02 08:39:36.289   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7930
+01-02 08:39:36.290  1095  1095 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARING
+01-02 08:39:36.291  1095  1095 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARED
+01-02 08:39:36.319  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@a58c172 in: PRE_ON_CREATE
+01-02 08:39:36.352  5776  5776 W .lofi.gamespace: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+01-02 08:39:36.354  5776  5776 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10178; state: ENABLED
+01-02 08:39:36.356  5776  5776 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10178; state: ENABLED
+01-02 08:39:36.432  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@a58c172 in: CREATED
+01-02 08:39:36.437   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6910
+01-02 08:39:36.441  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@a58c172 in: STARTED
+01-02 08:39:36.480  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@a58c172 in: RESUMED
+01-02 08:39:36.483  5776  5776 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10178; state: DISABLED
+01-02 08:39:36.489  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E']].
+01-02 08:39:36.489  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E'].
+01-02 08:39:36.490  5776  5793 W UiDevice: Active window root not found.
+01-02 08:39:36.494  5776  5824 W Parcel  : Expecting binder but got null!
+01-02 08:39:36.494  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Home, displayId=0, id=48, taskId=6, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,1080,2280)), bounds=Rect(0, 0 - 1080, 2280), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:36.503  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E'].
+01-02 08:39:36.584   362   432 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10178 pid=5776
+01-02 08:39:36.584   362   432 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10178 => denied (790 us)
+01-02 08:39:36.585   362   372 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10178 pid=0
+01-02 08:39:36.585   362   372 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10178 => denied (2227 us)
+01-02 08:39:36.585   362   372 W ServiceManager: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10178 pid=0
+01-02 08:39:36.585   362   372 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10178 => denied (78 us)
+01-02 08:39:36.585   362   432 W ServiceManager: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10178 pid=5776
+01-02 08:39:36.585   362   432 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10178 => denied (1380 us)
+01-02 08:39:36.585   362   432 W ServiceManager: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10178 pid=5776
+01-02 08:39:36.585   362   432 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10178 => denied (24 us)
+01-02 08:39:36.596   362   372 W ServiceManager: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10178 pid=0
+01-02 08:39:36.596   362   372 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10178 => denied (10717 us)
+01-02 08:39:36.605  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E'].
+01-02 08:39:36.618  5776  5824 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:39:36.635  5776  5824 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-02 08:39:36.637  5776  5824 D EGL_emulation: eglCreateContext: 0x7a9ff2a23f90: maj 3 min 0 rcv 3
+01-02 08:39:36.642  5776  5824 D EGL_emulation: eglMakeCurrent: 0x7a9ff2a23f90: ver 3 0 (tinfo 0x7aa219b69080) (first time)
+01-02 08:39:36.683   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:39:36.683  5776  5824 I Gralloc4: mapper 4.x is not supported
+01-02 08:39:36.712   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device VINTF manifest.
+01-02 08:39:36.715   127   127 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+01-02 08:39:36.716  5776  5824 W Gralloc4: allocator 4.x is not supported
+01-02 08:39:36.720   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7d50
+01-02 08:39:36.720   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7d50
+01-02 08:39:36.737  5776  5824 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:39:37.411  5776  5776 I Choreographer: Skipped 53 frames!  The application may be doing too much work on its main thread.
+01-02 08:39:37.430  5776  5835 I OpenGLRenderer: Davey! duration=999ms; Flags=1, FrameTimelineVsyncId=16037, IntendedVsync=129487466830, Vsync=129570800160, InputEventId=0, HandleInputStart=129575229595, AnimationStart=129575231898, PerformTraversalsStart=129575497382, DrawStart=129808382947, FrameDeadline=129504133496, FrameInterval=129575216846, FrameStartTime=16666666, SyncQueued=129824880688, SyncStart=129825142483, IssueDrawCommandsStart=129825293267, SwapBuffers=130353963388, FrameCompleted=130487726369, DequeueBufferDuration=4857, QueueBufferDuration=2571160, GpuCompleted=130487726369, SwapBuffersCompleted=130479926570, DisplayPresentTime=0, CommandSubmissionCompleted=130353963388,
+01-02 08:39:37.435   490   509 W ziparchive: Unable to open '/data/app/~~WOOL5KKTcZlIKNKfFs9qZw==/com.lofi.gamespace-8qPEJ7iS8LmdsohXVQnb1Q==/base.dm': No such file or directory
+01-02 08:39:37.446   490   509 I ActivityTaskManager: Displayed com.lofi.gamespace/.MainActivity: +1s330ms
+01-02 08:39:37.450   490   674 W InputManager-JNI: Input channel object '29e2550 Splash Screen com.lofi.gamespace (client)' was disposed without first being removed with the input manager!
+01-02 08:39:37.513   848   848 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-02 08:39:37.513   848   848 D MediaPlayerList: Name of package changed: com.lofi.gamespace
+01-02 08:39:37.527   490   576 I RoleService: Granting default roles...
+01-02 08:39:37.528   678   678 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+01-02 08:39:37.531   764  1295 I PermissionControllerServiceImpl: Updating user sensitive for uid 10178
+01-02 08:39:37.538   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7450
+01-02 08:39:37.539   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7c90
+01-02 08:39:37.539   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8890
+01-02 08:39:37.539   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7c90
+01-02 08:39:37.539   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7c90
+01-02 08:39:37.557  5776  5788 I OpenGLRenderer: Davey! duration=961ms; Flags=0, FrameTimelineVsyncId=16113, IntendedVsync=129587466826, Vsync=130470800124, InputEventId=0, HandleInputStart=130481493718, AnimationStart=130481496022, PerformTraversalsStart=130481917308, DrawStart=130482026690, FrameDeadline=130520800122, FrameInterval=130481181094, FrameStartTime=16666666, SyncQueued=130483819083, SyncStart=130483837140, IssueDrawCommandsStart=130506810673, SwapBuffers=130527805447, FrameCompleted=130549012706, DequeueBufferDuration=5348, QueueBufferDuration=790044, GpuCompleted=130548935802, SwapBuffersCompleted=130549012706, DisplayPresentTime=0, CommandSubmissionCompleted=130527805447,
+01-02 08:39:37.564   848   998 D BtGatt.ScanManager: uid 10120 isForeground true scanMode 1
+01-02 08:39:37.564   490   585 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS |
+01-02 08:39:37.565   848   998 D BtGatt.ScanManager: uid 10120 isForeground true scanMode -1
+01-02 08:39:37.569   848   998 D BtGatt.ScanManager: uid 10120 isForeground true scanMode 1
+01-02 08:39:37.569   848   998 D BtGatt.ScanManager: uid 10120 isForeground true scanMode -1
+01-02 08:39:37.581  1056  2499 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+01-02 08:39:37.584  5501  5844 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+01-02 08:39:37.586   883   883 D CarrierSvcBindHelper: onPackageModified: com.lofi.gamespace
+01-02 08:39:37.590   883   883 D CarrierSvcBindHelper: No carrier app for: 0
+01-02 08:39:37.591  1056  2499 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+01-02 08:39:37.598  1056  2499 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+01-02 08:39:37.625  1056  2499 I FontLog : Pulling font file for id = 25, cache size = 12 [CONTEXT service_id=132 ]
+01-02 08:39:37.630  1056  2499 I FontLog : Pulling font file for id = 25, cache size = 12 [CONTEXT service_id=132 ]
+01-02 08:39:37.652   764  5452 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+01-02 08:39:37.656   883   883 D ImsResolver: maybeAddedImsService, packageName: com.lofi.gamespace
+01-02 08:39:37.656  1095  1579 D OneSearchSuggestProvider: Shut down the binder channel
+01-02 08:39:37.666  1095  2187 I s.nexuslauncher: oneway function results for code 2 on binder at 0x7a9f82a64900 will be dropped but finished with status UNKNOWN_TRANSACTION
+01-02 08:39:37.684   362   374 W TransactionTracing: Could not find layer handle 0x722c235a3a30
+01-02 08:39:37.684   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7ff0
+01-02 08:39:37.692  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:39:37.695  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:39:37.695  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lofi.gamespace fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:39:37.695  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:39:37.696  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:39:37.750  1056  5479 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+01-02 08:39:37.757  5776  5793 W .lofi.gamespace: Accessing hidden method Landroid/view/MotionEvent;->setDisplayId(I)V (blocked,test-api, reflection, allowed)
+01-02 08:39:37.881  1056  1135 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-02 08:39:37.886  1056  5480 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-02 08:39:37.886  1056  1135 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-02 08:39:37.923  1493  4224 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-02 08:39:37.928  1493  4224 I Icing   : Indexing done com.google.android.gms-apps
+01-02 08:39:38.609  5776  5793 D UiDevice: Pressing home button.
+01-02 08:39:38.610  5776  5776 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10178; state: ENABLED
+01-02 08:39:38.629  5776  5824 W Parcel  : Expecting binder but got null!
+01-02 08:39:38.637   678   678 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:2
+01-02 08:39:38.642  1095  1095 D TaplTarget: Launcher.onNewIntent: Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10400100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras) }
+01-02 08:39:38.643  1095  1095 D MainContentCaptureSession: Flushing 21 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:38.649   678   678 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:2
+01-02 08:39:38.650   678   678 D vol.VolumeDialogImpl: dismissH: skipping dismiss because isAnimatingDismiss is true and showingStateInconsistent is false
+01-02 08:39:38.650   490  1453 W AppSearchIcing: icing-search-engine.cc:217: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+01-02 08:39:38.682  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:38.682  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:38.684  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:38.692  1095  1579 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=Q0{delegate=L0{logId=17, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=y1.J@3b444ac
+01-02 08:39:38.722  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:38.722  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:38.722   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:38.776  5063  5063 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+01-02 08:39:38.787  1095  1095 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARING
+01-02 08:39:38.789  1095  1095 D MainContentCaptureSession: Flushing 30 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARED
+01-02 08:39:38.800  5063  5063 W A       : Can't get WAA status for Mavatar!
+01-02 08:39:38.800  5063  5063 W A       : java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.apps.tiktok.dataservice.z.b(PG:1)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.apps.tiktok.dataservice.at.a(PG:1)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.apps.tiktok.tracing.ec.a(PG:2)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.aj.a(PG:2)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.ac.apply(PG:1)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.h.e(PG:2)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.j.run(PG:9)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.d.i(PG:1)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.d.l(PG:12)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.d.n(PG:2)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.i.f(PG:1)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.common.util.concurrent.j.run(PG:12)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+01-02 08:39:38.800  5063  5063 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+01-02 08:39:38.800  5063  5063 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+01-02 08:39:38.800  5063  5063 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+01-02 08:39:38.800  5063  5063 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+01-02 08:39:38.866  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:38.971  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E']].
+01-02 08:39:38.972  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:38.996  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:39:39.002  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:39:39.002  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:39:39.002  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:39:39.006  1095  1095 D MainContentCaptureSession: Flushing 0 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_ROOT
+01-02 08:39:39.010  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:39:39.012  1414  1414 W ContentCaptureService: handleSendEvents() received empty list of events
+01-02 08:39:39.066  1095  1095 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARING
+01-02 08:39:39.067  1095  1095 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARED
+01-02 08:39:39.215  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@a58c172 in: PAUSED
+01-02 08:39:39.219  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@a58c172 in: STOPPED
+01-02 08:39:39.226   678   800 D EGL_emulation: app_time_stats: avg=4911.06ms min=891.06ms max=8931.07ms count=2
+01-02 08:39:39.292  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:39.330   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:39.337   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6790
+01-02 08:39:39.340   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:39.354   490  1294 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:39:39.356   490  1294 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-02 08:39:39.357   490  1294 D EGL_emulation: eglCreateContext: 0x7a9ff2a508d0: maj 3 min 0 rcv 3
+01-02 08:39:39.359   490  1294 D EGL_emulation: eglMakeCurrent: 0x7a9ff2a508d0: ver 3 0 (tinfo 0x7aa1fdf25080) (first time)
+01-02 08:39:39.393  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:39.451  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:39.519   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:39.529   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:39.603  1293  1605 I CarrierServices: [37] fzj.run: delay time out, reset attempts 3 and process SIM event
+01-02 08:39:39.609  1293  1605 W CarrierServices: [37] fzg.a: (Sim): process intent: android.intent.action.SIM_STATE_CHANGED
+01-02 08:39:39.621  1293  1605 I CarrierServices: [37] fzg.o: (Sim): Processing an intent
+01-02 08:39:39.625  1293  1605 I CarrierServices: [37] fzg.z: (Sim): Ignoring duplicate SIM state: LOADED
+01-02 08:39:40.000  5776  5793 D UiObject2: Clicking on (1014, 796).
+01-02 08:39:40.029  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=133070, downTime=133070, deviceId=-1, source=0x1002, displayId=0, eventId=-786578080 }
+01-02 08:39:40.038  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=133107, downTime=133070, deviceId=-1, source=0x1002, displayId=0, eventId=-409390482 }
+01-02 08:39:40.053   362   370 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:39:40.054   678   678 I LatencyTracker: ACTION_SHOW_BACK_ARROW latency=22
+01-02 08:39:40.056   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(28)
+01-02 08:39:40.068   362   660 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:39:40.076  5776  5782 I .lofi.gamespace: Compiler allocated 4160KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+01-02 08:39:40.083  5776  5793 W GestureController: Gestures took longer than expected (82ms >> 16ms), device might be in a busy state.
+01-02 08:39:40.084  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E']].
+01-02 08:39:40.087  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:40.088   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8950
+01-02 08:39:40.088   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8950
+01-02 08:39:40.103  5776  5824 W Parcel  : Expecting binder but got null!
+01-02 08:39:40.121  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=61, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((948,730,1080,862)), bounds=Rect(948, 730 - 1080, 862), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:40.132  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:40.233  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:40.338   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7750
+01-02 08:39:40.347   678   800 D EGL_emulation: app_time_stats: avg=220.96ms min=1.42ms max=781.67ms count=5
+01-02 08:39:40.355  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=61, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((948,730,1080,862)), bounds=Rect(948, 730 - 1080, 862), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:40.405  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:40.506  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:40.536  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:40.559   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:40.564   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:41.099  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/btnScreenshot\E']].
+01-02 08:39:41.100  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/btnScreenshot\E'].
+01-02 08:39:41.104  5776  5793 D UiObject2: Clicking on (411, 839).
+01-02 08:39:41.134  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=411.0, y[0]=839.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=134173, downTime=134173, deviceId=-1, source=0x1002, displayId=0, eventId=-451958999 }
+01-02 08:39:41.135  5776  5776 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+01-02 08:39:41.140  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=411.0, y[0]=839.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=134209, downTime=134173, deviceId=-1, source=0x1002, displayId=0, eventId=-638537008 }
+01-02 08:39:41.162  5776  5793 W GestureController: Gestures took longer than expected (58ms >> 16ms), device might be in a busy state.
+01-02 08:39:41.162  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [TEXT='(?i)start now|start']].
+01-02 08:39:41.162  5776  5793 D UiDevice: Retrieving node with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:41.178   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(36)
+01-02 08:39:41.330  1095  1095 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:41.373  5776  5776 E RippleDrawable: The RippleDrawable.STYLE_PATTERNED animation is not supported for a non-hardware accelerated Canvas. Skipping animation.
+01-02 08:39:41.385  1095  1497 D EGL_emulation: app_time_stats: avg=524.98ms min=52.37ms max=2062.68ms count=5
+01-02 08:39:41.432  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=62, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((255,176,1080,2057)), bounds=Rect(255, 176 - 1080, 2057), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:41.443   490  1343 W InputManager-JNI: Input channel object '204fbf1 com.lofi.gamespace (client)' was disposed without first being removed with the input manager!
+01-02 08:39:41.450  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@d06254e in: PRE_ON_CREATE
+01-02 08:39:41.455   362   374 W TransactionTracing: Could not find layer handle 0x722c235a4870
+01-02 08:39:41.458   362   374 W TransactionTracing: Could not find layer handle 0x722c235a5fb0
+01-02 08:39:41.458   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7210
+01-02 08:39:41.467  5776  5793 D UiDevice: Node not found with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:41.502  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@d06254e in: CREATED
+01-02 08:39:41.515  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@d06254e in: STARTED
+01-02 08:39:41.516  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@d06254e in: RESUMED
+01-02 08:39:41.517  5776  5824 W Parcel  : Expecting binder but got null!
+01-02 08:39:41.523  5776  5863 D ProfileInstaller: Installing profile for com.lofi.gamespace
+01-02 08:39:41.543   362   374 W TransactionTracing: Could not find layer handle 0x722c2359c4d0
+01-02 08:39:41.543   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8350
+01-02 08:39:41.544   362   374 W TransactionTracing: Could not find layer handle 0x722c235a72d0
+01-02 08:39:41.567  5776  5793 D UiDevice: Retrieving node with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:41.705  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@d06254e in: PAUSED
+01-02 08:39:41.722   678   800 D EGL_emulation: app_time_stats: avg=458.45ms min=46.65ms max=1118.42ms count=3
+01-02 08:39:41.737   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7210
+01-02 08:39:41.741   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7c30
+01-02 08:39:41.741   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7210
+01-02 08:39:41.742   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7c30
+01-02 08:39:41.803   678   800 W Parcel  : Expecting binder but got null!
+01-02 08:39:41.813   678   800 W Parcel  : Expecting binder but got null!
+01-02 08:39:41.841   362   374 W TransactionTracing: Could not find layer handle 0x722c235a4750
+01-02 08:39:41.841   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8d10
+01-02 08:39:42.065   490   509 I ActivityTaskManager: Displayed com.android.systemui/.media.MediaProjectionPermissionActivity: +717ms
+01-02 08:39:42.519  5776  5793 D UiObject2: Clicking on (842, 1471).
+01-02 08:39:42.554  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=842.0, y[0]=1471.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=135589, downTime=135589, deviceId=-1, source=0x1002, displayId=0, eventId=-806594367 }
+01-02 08:39:42.558  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=842.0, y[0]=1471.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=135624, downTime=135589, deviceId=-1, source=0x1002, displayId=0, eventId=-285148601 }
+01-02 08:39:42.607  5776  5793 W GestureController: Gestures took longer than expected (87ms >> 16ms), device might be in a busy state.
+01-02 08:39:42.607  5776  5793 D UiDevice: Executing shell command: ls /sdcard/Pictures/Neonix
+01-02 08:39:42.631   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(11)
+01-02 08:39:42.827  5501  5501 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10085; state: ENABLED
+01-02 08:39:42.827  5501  5501 I ProvidersCache: Updating roots due to change on user 0at content://com.google.android.apps.docs.storage/root
+01-02 08:39:42.836   490  2061 W InputManager-JNI: Input channel object '7e9c7a5 Sys2017:com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:39:42.902   362   374 W TransactionTracing: Could not find layer handle 0x722c235a78d0
+01-02 08:39:42.902   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8350
+01-02 08:39:42.913  5501  5501 I ProvidersCache: Updating roots due to change on user 0at content://com.android.externalstorage.documents
+01-02 08:39:42.917  5501  5877 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+01-02 08:39:43.031   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6790
+01-02 08:39:43.033   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6fd0
+01-02 08:39:43.038  5776  5776 D CompatibilityChangeReporter: Compat change id reported: 78294732; UID 10178; state: ENABLED
+01-02 08:39:43.102   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8950
+01-02 08:39:43.102   362   374 W TransactionTracing: Could not find layer handle 0x722c235a83b0
+01-02 08:39:43.102   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8950
+01-02 08:39:43.111  1095  1102 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 64440(2666KB) AllocSpace objects, 17(1172KB) LOS objects, 49% free, 5595KB/10MB, paused 27us,12us total 204.655ms
+01-02 08:39:43.115  1095  1104 W System  : A resource failed to call release.
+01-02 08:39:43.115  1095  1104 W System  : A resource failed to call release.
+01-02 08:39:43.115  1095  1104 W System  : A resource failed to call release.
+01-02 08:39:43.265   490   513 W system_server: Long monitor contention with owner binder:490_1A (2172) at android.window.TaskSnapshot com.android.server.wm.TaskSnapshotCache.getSnapshot(int, int, boolean, boolean)(TaskSnapshotCache.java:68) waiters=0 in void com.android.server.wm.InputMonitor$UpdateInputWindows.run() for 124ms
+01-02 08:39:43.313   490  1422 W system_server: Long monitor contention with owner binder:490_1A (2172) at android.window.TaskSnapshot com.android.server.wm.TaskSnapshotCache.getSnapshot(int, int, boolean, boolean)(TaskSnapshotCache.java:68) waiters=2 in int com.android.server.wm.WindowManagerService.relayoutWindow(com.android.server.wm.Session, android.view.IWindow, android.view.WindowManager$LayoutParams, int, int, int, int, int, int, android.window.ClientWindowFrames, android.util.MergedConfiguration, android.view.SurfaceControl, android.view.InsetsState, android.view.InsetsSourceControl[], android.os.Bundle) for 206ms
+01-02 08:39:43.318   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8a70
+01-02 08:39:43.318   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8350
+01-02 08:39:43.334  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:39:43.338  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:39:43.338  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:39:43.338  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:39:43.342  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:39:43.353  1095  1095 D MainContentCaptureSession: Flushing 0 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_ROOT
+01-02 08:39:43.355  1414  1414 W ContentCaptureService: handleSendEvents() received empty list of events
+01-02 08:39:43.356   490   741 W InputManager-JNI: Input channel object 'b9a465d com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:39:43.412   362   374 W TransactionTracing: Could not find layer handle 0x722c2359fd70
+01-02 08:39:43.491  1095  1497 D EGL_emulation: app_time_stats: avg=1052.90ms min=45.52ms max=2060.29ms count=2
+01-02 08:39:43.558  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:43.609   678   800 D EGL_emulation: app_time_stats: avg=943.46ms min=818.61ms max=1068.30ms count=2
+01-02 08:39:43.668   490  1343 D ConnectivityService: requestNetwork for uid/pid:10111/1080 activeRequest: null callbackRequest: 165 [NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+01-02 08:39:43.674   490   618 D ConnectivityService: NetReassign [166 : null → 100] [c 0] [a 1] [i 0]
+01-02 08:39:43.677   490   611 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-02 08:39:43.677   490   611 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-02 08:39:43.677   490   611 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-02 08:39:43.677   490   611 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-02 08:39:43.749  1095  1095 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:43.755  1080  1080 I DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.startWork:66 starting work
+01-02 08:39:43.758  1080  1231 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+01-02 08:39:43.760  1080  1231 I DialerCachedVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.CachedVerifiedNumberProvider.refreshConstellationInfo:190 Retrieving constellation info and refreshing the cache.
+01-02 08:39:43.761   490  1453 W AppSearchIcing: icing-search-engine.cc:217: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+01-02 08:39:43.762  1095  1579 D OneSearchSuggestProvider: Established or reuse existing binder channel authority=com.google.android.googlequicksearchbox
+01-02 08:39:43.804  5063  5063 W A       : Can't get WAA status for Mavatar!
+01-02 08:39:43.804  5063  5063 W A       : java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.apps.tiktok.dataservice.z.b(PG:1)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.apps.tiktok.dataservice.at.a(PG:1)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.apps.tiktok.tracing.ec.a(PG:2)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.aj.a(PG:2)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.ac.apply(PG:1)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.h.e(PG:2)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.j.run(PG:9)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.d.i(PG:1)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.d.l(PG:12)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.d.n(PG:2)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.i.f(PG:1)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.common.util.concurrent.j.run(PG:12)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+01-02 08:39:43.804  5063  5063 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+01-02 08:39:43.804  5063  5063 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+01-02 08:39:43.804  5063  5063 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+01-02 08:39:43.804  5063  5063 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+01-02 08:39:43.812   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:43.819   490  5883 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:39:43.824   490  5883 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-02 08:39:43.825   490  5883 D EGL_emulation: eglCreateContext: 0x7a9ff2a51290: maj 3 min 0 rcv 3
+01-02 08:39:43.828   490  5883 D EGL_emulation: eglMakeCurrent: 0x7a9ff2a51290: ver 3 0 (tinfo 0x7aa1fdf25100) (first time)
+01-02 08:39:43.844   490   513 W system_server: Long monitor contention with owner binder:490_A (1343) at void com.android.server.wm.ActivityClientController.activityPaused(android.os.IBinder)(ActivityClientController.java:193) waiters=0 in void com.android.server.wm.InputMonitor$UpdateInputWindows.run() for 148ms
+01-02 08:39:43.845  1493  1493 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+01-02 08:39:43.845  1493  1493 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+01-02 08:39:43.895   490  2061 W system_server: Long monitor contention with owner binder:490_A (1343) at void com.android.server.wm.ActivityClientController.activityPaused(android.os.IBinder)(ActivityClientController.java:193) waiters=1 in void com.android.server.wm.ActivityClientController.activityResumed(android.os.IBinder, boolean) for 132ms
+01-02 08:39:43.914  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:43.914  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:43.914  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:43.914  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:43.915  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:43.919   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7d50
+01-02 08:39:43.919   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7d50
+01-02 08:39:43.924   490  2389 W system_server: Long monitor contention with owner binder:490_A (1343) at void com.android.server.wm.ActivityClientController.activityPaused(android.os.IBinder)(ActivityClientController.java:193) waiters=3 in int com.android.server.wm.WindowManagerService$LocalService.getDisplayIdForWindow(android.os.IBinder) for 123ms
+01-02 08:39:43.937  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@d06254e in: STOPPED
+01-02 08:39:43.937  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@d06254e in: DESTROYED
+01-02 08:39:43.938   490  2276 W InputManager-JNI: Input channel object 'bce1540 com.lofi.gamespace/com.lofi.gamespace.capture.CaptureRequestActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:39:43.970   362   374 W TransactionTracing: Could not find layer handle 0x722c235a79f0
+01-02 08:39:43.978   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8fb0
+01-02 08:39:43.978   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8fb0
+01-02 08:39:43.987   490  2172 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:39:44.012   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7450
+01-02 08:39:44.013   362   374 W TransactionTracing: Could not find layer handle 0x722c235a9310
+01-02 08:39:44.037  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:44.098   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:44.121   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:44.169  1493  1493 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-02 08:39:44.169  1493  1493 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-02 08:39:44.207   490   501 I system_server: NativeAlloc concurrent copying GC freed 393823(15MB) AllocSpace objects, 20(400KB) LOS objects, 49% free, 21MB/43MB, paused 63us,50us total 736.890ms
+01-02 08:39:44.208  1493  1493 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-02 08:39:44.214  1493  4224 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+01-02 08:39:44.214  1493  4224 E constellation: acwp: Stored private key deleted
+01-02 08:39:44.214  1493  4224 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 08:39:44.214  1493  4224 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-02 08:39:44.214  1493  4224 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+01-02 08:39:44.214  1493  4224 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+01-02 08:39:44.214  1493  4224 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-02 08:39:44.214  1493  4224 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+01-02 08:39:44.214  1493  4224 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-02 08:39:44.214  1493  4224 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-02 08:39:44.214  1493  4224 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-02 08:39:44.214  1493  4224 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+01-02 08:39:44.214  1493  4224 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+01-02 08:39:44.214  1493  4224 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-02 08:39:44.214  1493  4224 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: nkq: 5004:
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+01-02 08:39:44.216  1080  1230 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1244)
+01-02 08:39:44.228  1080  1230 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+01-02 08:39:44.231  1080  1217 I WM-WorkerWrapper: Worker result RETRY for Work [ id=e819b9cc-b9cb-4472-b54f-95e4b446842f, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+01-02 08:39:44.257   281   281 D Zygote  : Forked child process 5885
+01-02 08:39:44.268  5885  5885 I oid.apps.photos: Using CollectorTypeCC GC.
+01-02 08:39:44.269  5885  5885 W oid.apps.photos: Unexpected CPU variant for x86: x86_64.
+01-02 08:39:44.269  5885  5885 W oid.apps.photos: Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 08:39:44.277   393   408 I adbd    : jdwp connection from 5885
+01-02 08:39:44.283  4212  4253 V BinderSender: Uid 10141 starts
+01-02 08:39:44.284  4212  4253 V BinderSender: Uid 10141 already starts
+01-02 08:39:44.300  5885  5885 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10141; state: ENABLED
+01-02 08:39:44.306  5885  5885 D nativeloader: Configuring classloader-namespace for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/app/Photos/lib/x86_64:/product/app/Photos/Photos.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.apps.photos
+01-02 08:39:44.307  5885  5885 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/app/Photos/lib/x86_64:/product/app/Photos/Photos.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.apps.photos
+01-02 08:39:44.307  5885  5885 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/app/Photos/lib/x86_64:/product/app/Photos/Photos.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.apps.photos
+01-02 08:39:44.320  5885  5885 D nativeloader: Configuring vendor-classloader-namespace for unbundled product apk /product/app/Photos/Photos.apk. target_sdk_version=33, uses_libraries=, library_path=/product/app/Photos/lib/x86_64:/product/app/Photos/Photos.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.apps.photos:/product/lib64:/system/product/lib64
+01-02 08:39:44.344   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:44.351   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:44.354  5885  5885 V GraphicsEnvironment: ANGLE Developer option for 'com.google.android.apps.photos' set to: 'default'
+01-02 08:39:44.355  5885  5885 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.apps.photos: false
+01-02 08:39:44.355  5885  5885 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+01-02 08:39:44.356  5885  5885 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+01-02 08:39:44.356  5885  5885 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+01-02 08:39:44.385   678   678 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:44.579  5885  5885 W oid.apps.photos: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (max-target-o, reflection, denied)
+01-02 08:39:44.580  5885  5885 W oid.apps.photos: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+01-02 08:39:44.580  5885  5885 W oid.apps.photos: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+01-02 08:39:44.598  5885  5885 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10141; state: ENABLED
+01-02 08:39:44.649  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E']].
+01-02 08:39:44.649  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:44.687  5885  5907 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10141; state: ENABLED
+01-02 08:39:44.699   490   741 D ConnectivityService: requestNetwork for uid/pid:10141/5885 activeRequest: null callbackRequest: 167 [NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+01-02 08:39:44.700   490   618 D ConnectivityService: NetReassign [168 : null → 100] [c 0] [a 1] [i 0]
+01-02 08:39:44.701   490   611 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:39:44.701   490   611 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:39:44.701   490   611 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:39:44.702   490   611 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:39:44.718  1413  4228 W MediaProvider: isAppCloneUserPair for user 0: false
+01-02 08:39:44.733  1413  4228 I MediaProvider: Open with lower FS for /storage/emulated/0/Pictures/Neonix/.pending-1799483984-Neonix_1798879184686.png. Uid: 10178
+01-02 08:39:44.736  5885  5907 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10141; state: ENABLED
+01-02 08:39:44.751  1095  1095 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=TEXT_CHANGE
+01-02 08:39:44.779  1056  4758 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+01-02 08:39:44.806  1056  5582 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+01-02 08:39:44.940  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.020  5063  5102 I WorkerManager: dispose()
+01-02 08:39:45.041  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.046  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.147  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.152  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.253  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.257  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.322  1413  4228 D MediaProvider: Moving /storage/emulated/0/Pictures/Neonix/.pending-1799483984-Neonix_1798879184686.png to /storage/emulated/0/Pictures/Neonix/Neonix_1798879184686.png
+01-02 08:39:45.354  1056  5581 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 08:39:45.358  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.362  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.365  5776  5776 D CompatibilityChangeReporter: Compat change id reported: 147798919; UID 10178; state: ENABLED
+01-02 08:39:45.404  1095  1497 D EGL_emulation: app_time_stats: avg=478.17ms min=51.86ms max=1628.46ms count=4
+01-02 08:39:45.413   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6790
+01-02 08:39:45.414  5776  5884 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:39:45.430   362   374 W TransactionTracing: Could not find layer handle 0x722c235a79f0
+01-02 08:39:45.431   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7f90
+01-02 08:39:45.431   362   374 W TransactionTracing: Could not find layer handle 0x722c235a4210
+01-02 08:39:45.431   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8590
+01-02 08:39:45.432   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7990
+01-02 08:39:45.432   362   374 W TransactionTracing: Could not find layer handle 0x722c235a50b0
+01-02 08:39:45.438   678   800 W Parcel  : Expecting binder but got null!
+01-02 08:39:45.483  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:45.500   490   513 I InputManager: Not applying additional properties for display 2 because the pointer is currently targeting display 0.
+01-02 08:39:45.505  1413  1440 I FuseDaemon: Background concurrent copying GC freed 8407(434KB) AllocSpace objects, 5(2624KB) LOS objects, 49% free, 2320KB/4640KB, paused 21us,13us total 142.026ms
+01-02 08:39:45.511  1056  5582 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 92 uptime_millis: 92 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 08:39:45.658  1056  5582 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (2871) at int bytb.l(bysm, aphn)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):59) waiters=0 in void bysy.a(bypy, int, dhap) for 144ms
+01-02 08:39:45.697   678   800 D EGL_emulation: app_time_stats: avg=229.02ms min=2.92ms max=1276.23ms count=9
+01-02 08:39:45.819  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:45.845   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:45.848   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:46.037   848   998 D BtGatt.ScanManager: uid 10120 isForeground true scanMode 1
+01-02 08:39:46.038   848   998 D BtGatt.ScanManager: uid 10120 isForeground true scanMode -1
+01-02 08:39:46.257  5776  5793 D UiObject2: Clicking on (1014, 796).
+01-02 08:39:46.269  5776  5783 W .lofi.gamespace: Cleared Reference was only reachable from finalizer (only reported once)
+01-02 08:39:46.283  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=139327, downTime=139327, deviceId=-1, source=0x1002, displayId=0, eventId=-111000783 }
+01-02 08:39:46.294  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=139361, downTime=139327, deviceId=-1, source=0x1002, displayId=0, eventId=-182490556 }
+01-02 08:39:46.318  5776  5793 W GestureController: Gestures took longer than expected (60ms >> 16ms), device might be in a busy state.
+01-02 08:39:46.319  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E']].
+01-02 08:39:46.319  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:46.320  5776  5824 W Parcel  : Expecting binder but got null!
+01-02 08:39:46.434   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7990
+01-02 08:39:46.440  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=61, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((948,730,1080,862)), bounds=Rect(948, 730 - 1080, 862), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:46.552  5776  5782 I .lofi.gamespace: Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 08:39:46.591  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:46.638  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:46.664   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:46.667   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:46.692  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:46.701   678   800 D EGL_emulation: app_time_stats: avg=159.46ms min=6.04ms max=620.29ms count=6
+01-02 08:39:46.795  1493  1493 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+01-02 08:39:47.537  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/btnRecord\E']].
+01-02 08:39:47.537  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/btnRecord\E'].
+01-02 08:39:47.542  5776  5793 D UiObject2: Clicking on (667, 839).
+01-02 08:39:47.565  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=667.0, y[0]=839.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=140611, downTime=140611, deviceId=-1, source=0x1002, displayId=0, eventId=-931451621 }
+01-02 08:39:47.572  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=667.0, y[0]=839.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=140641, downTime=140611, deviceId=-1, source=0x1002, displayId=0, eventId=-616335594 }
+01-02 08:39:47.597  5776  5793 W GestureController: Gestures took longer than expected (56ms >> 16ms), device might be in a busy state.
+01-02 08:39:47.598  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [TEXT='(?i)start now|start']].
+01-02 08:39:47.598  5776  5793 D UiDevice: Retrieving node with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:47.615  5776  5824 D EGL_emulation: app_time_stats: avg=612.07ms min=134.62ms max=1089.52ms count=2
+01-02 08:39:47.632   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(37)
+01-02 08:39:47.661  1095  1095 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:47.714  5776  5776 E RippleDrawable: The RippleDrawable.STYLE_PATTERNED animation is not supported for a non-hardware accelerated Canvas. Skipping animation.
+01-02 08:39:47.718   490  2172 W InputManager-JNI: Input channel object '58f8b3b Toast (client)' was disposed without first being removed with the input manager!
+01-02 08:39:47.719   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(6)
+01-02 08:39:47.739  1095  1497 D EGL_emulation: app_time_stats: avg=2334.73ms min=2334.73ms max=2334.73ms count=1
+01-02 08:39:47.842  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=67, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((255,176,1080,2057)), bounds=Rect(255, 176 - 1080, 2057), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:47.844   490  2172 W InputManager-JNI: Input channel object '756ce34 com.lofi.gamespace (client)' was disposed without first being removed with the input manager!
+01-02 08:39:47.844  5776  5793 D UiDevice: Node not found with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:47.847  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@1ed26f7 in: PRE_ON_CREATE
+01-02 08:39:47.900   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8230
+01-02 08:39:47.900   362   374 W TransactionTracing: Could not find layer handle 0x722c235a9130
+01-02 08:39:47.900   362   374 W TransactionTracing: Could not find layer handle 0x722c235a9070
+01-02 08:39:47.900   362   374 W TransactionTracing: Could not find layer handle 0x722c235a9130
+01-02 08:39:47.902  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@1ed26f7 in: CREATED
+01-02 08:39:47.904  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@1ed26f7 in: STARTED
+01-02 08:39:47.905  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@1ed26f7 in: RESUMED
+01-02 08:39:47.907  5776  5824 W Parcel  : Expecting binder but got null!
+01-02 08:39:47.911  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@1ed26f7 in: PAUSED
+01-02 08:39:47.944  5776  5793 D UiDevice: Retrieving node with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:47.955   678   800 W Parcel  : Expecting binder but got null!
+01-02 08:39:47.963   678   800 W Parcel  : Expecting binder but got null!
+01-02 08:39:48.038   362   374 W TransactionTracing: Could not find layer handle 0x722c235a3a30
+01-02 08:39:48.038   362   374 W TransactionTracing: Could not find layer handle 0x722c235a4870
+01-02 08:39:48.053  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=67, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((255,176,1080,2057)), bounds=Rect(255, 176 - 1080, 2057), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:48.214   490   509 I ActivityTaskManager: Displayed com.android.systemui/.media.MediaProjectionPermissionActivity: +581ms
+01-02 08:39:48.448  5776  5793 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@4447b; boundsInParent: Rect(0, 0 - 1080, 66); boundsInScreen: Rect(0, 0 - 1080, 66); packageName: com.android.systemui; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.android.systemui:id/status_bar_container; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+01-02 08:39:48.449  5776  5793 W ByMatcher: Skipping null child (0 of 1)
+01-02 08:39:48.451  5776  5793 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@43cf9; boundsInParent: Rect(0, 0 - 1080, 66); boundsInScreen: Rect(0, 0 - 1080, 66); packageName: com.android.systemui; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+01-02 08:39:48.451  5776  5793 W ByMatcher: Skipping null child (0 of 2)
+01-02 08:39:48.451  5776  5793 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@4447b; boundsInParent: Rect(0, 0 - 1080, 66); boundsInScreen: Rect(0, 0 - 1080, 66); packageName: com.android.systemui; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.android.systemui:id/status_bar_container; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+01-02 08:39:48.451  5776  5793 W ByMatcher: Skipping null child (0 of 1)
+01-02 08:39:48.452  5776  5793 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cee; boundsInParent: Rect(0, 0 - 1080, 2280); boundsInScreen: Rect(0, 0 - 1080, 2280); packageName: com.google.android.apps.nexuslauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+01-02 08:39:48.452  5776  5793 W ByMatcher: Skipping null child (0 of 1)
+01-02 08:39:48.452  5776  5793 W ByMatcher: Node returned null child: android.view.accessibility.AccessibilityNodeInfo@80006cee; boundsInParent: Rect(0, 0 - 1080, 2280); boundsInScreen: Rect(0, 0 - 1080, 2280); packageName: com.google.android.apps.nexuslauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+01-02 08:39:48.452  5776  5793 W ByMatcher: Skipping null child (0 of 1)
+01-02 08:39:48.452  5776  5793 D UiDevice: Node not found with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:48.583  5776  5793 D UiDevice: Retrieving node with selector: BySelector [TEXT='(?i)start now|start'].
+01-02 08:39:48.585   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8c50
+01-02 08:39:48.585   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8c50
+01-02 08:39:48.675  5776  5793 D UiObject2: Clicking on (842, 1471).
+01-02 08:39:48.723   678   800 D EGL_emulation: app_time_stats: avg=2022.33ms min=2022.33ms max=2022.33ms count=1
+01-02 08:39:48.727  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=842.0, y[0]=1471.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=141745, downTime=141745, deviceId=-1, source=0x1002, displayId=0, eventId=-762162075 }
+01-02 08:39:48.729   678   678 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+01-02 08:39:48.738  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=842.0, y[0]=1471.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=141806, downTime=141745, deviceId=-1, source=0x1002, displayId=0, eventId=-852545566 }
+01-02 08:39:48.811  5776  5793 W GestureController: Gestures took longer than expected (136ms >> 16ms), device might be in a busy state.
+01-02 08:39:48.873   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(11)
+01-02 08:39:48.962   490   505 W InputManager-JNI: Input channel object 'e945ef5 Sys2017:com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:39:48.974   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8f50
+01-02 08:39:48.974   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8ad0
+01-02 08:39:49.215  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:39:49.216  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:39:49.216  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:39:49.216  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:39:49.216  1095  1095 D MainContentCaptureSession: Flushing 0 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_ROOT
+01-02 08:39:49.217  1414  1414 W ContentCaptureService: handleSendEvents() received empty list of events
+01-02 08:39:49.220  1382  1382 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:39:49.247   362   374 W TransactionTracing: Could not find layer handle 0x722c235a8d70
+01-02 08:39:49.250   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7210
+01-02 08:39:49.297  1095  1497 D EGL_emulation: app_time_stats: avg=754.25ms min=19.24ms max=1489.26ms count=2
+01-02 08:39:49.360  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:49.429  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:49.490   426  2241 W StagefrightRecorder: stop while neither recording nor paused
+01-02 08:39:49.555   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:49.557   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:49.588   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+01-02 08:39:49.673   426  2241 D MediaRecorderService: OMX service is not available
+01-02 08:39:49.695  1095  1095 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:49.720   490  1453 W AppSearchIcing: icing-search-engine.cc:217: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+01-02 08:39:49.720  1095  1579 D OneSearchSuggestProvider: Established or reuse existing binder channel authority=com.google.android.googlequicksearchbox
+01-02 08:39:49.724  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:49.724  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:49.726  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:49.727  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:49.727  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:49.761   678   800 D EGL_emulation: app_time_stats: avg=207.28ms min=69.59ms max=488.92ms count=5
+01-02 08:39:49.765   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:49.790   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6b50
+01-02 08:39:49.798  5063  5063 W A       : Can't get WAA status for Mavatar!
+01-02 08:39:49.798  5063  5063 W A       : java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.apps.tiktok.dataservice.z.b(PG:1)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.apps.tiktok.dataservice.at.a(PG:1)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.apps.tiktok.tracing.ec.a(PG:2)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.aj.a(PG:2)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.ac.apply(PG:1)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.h.e(PG:2)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.j.run(PG:9)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.d.i(PG:1)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.d.l(PG:12)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.d.n(PG:2)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.i.f(PG:1)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.common.util.concurrent.j.run(PG:12)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+01-02 08:39:49.798  5063  5063 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+01-02 08:39:49.798  5063  5063 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+01-02 08:39:49.798  5063  5063 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+01-02 08:39:49.798  5063  5063 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+01-02 08:39:49.856   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:49.894   678   678 D SsMediaDataProvider: Forwarding Smartspace updates []
+01-02 08:39:49.904   490  1343 W InputManager-JNI: Input channel object '17677ad com.android.systemui/com.android.systemui.media.MediaProjectionPermissionActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:39:49.951   362   374 W TransactionTracing: Could not find layer handle 0x722c235a3370
+01-02 08:39:50.081  1413  4228 W MediaProvider: isAppCloneUserPair for user 0: false
+01-02 08:39:50.088  1413  4805 I MediaProvider: Open with lower FS for /storage/emulated/0/Movies/Neonix/.pending-1799483990-Neonix_1798879189198.mp4. Uid: 10178
+01-02 08:39:50.092   426  2241 D MPEG4Writer: PreAllocation enabled
+01-02 08:39:50.098   426  2241 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+01-02 08:39:50.119  1056  5581 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
+01-02 08:39:50.122   426  5935 D CCodec  : allocate(c2.android.avc.encoder)
+01-02 08:39:50.126   426  5935 I CCodec  : setting up 'default' as default (vendor) store
+01-02 08:39:50.128  1056  4758 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
+01-02 08:39:50.135   431   444 V C2Store : in init
+01-02 08:39:50.135   431   444 V C2Store : loading dll
+01-02 08:39:50.173   431   444 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+01-02 08:39:50.173   431   444 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+01-02 08:39:50.174   431   444 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+01-02 08:39:50.174   431   444 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+01-02 08:39:50.179   426  5935 I CCodec  : Created component [c2.android.avc.encoder]
+01-02 08:39:50.180   426  5935 D CCodecConfig: read media type: video/avc
+01-02 08:39:50.181   426  5935 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+01-02 08:39:50.182   426  5935 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+01-02 08:39:50.182   426  5935 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+01-02 08:39:50.183   426  5935 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+01-02 08:39:50.183   426  5935 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+01-02 08:39:50.183   426  5935 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+01-02 08:39:50.183   426  5935 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+01-02 08:39:50.184   426  5935 D ReflectedParamUpdater: ignored struct field coding.gop.values
+01-02 08:39:50.184   426  5935 D ReflectedParamUpdater: ignored struct field coding.qp.values
+01-02 08:39:50.185   426  5935 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+01-02 08:39:50.186   426  5935 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+01-02 08:39:50.186   426  5935 D CCodecConfig: c2 config diff is Dict {
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 input.delay.value = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   string input.media-type.value = "video/raw"
+01-02 08:39:50.186   426  5935 D CCodecConfig:   string output.media-type.value = "video/avc"
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 raw.color.range = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 raw.size.height = 16
+01-02 08:39:50.186   426  5935 D CCodecConfig:   c2::u32 raw.size.width = 16
+01-02 08:39:50.186   426  5935 D CCodecConfig: }
+01-02 08:39:50.188   426  5935 W ColorUtils: expected specified color aspects (0:0:0:0)
+01-02 08:39:50.189   426  5934 I MediaCodec: MediaCodec will operate in async mode
+01-02 08:39:50.203   127   127 E SELinux : avc:  denied  { find } for pid=426 uid=1013 name=package_native scontext=u:r:mediaserver:s0 tcontext=u:object_r:package_native_service:s0 tclass=service_manager permissive=0
+01-02 08:39:50.204   127   127 E SELinux : avc:  denied  { find } for pid=426 uid=1013 name=package_native scontext=u:r:mediaserver:s0 tcontext=u:object_r:package_native_service:s0 tclass=service_manager permissive=0
+01-02 08:39:50.204   426  2241 W ServiceManager: Failed to registerForNotifications in waitForService for package_native: Status(-1, EX_SECURITY): ''
+01-02 08:39:50.204   426  2241 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 1
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-bpp,0)
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-bpp-1080p,1.90)
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-bpp-720p,2.25)
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-bpp-540p,2.65)
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-bpp-480p,3.00)
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-bpp-320x240,0)
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-qpmax,-1)
+01-02 08:39:50.204   426  2241 D CodecProperties: setTuningValue(vq-target-qpmax-1080p,45)
+01-02 08:39:50.205   426  2241 D CodecProperties: setTuningValue(vq-target-qpmax-720p,43)
+01-02 08:39:50.205   426  2241 D CodecProperties: setTuningValue(vq-target-qpmax-540p,42)
+01-02 08:39:50.205   426  2241 D CodecProperties: setTuningValue(vq-target-qpmax-480p,38)
+01-02 08:39:50.205   426  2241 D CodecProperties: setTuningValue(vq-bitrate-phaseout,1.75)
+01-02 08:39:50.205   426  2241 D CodecProperties: setTuningValue(vq-boost-missing-qp,0.20)
+01-02 08:39:50.205   426  2241 D CodecProperties: setFeatureValue(intra-refresh,0)
+01-02 08:39:50.205   426  2241 D CodecProperties: setFeatureValue(qp-bounds,0)
+01-02 08:39:50.205   426  2241 D CodecProperties: setFeatureValue(_vq_eligible.device,1)
+01-02 08:39:50.205   426  2241 D CodecProperties: setFeatureValue(_quality.target,1)
+01-02 08:39:50.205   426  2241 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 0
+01-02 08:39:50.206   426  2241 D MediaCodec: shapeMediaFormat: deltas(1): AMessage(what = 0x00000000) = {
+01-02 08:39:50.206   426  2241 D MediaCodec:     int32_t android._encoding-quality-level = 0
+01-02 08:39:50.206   426  2241 D MediaCodec:   }
+01-02 08:39:50.206   426  5934 D MediaCodec: flushMediametrics
+01-02 08:39:50.206   426  5935 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+01-02 08:39:50.207   426  5935 D CCodecConfig: no c2 equivalents for stride
+01-02 08:39:50.207   426  5935 D CCodecConfig: no c2 equivalents for slice-height
+01-02 08:39:50.207   426  5935 D CCodecConfig: no c2 equivalents for color-format
+01-02 08:39:50.207   426  5935 D CCodecConfig: no c2 equivalents for create-input-buffers-suspended
+01-02 08:39:50.207   426  5935 D CCodecConfig: no c2 equivalents for flags
+01-02 08:39:50.207   426  5935 D CCodecConfig: no c2 equivalents for encoder
+01-02 08:39:50.210   426  5935 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 5000000
+01-02 08:39:50.210   426  5935 D CCodecConfig:   c2::float coded.frame-rate.value = 30
+01-02 08:39:50.210   426  5935 D CCodecConfig:   c2::u32 raw.size.height = 1520
+01-02 08:39:50.210   426  5935 D CCodecConfig:   c2::u32 raw.size.width = 720
+01-02 08:39:50.210   426  5935 W ColorUtils: expected specified color aspects (0:0:0:0)
+01-02 08:39:50.210   426  5935 D CCodec  : encoding statistics level = 0
+01-02 08:39:50.210   426  5935 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+01-02 08:39:50.210   426  5935 D CCodec  :   Rect crop(0, 0, 719, 1519)
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t color-standard = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t color-range = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t color-transfer = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t frame-rate = 30
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t height = 1520
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t intra-refresh-period = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   string mime = "video/raw"
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t video-qp-average = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t width = 720
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t android._dataspace = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t using-sw-read-often = 1
+01-02 08:39:50.210   426  5935 D CCodec  :   int64_t android._C2MemoryUsage = 1
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t color-format = 2130708361
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t android._color-format = 2130708361
+01-02 08:39:50.210   426  5935 D CCodec  : }
+01-02 08:39:50.210   426  5935 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t bitrate = 5000000
+01-02 08:39:50.210   426  5935 D CCodec  :   Rect crop(0, 0, 719, 1519)
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t color-standard = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t color-range = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t color-transfer = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t frame-rate = 30
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t height = 1520
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t intra-refresh-period = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t level = 4096
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t max-bitrate = 5000000
+01-02 08:39:50.210   426  5935 D CCodec  :   string mime = "video/avc"
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t profile = 65536
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t video-qp-average = 0
+01-02 08:39:50.210   426  5935 D CCodec  :   int32_t width = 720
+01-02 08:39:50.210   426  5935 D CCodec  : }
+01-02 08:39:50.210   426  5935 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+01-02 08:39:50.216   426  5935 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+01-02 08:39:50.216   426  5935 D CCodec  :   Rect crop(0, 0, 719, 1519)
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t color-standard = 1
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t color-range = 2
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t color-transfer = 3
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t frame-rate = 30
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t height = 1520
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t intra-refresh-period = 0
+01-02 08:39:50.216   426  5935 D CCodec  :   string mime = "video/raw"
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t video-qp-average = 0
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t width = 720
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t android._dataspace = 260
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t using-sw-read-often = 1
+01-02 08:39:50.216   426  5935 D CCodec  :   int64_t android._C2MemoryUsage = 1
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t color-format = 2130708361
+01-02 08:39:50.216   426  5935 D CCodec  :   int32_t android._color-format = 2130708361
+01-02 08:39:50.216   426  5935 D CCodec  : }
+01-02 08:39:50.217   426  5935 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+01-02 08:39:50.217   426  5935 D CCodec  : ISConfig suspend at -1us
+01-02 08:39:50.218   426  2241 D MediaCodec: keep callback message for reclaim
+01-02 08:39:50.219   426  5935 W Codec2Client: query -- param skipped: index = 1342179345.
+01-02 08:39:50.219   426  5935 W Codec2Client: query -- param skipped: index = 2415921170.
+01-02 08:39:50.219   426  5935 D CCodecBufferChannel: [c2.android.avc.encoder#462] Using basic input block pool with poolID 1 => got 1 - OK (0)
+01-02 08:39:50.219   426  5935 D C2Store : Using DMABUF Heaps
+01-02 08:39:50.222   678  1182 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a42ad8 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/36 (fetch/transfer)
+01-02 08:39:50.223   678  1182 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a42ad8 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 36, 86% unfetched
+01-02 08:39:50.223   678  1182 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a40a78 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/38 (fetch/transfer)
+01-02 08:39:50.223   678  1182 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a40a78 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 38, 84% unfetched
+01-02 08:39:50.224   678  1182 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a43b08 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/18 (fetch/transfer)
+01-02 08:39:50.224   678  1182 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a43b08 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 18, 67% unfetched
+01-02 08:39:50.224   490   721 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a4df38 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/34 (fetch/transfer)
+01-02 08:39:50.224   490   721 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a4df38 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 34, 82% unfetched
+01-02 08:39:50.224   490   787 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a663b8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+01-02 08:39:50.225   490   787 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a663b8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+01-02 08:39:50.225   490   824 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a4f658 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+01-02 08:39:50.225   490   517 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a47bc8 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/26 (fetch/transfer)
+01-02 08:39:50.225   490   517 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a47bc8 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 26, 81% unfetched
+01-02 08:39:50.226   490   824 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a4f658 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+01-02 08:39:50.226   426  5935 I CCodecBufferChannel: [c2.android.avc.encoder#462] Created output block pool with allocatorID 16 => poolID 26 - OK
+01-02 08:39:50.226   490   639 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a4faf8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/18 (fetch/transfer)
+01-02 08:39:50.226   426  5935 D CCodecBufferChannel: [c2.android.avc.encoder#462] Configured output block pool ids 26 => OK
+01-02 08:39:50.226   490   639 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a4faf8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 18, 67% unfetched
+01-02 08:39:50.227   426  5934 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+01-02 08:39:50.227   490   721 D BufferPoolAccessor2.0: bufferpool2 0x7aa042a53bb8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/34 (fetch/transfer)
+01-02 08:39:50.227   490   721 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7aa042a53bb8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 34, 82% unfetched
+01-02 08:39:50.242   426   426 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+01-02 08:39:50.242   426   426 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+01-02 08:39:50.242   426   426 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+01-02 08:39:50.242   426   426 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: 5000000 bps and the estimated moov size 3192 bytes
+01-02 08:39:50.243   426  5931 I MediaCodecSource: MediaCodecSource (video) starting
+01-02 08:39:50.243   426  5934 D CCodec  : ISConfig start at 143311043us resume at -1us
+01-02 08:39:50.243   426  5934 D CCodecConfig: no c2 equivalents for drop-input-frames
+01-02 08:39:50.243   426  5934 D CCodecConfig: no c2 equivalents for skip-frames-before
+01-02 08:39:50.243   426  5934 D CCodecConfig: no recognized params in: Dict {
+01-02 08:39:50.243   426  5934 D CCodecConfig: }
+01-02 08:39:50.243   426  5931 I MediaCodecSource: MediaCodecSource (video) started
+01-02 08:39:50.248   678   800 W Parcel  : Expecting binder but got null!
+01-02 08:39:50.250  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@1ed26f7 in: STOPPED
+01-02 08:39:50.251  5776  5776 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.capture.CaptureRequestActivity@1ed26f7 in: DESTROYED
+01-02 08:39:50.254   490  2061 W InputManager-JNI: Input channel object 'd2ec132 com.lofi.gamespace/com.lofi.gamespace.capture.CaptureRequestActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:39:50.261   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:39:50.262   426   426 I Gralloc4: mapper 4.x is not supported
+01-02 08:39:50.315   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device VINTF manifest.
+01-02 08:39:50.320   127   127 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+01-02 08:39:50.320   426   426 W Gralloc4: allocator 4.x is not supported
+01-02 08:39:50.328   426   426 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:39:50.340   426   426 D GraphicBufferSource: got buffer with new dataSpace #104
+01-02 08:39:50.340   426   426 D C2OMXNode: dataspace changed to 0x104 pixel format: 0x1
+01-02 08:39:50.341   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:39:50.349  1413  1627 D PickerSyncController: syncAllMedia
+01-02 08:39:50.349  1413  1627 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+01-02 08:39:50.349  1413  1627 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+01-02 08:39:50.372   431  5940 D SimpleC2Component: Using output block pool with poolID 26 => got 26 - 0
+01-02 08:39:50.372   431  5940 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+01-02 08:39:50.372   431  5940 D C2SoftAvcEnc: Params width 720 height 1520 level 41 colorFormat 0 bframes 0
+01-02 08:39:50.399  1413  1627 D PickerSyncController:    Latest ID/Gen=1405:8443a871-a21e-4a70-96bb-4e7169fe8ad9:external_primary/36
+01-02 08:39:50.399  1413  1627 D PickerSyncController:    Cached ID/Gen=1405:8443a871-a21e-4a70-96bb-4e7169fe8ad9:external_primary/20
+01-02 08:39:50.399  1413  1627 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=20, latest=Bundle[{last_media_sync_generation=36, media_collection_id=1405:8443a871-a21e-4a70-96bb-4e7169fe8ad9:external_primary}]}
+01-02 08:39:50.400  1413  1627 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+01-02 08:39:50.405  1413  1627 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=20}]. Result count: 1. Cursor count: 1
+01-02 08:39:50.407  1413  1627 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+01-02 08:39:50.408  1413  1627 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=20}]. Result count: 0. Cursor count: 0
+01-02 08:39:50.408   431  5940 E C2SoftAvcEnc: Unable to set air params = 0x1ad
+01-02 08:39:50.408  1413  1627 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+01-02 08:39:50.409  1413  1627 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+01-02 08:39:50.409  1413  1627 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+01-02 08:39:50.409  1413  1627 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+01-02 08:39:50.409  1413  1627 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+01-02 08:39:50.410  1413  1627 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+01-02 08:39:50.410  1413  1627 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+01-02 08:39:50.412  1413  1627 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+01-02 08:39:50.412  1413  1627 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+01-02 08:39:50.412  1413  1627 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+01-02 08:39:50.414   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:39:50.414   431  5940 I Gralloc4: mapper 4.x is not supported
+01-02 08:39:50.435   431  5940 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:39:50.470   426  5935 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+01-02 08:39:50.470   426  5935 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 29  8d 68 0b 40 bf a4 20 20  ....gB.).h.@..
+01-02 08:39:50.470   426  5935 D CCodecConfig:     00000010:  20 20 f0 88 46 a0 00 00  00 01 68 ce 01 a8 35 c8    ..F.....h...5.
+01-02 08:39:50.470   426  5935 D CCodecConfig:   }
+01-02 08:39:50.477   426  5945 I MPEG4Writer: setStartTimestampUs: 95691
+01-02 08:39:50.477   426  5945 I MPEG4Writer: Earliest track starting time: 95691
+01-02 08:39:50.698  1095  1095 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=TEXT_CHANGE
+01-02 08:39:52.589   490  2032 W InputManager-JNI: Input channel object '9324ab0 Toast (client)' was disposed without first being removed with the input manager!
+01-02 08:39:52.610   362   374 W TransactionTracing: Could not find layer handle 0x722c235aa450
+01-02 08:39:52.610   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6910
+01-02 08:39:52.610   362   374 W TransactionTracing: Could not find layer handle 0x722c235a7090
+01-02 08:39:52.611   362   374 W TransactionTracing: Could not find layer handle 0x722c235a6910
+01-02 08:39:52.812  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E']].
+01-02 08:39:52.812  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:39:52.823  5776  5793 D UiObject2: Clicking on (1014, 796).
+01-02 08:39:52.846  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=145892, downTime=145892, deviceId=-1, source=0x1002, displayId=0, eventId=-619677223 }
+01-02 08:39:52.862  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=145925, downTime=145892, deviceId=-1, source=0x1002, displayId=0, eventId=-935447285 }
+01-02 08:39:52.876  5776  5793 W GestureController: Gestures took longer than expected (54ms >> 16ms), device might be in a busy state.
+01-02 08:39:52.877  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E']].
+01-02 08:39:52.877  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:52.882  5776  5824 W Parcel  : Expecting binder but got null!
+01-02 08:39:52.896  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=61, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((948,730,1080,862)), bounds=Rect(948, 730 - 1080, 862), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:52.915  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:53.017  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:53.144  5776  5793 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=61, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((948,730,1080,862)), bounds=Rect(948, 730 - 1080, 862), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:39:53.185   678   800 D EGL_emulation: app_time_stats: avg=846.17ms min=16.00ms max=3154.73ms count=4
+01-02 08:39:53.262  5776  5793 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:53.301  1414  1695 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:39:53.330   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:53.355   678   807 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:39:53.366  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:39:53.593  3613  4108 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+01-02 08:39:54.127   333   333 E android.hardware.power.stats@1.0-service-mock: Failed to getEnergyData
+01-02 08:39:54.160  5776  5793 D UiDevice: Waiting 10000ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/btnRecord\E']].
+01-02 08:39:54.160  5776  5793 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/btnRecord\E'].
+01-02 08:39:54.167  5776  5793 D UiObject2: Clicking on (667, 839).
+01-02 08:39:54.188  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=667.0, y[0]=839.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=147236, downTime=147236, deviceId=-1, source=0x1002, displayId=0, eventId=-392812749 }
+01-02 08:39:54.201  1095  1095 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=667.0, y[0]=839.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=147270, downTime=147236, deviceId=-1, source=0x1002, displayId=0, eventId=-183809063 }
+01-02 08:39:54.234  5776  5793 W GestureController: Gestures took longer than expected (67ms >> 16ms), device might be in a busy state.
+01-02 08:39:54.234  5776  5793 D UiDevice: Executing shell command: ls /sdcard/Movies/Neonix
+01-02 08:39:54.240  5776  5824 D EGL_emulation: app_time_stats: avg=606.24ms min=112.49ms max=1099.98ms count=2
+01-02 08:39:54.269   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(37)
+01-02 08:39:54.288  5776  5793 D UiDevice: Setting orientation to natural.
+01-02 08:39:54.298   358   472 D AudioFlinger: mixer(0x76c64dc299a0) throttle end: throttle time(2)
+01-02 08:39:54.305  5776  5793 D UiDevice: Waiting 2000ms for Condition[displayRotation=0, displayId=0].
+01-02 08:39:54.305  5776  5793 D UiDevice: Pressing home button.
+01-02 08:39:54.331  1095  1497 D EGL_emulation: app_time_stats: avg=1252.33ms min=88.45ms max=4536.93ms count=4
+01-02 08:39:54.389   678   800 D EGL_emulation: app_time_stats: avg=401.06ms min=83.25ms max=980.19ms count=3
+01-02 08:39:54.434  1095  1095 D TaplTarget: Launcher.onNewIntent: Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras) }
+01-02 08:39:54.434  1095  1095 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:54.434  1095  1095 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:39:54.449   490  1453 W AppSearchIcing: icing-search-engine.cc:217: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+01-02 08:39:54.450  1095  1579 D OneSearchSuggestProvider: Established or reuse existing binder channel authority=com.google.android.googlequicksearchbox
+01-02 08:39:54.474  1414  1675 I AiAiEcho: Predicting[0]:
+01-02 08:39:54.474  1414  1675 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-02 08:39:54.475  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+01-02 08:39:54.475  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+01-02 08:39:54.475  1414  1675 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+01-02 08:39:54.480  5776  5793 I TestRunner: finished: screenshotAndRecording(com.lofi.gamespace.SmokeTest)

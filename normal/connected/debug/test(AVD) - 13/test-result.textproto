@@ -1,0 +1,357 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2027-01-02T08:37:22.571749340Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 6
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "SmokeTest"
+    test_package: "com.lofi.gamespace"
+    test_method: "addAndRemoveGame"
+    start_time {
+      seconds: 1798878908
+      nanos: 141000000
+    }
+    end_time {
+      seconds: 1798878932
+      nanos: 609000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/logcat-com.lofi.gamespace.SmokeTest-addAndRemoveGame.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SmokeTest"
+    test_package: "com.lofi.gamespace"
+    test_method: "screenshotAndRecording"
+    start_time {
+      seconds: 1798878933
+      nanos: 454000000
+    }
+    end_time {
+      seconds: 1798878958
+      nanos: 640000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/logcat-com.lofi.gamespace.SmokeTest-screenshotAndRecording.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SmokeTest"
+    test_package: "com.lofi.gamespace"
+    test_method: "themeCrosshairAndInfoBar"
+    start_time {
+      seconds: 1798878958
+      nanos: 648000000
+    }
+    end_time {
+      seconds: 1798878976
+      nanos: 711000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/logcat-com.lofi.gamespace.SmokeTest-themeCrosshairAndInfoBar.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SmokeTest"
+    test_package: "com.lofi.gamespace"
+    test_method: "screensOpen"
+    start_time {
+      seconds: 1798878976
+      nanos: 712000000
+    }
+    end_time {
+      seconds: 1798878987
+      nanos: 398000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/logcat-com.lofi.gamespace.SmokeTest-screensOpen.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SmokeTest"
+    test_package: "com.lofi.gamespace"
+    test_method: "floatingWindows"
+    start_time {
+      seconds: 1798878987
+      nanos: 780000000
+    }
+    end_time {
+      seconds: 1798879027
+      nanos: 311000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/logcat-com.lofi.gamespace.SmokeTest-floatingWindows.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SmokeTest"
+    test_package: "com.lofi.gamespace"
+    test_method: "arabicAndLandscape"
+    start_time {
+      seconds: 1798879027
+      nanos: 389000000
+    }
+    end_time {
+      seconds: 1798879041
+      nanos: 149000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/logcat-com.lofi.gamespace.SmokeTest-arabicAndLandscape.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

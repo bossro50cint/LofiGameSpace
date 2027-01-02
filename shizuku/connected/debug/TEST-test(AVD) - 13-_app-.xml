@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="2" failures="0" errors="0" skipped="0" time="49.957" timestamp="2027-01-02T08:39:30" hostname="localhost">
+  <testsuite name="com.lofi.gamespace.BoostTest" tests="2" failures="0" errors="0" skipped="0" time="47.716" timestamp="2027-01-02T08:39:30" hostname="localhost">
+    <properties>
+      <property name="device" value="test(AVD) - 13" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="appWindows" classname="com.lofi.gamespace.BoostTest" time="16.327" />
+    <testcase name="grantBoostFpsAndReset" classname="com.lofi.gamespace.BoostTest" time="31.389" />
+  </testsuite>
+</testsuites>

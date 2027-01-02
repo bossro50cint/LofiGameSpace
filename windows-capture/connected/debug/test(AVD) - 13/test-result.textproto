@@ -1,0 +1,77 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2027-01-02T08:39:55.624202770Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 1
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "SmokeTest"
+    test_package: "com.lofi.gamespace"
+    test_method: "screenshotAndRecording"
+    start_time {
+      seconds: 1798879176
+      nanos: 185000000
+    }
+    end_time {
+      seconds: 1798879194
+      nanos: 706000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/logcat-com.lofi.gamespace.SmokeTest-screenshotAndRecording.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/LofiGameSpace/LofiGameSpace/app/build/outputs/androidTest-results/connected/debug/test(AVD) - 13/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

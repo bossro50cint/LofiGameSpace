@@ -1,0 +1,579 @@
+01-02 08:37:07.163  6111  6127 I TestRunner: started: arabicAndLandscape(com.lofi.gamespace.SmokeTest)
+01-02 08:37:07.172  6111  6127 D UiDevice: Executing shell command: appops set com.lofi.gamespace SYSTEM_ALERT_WINDOW allow
+01-02 08:37:07.180   305   360 I RanchuHwc: validateDisplay: layer 108 CompositionType 1, fallback to client
+01-02 08:37:07.180   305   360 I RanchuHwc: validateDisplay: layer 107 CompositionType 1, fallback to client
+01-02 08:37:07.275  1743  1743 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+01-02 08:37:07.278   481   504 W system_server: Long monitor contention with owner android.anim (505) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 118ms
+01-02 08:37:07.288  6111  6127 D UiDevice: Executing shell command: appops set com.lofi.gamespace WRITE_SETTINGS allow
+01-02 08:37:07.291  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@776fd1b in: DESTROYED
+01-02 08:37:07.298   305   360 I RanchuHwc: validateDisplay: layer 108 CompositionType 1, fallback to client
+01-02 08:37:07.298   305   360 I RanchuHwc: validateDisplay: layer 107 CompositionType 1, fallback to client
+01-02 08:37:07.316   481   843 W InputManager-JNI: Input channel object '255919d com.lofi.gamespace/com.lofi.gamespace.MainActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:37:07.349   305   360 I RanchuHwc: validateDisplay: layer 108 CompositionType 1, fallback to client
+01-02 08:37:07.350   305   360 I RanchuHwc: validateDisplay: layer 107 CompositionType 1, fallback to client
+01-02 08:37:07.400   305   360 I RanchuHwc: validateDisplay: layer 108 CompositionType 1, fallback to client
+01-02 08:37:07.400   305   360 I RanchuHwc: validateDisplay: layer 107 CompositionType 1, fallback to client
+01-02 08:37:07.483  1743  2372 I A       : Using proto config with mendel
+01-02 08:37:07.483  1743  2372 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+01-02 08:37:07.487  1743  2372 I A       : Using proto config with mendel
+01-02 08:37:07.495  6111  6127 D UiDevice: Executing shell command: cmd notification allow_dnd com.lofi.gamespace
+01-02 08:37:07.496   481   744 W system_server: Long monitor contention with owner binder:481_7 (843) at void com.android.server.wm.WindowManagerService.removeWindow(com.android.server.wm.Session, android.view.IWindow)(WindowManagerService.java:2079) waiters=2 in int com.android.server.wm.WindowManagerService$LocalService.hasInputMethodClientFocus(android.os.IBinder, int, int, int) for 137ms
+01-02 08:37:07.497  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:37:07.500  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:37:07.500  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:37:07.500  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:37:07.501  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:37:07.515   305   360 I RanchuHwc: validateDisplay: layer 108 CompositionType 1, fallback to client
+01-02 08:37:07.515   305   360 I RanchuHwc: validateDisplay: layer 107 CompositionType 1, fallback to client
+01-02 08:37:07.533  1017  1031 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 92316(4469KB) AllocSpace objects, 3(60KB) LOS objects, 49% free, 5639KB/11MB, paused 73us,11us total 507.506ms
+01-02 08:37:07.546   481  1483 D ConnectivityService: requestNetwork for uid/pid:10141/3463 activeRequest: null callbackRequest: 156 [NetworkRequest [ REQUEST id=157, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+01-02 08:37:07.564   305   360 I RanchuHwc: validateDisplay: layer 108 CompositionType 1, fallback to client
+01-02 08:37:07.564   305   360 I RanchuHwc: validateDisplay: layer 107 CompositionType 1, fallback to client
+01-02 08:37:07.565   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0f30
+01-02 08:37:07.565   348   372 W TransactionTracing: Could not find layer handle 0x73def3aad630
+01-02 08:37:07.565   348   372 W TransactionTracing: Could not find layer handle 0x73def3aace50
+01-02 08:37:07.576  1017  1033 W System  : A resource failed to call release.
+01-02 08:37:07.588  1017  1033 W System  : A resource failed to call release.
+01-02 08:37:07.589  1017  1033 W System  : A resource failed to call release.
+01-02 08:37:07.589  1017  1033 W System  : A resource failed to call release.
+01-02 08:37:07.590  1017  1033 W System  : A resource failed to call release.
+01-02 08:37:07.593  1017  1033 W System  : A resource failed to call release.
+01-02 08:37:07.594  1017  1033 W System  : A resource failed to call release.
+01-02 08:37:07.598   348   585 E SurfaceFlinger: Only WindowManager is allowed to use eEarlyWakeup[Start|End] flags
+01-02 08:37:07.614   481   688 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=157, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:37:07.614   481   688 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=157, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:37:07.614   481   695 D ConnectivityService: NetReassign [157 : null → 100] [c 1] [a 0] [i 13]
+01-02 08:37:07.614   481   688 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=157, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:37:07.614   481   688 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=157, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+01-02 08:37:07.618  6111  6127 D UiDevice: Executing shell command: pm grant com.lofi.gamespace android.permission.POST_NOTIFICATIONS
+01-02 08:37:07.619  6111  6127 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+01-02 08:37:07.659  6111  6127 D UiDevice: Executing shell command: mkdir -p /data/local/tmp/shots
+01-02 08:37:07.671  3463  3494 W ConnectivityManager.CallbackHandler: callback not found for CALLBACK_AVAILABLE message
+01-02 08:37:07.689  6111  6127 D UiDevice: Turning on screen.
+01-02 08:37:07.689  6111  6127 D UiDevice: Executing shell command: cmd locale set-app-locales com.lofi.gamespace --locales ar
+01-02 08:37:07.840   756   800 D SplashScreenView: Build android.window.SplashScreenView{b99eb23 V.E...... ......ID 0,0-0,0}
+01-02 08:37:07.840   756   800 D SplashScreenView: Icon: view: null drawable: null size: 0
+01-02 08:37:07.840   756   800 D SplashScreenView: Branding: view: android.view.View{63ff820 G.ED..... ......I. 0,0-0,0 #10204dc android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+01-02 08:37:07.844   756   813 W Parcel  : Expecting binder but got null!
+01-02 08:37:08.009  1017  1834 D EGL_emulation: app_time_stats: avg=105.47ms min=21.88ms max=303.71ms count=11
+01-02 08:37:08.060  1017  1017 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+01-02 08:37:08.084  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@4098337 in: PRE_ON_CREATE
+01-02 08:37:08.148  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@4098337 in: CREATED
+01-02 08:37:08.150  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@4098337 in: STARTED
+01-02 08:37:08.273  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@4098337 in: RESUMED
+01-02 08:37:08.287   348   372 W TransactionTracing: Could not find layer handle 0x73def3aae470
+01-02 08:37:08.305  6111  6159 W Parcel  : Expecting binder but got null!
+01-02 08:37:08.371  6111  6127 D UiDevice: Waiting ١٠٠٠٠ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E']].
+01-02 08:37:08.371  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E'].
+01-02 08:37:08.377  6111  6127 W UiDevice: Active window root not found.
+01-02 08:37:08.381   481   504 I system_server: Explicit concurrent copying GC freed 147565(5351KB) AllocSpace objects, 11(236KB) LOS objects, 50% free, 19MB/39MB, paused 43us,96us total 205.959ms
+01-02 08:37:08.396  6111  6127 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=Home, displayId=0, id=1, taskId=8, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,1080,2280)), bounds=Rect(0, 0 - 1080, 2280), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:37:08.456  6111  6127 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E'].
+01-02 08:37:08.501   481   501 W ziparchive: Unable to open '/data/app/~~AIhw7VeKWsmIgUuoZUgaOQ==/com.lofi.gamespace-qmZkJhS7guFaz0t7oUwyrQ==/base.dm': No such file or directory
+01-02 08:37:08.503   481   501 I ActivityTaskManager: Displayed com.lofi.gamespace/.MainActivity: +747ms
+01-02 08:37:08.556   954  1263 D BtGatt.ScanManager: uid 10120 isForeground true scanMode -1
+01-02 08:37:08.556   954  1263 D BtGatt.ScanManager: uid 10120 isForeground true scanMode 1
+01-02 08:37:08.556   954  1263 D BtGatt.ScanManager: uid 10120 isForeground true scanMode -1
+01-02 08:37:08.558  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/deviceName\E'].
+01-02 08:37:08.563  1017  2137 D OneSearchSuggestProvider: Shut down the binder channel
+01-02 08:37:08.580  1017  1042 I s.nexuslauncher: oneway function results for code 2 on binder at 0x73154fba4220 will be dropped but finished with status UNKNOWN_TRANSACTION
+01-02 08:37:08.581   481  2039 W InputManager-JNI: Input channel object '5bf6573 Splash Screen com.lofi.gamespace (client)' was disposed without first being removed with the input manager!
+01-02 08:37:08.582  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:37:08.607  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:37:08.607  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lofi.gamespace fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:37:08.607  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:37:08.612  1743  2872 I PBSessionCacheImpl: Deleted sessionId[7667593947638945] from persistence.
+01-02 08:37:08.625  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:37:08.631   348   372 W TransactionTracing: Could not find layer handle 0x73def3aadd50
+01-02 08:37:08.683  1743  2372 W SearchServiceCore: Abort, client detached.
+01-02 08:37:08.833  1503  1662 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():95 shutdownVoiceInternal()
+01-02 08:37:09.386  6441  8161 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+01-02 08:37:09.390  6440  7604 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 08:37:09.399  6441  8161 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+01-02 08:37:09.407  6441  8161 I GmsDebugLogger: [73] 1801
+01-02 08:37:09.411  6441  8161 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+01-02 08:37:09.412  6441  8161 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+01-02 08:37:09.414  6441  8161 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 08:37:09.416  6441  8161 I GmsDebugLogger: [83] 1 [vision.ocr]
+01-02 08:37:09.421  6441  8160 W Vision  : Request for optional module download of ocr failed. Request again.
+01-02 08:37:09.422  6441  8160 W Vision  : Would have logged:
+01-02 08:37:09.422  6441  8160 W Vision  : # dsae@37884fe7
+01-02 08:37:09.423  6441  8160 I Vision  : Schedule retrying download ocr at 289164 with backoff 40 seconds
+01-02 08:37:09.434  6440  7949 W TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+01-02 08:37:09.434  6440  7949 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at android.nfc.cardemulation.CardEmulation.getInstance(CardEmulation.java:154)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at com.google.android.gms.tapandpay.hce.task.TapAndPayAidRegistrationTaskOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-02 08:37:09.434  6440  7949 W TapAndPay: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 08:37:09.440  6440  8169 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 53 uptime_millis: 53 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 08:37:09.468  6440  8168 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService started execution. cause:5 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 08:37:09.468  6441  6629 I TelephonySpamChimeraSer: Running Telephony Spam Chimera Service [CONTEXT service_id=150 ]
+01-02 08:37:09.469  6441  6629 I TelephonySpamChimeraSer: Cleaning SIP Header local table of old entries [CONTEXT service_id=150 ]
+01-02 08:37:09.475  6441  6629 I SpamListSync: Call spam module disabled. Skipping cleaning cache sip header table. [CONTEXT service_id=150 ]
+01-02 08:37:09.475  6441  6629 I TelephonySpamChimeraSer: Syncing Call Spam List [CONTEXT service_id=150 ]
+01-02 08:37:09.475  6441  6629 I SpamListSync: SpamListSyncChimeraService.syncSpamList called with tag: telephonyspam.SpamListSyncOneOffTask, extras: Bundle[{SpamList Type=0, Action=1.0}] [CONTEXT service_id=150 ]
+01-02 08:37:09.476  6441  6629 I SpamListSync: Call spam module disabled. Skipping spam list syncing. [CONTEXT service_id=150 ]
+01-02 08:37:09.477  6440  8169 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService finished executing. cause:5 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 08:37:09.927  6111  6159 D EGL_emulation: app_time_stats: avg=357.22ms min=38.54ms max=1197.96ms count=4
+01-02 08:37:10.003  6111  6127 D UiDevice: Waiting ١٠٠٠٠ms for SearchCondition[findObject=BySelector [TEXT='\Qألعابي\E']].
+01-02 08:37:10.003  6111  6127 D UiDevice: Retrieving node with selector: BySelector [TEXT='\Qألعابي\E'].
+01-02 08:37:10.508  6111  6127 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/13-arabic.png
+01-02 08:37:10.555  8172  8172 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-02 08:37:10.563   127   127 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:37:10.563  8172  8175 I Gralloc4: mapper 4.x is not supported
+01-02 08:37:10.587  8172  8175 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:37:10.744  6111  6127 D UiDevice: Setting orientation to left.
+01-02 08:37:10.745  1624  2247 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:10.742  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:215): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:10.750  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:216): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:10.750  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:217): avc: denied { getattr } for comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:10.786  1624  2247 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/13-arabic.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/13-arabic.png
+01-02 08:37:10.787  1624  2247 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 24ms, 0 inserts 0 updates 0 deletes
+01-02 08:37:10.788  1624  2247 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:10.796   481   502 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+01-02 08:37:10.762  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:218): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:10.762  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:219): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:10.846  6111  6127 D UiDevice: Waiting ٢٠٠٠ms for Condition[displayRotation=١, displayId=٠].
+01-02 08:37:10.884  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.884   481   504 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+01-02 08:37:10.890   481   588 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO |
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.890   481   588 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:10.900  1017  1017 D b/254119092: DisplayController#onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.260 fontWeightAdjustment=0}
+01-02 08:37:10.905  1503  1503 W GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1557 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.260 fontWeightAdjustment=0}
+01-02 08:37:10.906  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1575 changedMask : 20000480
+01-02 08:37:10.907  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in eco
+01-02 08:37:10.907  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in eco
+01-02 08:37:10.914  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214027 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 5 ms
+01-02 08:37:10.915  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in ebn
+01-02 08:37:10.915  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in ebn
+01-02 08:37:10.915  1503  1688 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214024 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+01-02 08:37:10.918  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in een
+01-02 08:37:10.918  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in een
+01-02 08:37:10.918  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214034 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+01-02 08:37:10.918  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in csi
+01-02 08:37:10.918  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in csi
+01-02 08:37:10.918  1503  1688 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214033 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+01-02 08:37:10.919  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.919  1503  1503 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=false
+01-02 08:37:10.920  1503  1503 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-02 08:37:10.920  1503  1503 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+01-02 08:37:10.926  1503  1503 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+01-02 08:37:10.926  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.927  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.927  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: No service published for: ethernet
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:166)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$136.createService(SystemServiceRegistry.java:1809)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:1908)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1585)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2120)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:900)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1590)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2556)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2530)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:545)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Unknown Source:0)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1192)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0$android-app-LoadedApk$ReceiverDispatcher$Args(LoadedApk.java:1790)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(Unknown Source:2)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:942)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:201)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:288)
+01-02 08:37:10.927   912   951 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-02 08:37:10.927  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.927  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_350_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_land
+01-02 08:37:10.927   756   756 I NoBackGesture: NavbarController: newConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.328 fontWeightAdjustment=0} mTaskbarDelegate initialized=false willApplyConfigToNavbars=false navBarCount=1
+01-02 08:37:10.930   756   756 I NoBackGesture: Config changed: newConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.328 fontWeightAdjustment=0} lastReportedConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.4 s.254 fontWeightAdjustment=0}
+01-02 08:37:10.931   348  1199 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:37:10.932   756   756 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+01-02 08:37:10.932  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@4098337 in: PAUSED
+01-02 08:37:10.936  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@4098337 in: STOPPED
+01-02 08:37:10.937  1017  1017 D b/254119092: DisplayInfoChangeListener#CHANGE_ROTATION
+01-02 08:37:10.937  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:10.937  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@4098337 in: DESTROYED
+01-02 08:37:10.943   481   499 W InputManager-JNI: Input channel object '2ce52ea com.lofi.gamespace/com.lofi.gamespace.MainActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:37:10.944  1017  1017 D b/254119092: TaskbarManager#mComponentCallbacks.onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.3 s.260 fontWeightAdjustment=0}
+01-02 08:37:10.944  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:10.944  1017  1017 D b/254119092: ComponentCallbacks#onConfigurationChanged() configDiffForRecreate={CONFIG_ORIENTATION, CONFIG_SCREEN_SIZE, CONFIG_WINDOW_CONFIGURATION}
+01-02 08:37:10.944  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:10.946  1017  1017 D b/254119092: destroyExistingTaskbar: null
+01-02 08:37:10.946  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:10.946  1017  1017 D b/254119092: recreateTaskbar: isTaskbarEnabled=false [dp != null (i.e. mUserUnlocked)]=true FLAG_HIDE_NAVBAR_WINDOW=false dp.isTaskbarPresent=false
+01-02 08:37:10.946  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:10.949  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.949  1503  1503 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-02 08:37:10.952  1503  1503 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+01-02 08:37:10.957  1503  1503 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
+01-02 08:37:10.957  1503  1503 I InputMethodEntryManager: InputMethodEntryManager$5.onSuccess():845 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false
+01-02 08:37:10.959  6440  6495 I NearbySharing: Screen is already unlocked, skipping invalidate [CONTEXT service_id=194 ]
+01-02 08:37:10.964  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in eco
+01-02 08:37:10.964  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in eco
+01-02 08:37:10.968  1503  1688 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214027 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+01-02 08:37:10.968  1503  1900 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: 2022081613
+01-02 08:37:10.969  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in ebn
+01-02 08:37:10.969  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in ebn
+01-02 08:37:10.969  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in een
+01-02 08:37:10.969  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in een
+01-02 08:37:10.969  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in csi
+01-02 08:37:10.969  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in csi
+01-02 08:37:10.969  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.970  1503  1503 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+01-02 08:37:10.970  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.970  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.970  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.970  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:10.970  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_350_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_land
+01-02 08:37:10.974   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0510
+01-02 08:37:10.974   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaab10
+01-02 08:37:10.974   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaab10
+01-02 08:37:10.978  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@88cf30e in: PRE_ON_CREATE
+01-02 08:37:10.986  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214024 -> 0_resource_name_obfuscated : WaitTime = 17 ms : RunTime = 0 ms
+01-02 08:37:10.987  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214034 -> 0_resource_name_obfuscated : WaitTime = 17 ms : RunTime = 1 ms
+01-02 08:37:10.987  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214033 -> 0_resource_name_obfuscated : WaitTime = 18 ms : RunTime = 0 ms
+01-02 08:37:10.988  1503  1900 I SP      : Syncing emoticon_content_description (2022081613) with slices: [7a635888cb828dfa2fc744b7b9b50f04], metadata: false
+01-02 08:37:10.998   756   756 V MotionLayout: .(MotionLayout.java:48) transitionToStart
+01-02 08:37:11.002  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@88cf30e in: CREATED
+01-02 08:37:11.004  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@88cf30e in: STARTED
+01-02 08:37:11.005  1503  1503 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+01-02 08:37:11.014  1503  1503 W StyleResolver: StyleResolver.resolveValue():233 Invalid variable: color_silk_surface_background
+01-02 08:37:11.016  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lofi.gamespace fieldId=-1 fieldName=null extras=null}, true)
+01-02 08:37:11.016  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:37:11.018  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:37:11.018  1503  1503 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-02 08:37:11.021   756   756 I NoBackGesture: Config changed: newConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.328 fontWeightAdjustment=0} lastReportedConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.328 fontWeightAdjustment=0}
+01-02 08:37:11.022  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in eco.
+01-02 08:37:11.022  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in ebn.
+01-02 08:37:11.022  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in een.
+01-02 08:37:11.022  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@88cf30e in: RESUMED
+01-02 08:37:11.022  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in csi.
+01-02 08:37:11.023  1503  1503 I DictionarySuperpacksManager: DictionarySuperpacksManager$1.onEnabledInputMethodEntriesChanged():61 onEnabledInputMethodEntriesChanged
+01-02 08:37:11.023  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onFailure():533 Failed to load KeyboardGroupManager in eco.
+01-02 08:37:11.023  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onFailure():533 Failed to load KeyboardGroupManager in ebn.
+01-02 08:37:11.023  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onFailure():533 Failed to load KeyboardGroupManager in een.
+01-02 08:37:11.023  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onFailure():533 Failed to load KeyboardGroupManager in csi.
+01-02 08:37:11.026  6111  6159 W Parcel  : Expecting binder but got null!
+01-02 08:37:11.031  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1155 update screenHeightWithoutNaviBar to: 1080
+01-02 08:37:11.031  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1161 update max height when insets changes
+01-02 08:37:11.037  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1155 update screenHeightWithoutNaviBar to: 948
+01-02 08:37:11.037  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1161 update max height when insets changes
+01-02 08:37:11.038   348   753 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:37:11.053   348   372 W TransactionTracing: Could not find layer handle 0x73def3aafdf0
+01-02 08:37:11.053   348   372 W TransactionTracing: Could not find layer handle 0x73def3aae0b0
+01-02 08:37:11.068  1503  1900 I SP      : Registering content_cache.2022112214, url: https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022112214, current: 2022112214
+01-02 08:37:11.072  1503  1900 I SP      : Sync for emoticon_content_description succeeded in 85 ms: no changes
+01-02 08:37:11.072  1503  1900 I SP      : GC for 'emoticon_content_description' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-02 08:37:11.074  1503  1900 I SP      : Syncing content_cache (2022112214) with slices: [e9a5a2de48a4f8b9a658b411bcfb375d, 8722425f4121ffdea802b1066df73991, fa1da98da1212aad6fb9a8efaff48148], metadata: true
+01-02 08:37:11.132   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaddb0
+01-02 08:37:11.273   481   505 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+01-02 08:37:11.308   481   505 I LatencyTracker: ACTION_ROTATE_SCREEN latency=560
+01-02 08:37:11.310  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:37:11.310  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:37:11.310  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lofi.gamespace fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:37:11.310  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:37:11.311  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:37:11.387   348   372 W TransactionTracing: Could not find layer handle 0x73def3aadd50
+01-02 08:37:11.387   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0b70
+01-02 08:37:11.387   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0450
+01-02 08:37:11.387   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0450
+01-02 08:37:11.387   348   372 W TransactionTracing: Could not find layer handle 0x73def3aadd50
+01-02 08:37:11.387   348   372 W TransactionTracing: Could not find layer handle 0x73def3aae590
+01-02 08:37:11.434  1503  1900 I SP      : Sync for content_cache succeeded in 362 ms: no changes
+01-02 08:37:11.434  1503  1900 I SP      : GC for 'content_cache' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-02 08:37:12.659  6111  6159 D EGL_emulation: app_time_stats: avg=376.54ms min=38.57ms max=1277.27ms count=4
+01-02 08:37:13.380   481   504 I system_server: Explicit concurrent copying GC freed 90317(3474KB) AllocSpace objects, 4(96KB) LOS objects, 49% free, 19MB/38MB, paused 64us,35us total 70.348ms
+01-02 08:37:14.214  6111  6127 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/14-arabic-landscape.png
+01-02 08:37:14.265  8186  8186 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-02 08:37:14.281   127   127 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:37:14.282  8186  8189 I Gralloc4: mapper 4.x is not supported
+01-02 08:37:14.303  8186  8189 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:37:14.459  6111  6127 D UiDevice: Setting orientation to natural.
+01-02 08:37:14.460  1624  2247 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:14.458  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:223): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:14.470  6111  6127 D UiDevice: Waiting ٢٠٠٠ms for Condition[displayRotation=٠, displayId=٠].
+01-02 08:37:14.466  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:224): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:14.488   481   502 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+01-02 08:37:14.466  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:225): avc: denied { getattr } for comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:14.537  1624  2247 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/14-arabic-landscape.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/14-arabic-landscape.png
+01-02 08:37:14.482  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:226): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:14.482  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:227): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:14.553  1624  2247 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 67ms, 0 inserts 0 updates 0 deletes
+01-02 08:37:14.554  1624  2247 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:14.575  1503  1503 W GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1557 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.333 fontWeightAdjustment=0}
+01-02 08:37:14.583  1017  1017 D b/254119092: DisplayController#onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.333 fontWeightAdjustment=0}
+01-02 08:37:14.584  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1575 changedMask : 20000480
+01-02 08:37:14.584  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in eco
+01-02 08:37:14.585  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in eco
+01-02 08:37:14.585  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in ebn
+01-02 08:37:14.585  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in ebn
+01-02 08:37:14.585  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in een
+01-02 08:37:14.585  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in een
+01-02 08:37:14.585  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in csi
+01-02 08:37:14.585  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in csi
+01-02 08:37:14.586  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.586  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214027 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 1 ms
+01-02 08:37:14.586  1503  1503 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+01-02 08:37:14.586  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214024 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 0 ms
+01-02 08:37:14.586  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214034 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 0 ms
+01-02 08:37:14.586  1503  1503 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-02 08:37:14.586  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214033 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 0 ms
+01-02 08:37:14.586  1503  1503 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=landscape_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+01-02 08:37:14.592   481   504 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+01-02 08:37:14.596  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@88cf30e in: PAUSED
+01-02 08:37:14.597   481   588 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO |
+01-02 08:37:14.597   481   588 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.597   481   588 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.597   481   588 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.599   481   588 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.599   481   588 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.599   481   588 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.599   481   588 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.599   481   588 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.599   481   588 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.599   481   588 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+01-02 08:37:14.600  1503  1503 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+01-02 08:37:14.603  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.603  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.604  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.609  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@88cf30e in: STOPPED
+01-02 08:37:14.612  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.612  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.612  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_350_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+01-02 08:37:14.617  1017  1017 D b/254119092: DisplayInfoChangeListener#CHANGE_ROTATION
+01-02 08:37:14.617  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:14.618  1017  1017 D b/254119092: TaskbarManager#mComponentCallbacks.onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.333 fontWeightAdjustment=0}
+01-02 08:37:14.618  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:14.618  1017  1017 D b/254119092: ComponentCallbacks#onConfigurationChanged() configDiffForRecreate={CONFIG_ORIENTATION, CONFIG_SCREEN_SIZE, CONFIG_WINDOW_CONFIGURATION}
+01-02 08:37:14.618  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:14.618  1017  1017 D b/254119092: destroyExistingTaskbar: null
+01-02 08:37:14.618  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:14.618  1017  1017 D b/254119092: recreateTaskbar: isTaskbarEnabled=false [dp != null (i.e. mUserUnlocked)]=true FLAG_HIDE_NAVBAR_WINDOW=false dp.isTaskbarPresent=false
+01-02 08:37:14.618  1017  1017 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+01-02 08:37:14.619  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@88cf30e in: DESTROYED
+01-02 08:37:14.626  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.626  1503  1503 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-02 08:37:14.628  1503  1503 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+01-02 08:37:14.628  1503  1503 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
+01-02 08:37:14.635  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.635  1503  1503 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+01-02 08:37:14.639  1503  1503 W StyleResolver: StyleResolver.resolveValue():233 Invalid variable: color_silk_surface_background
+01-02 08:37:14.642  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lofi.gamespace fieldId=-1 fieldName=null extras=null}, true)
+01-02 08:37:14.642  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:37:14.645   481   843 W InputManager-JNI: Input channel object 'f2837bd com.lofi.gamespace/com.lofi.gamespace.MainActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:37:14.651  6440  6495 I NearbySharing: Screen is already unlocked, skipping invalidate [CONTEXT service_id=194 ]
+01-02 08:37:14.655   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaf6d0
+01-02 08:37:14.655   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaa8d0
+01-02 08:37:14.655   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaa8d0
+01-02 08:37:14.655  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@5d6756a in: PRE_ON_CREATE
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: No service published for: ethernet
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:166)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$136.createService(SystemServiceRegistry.java:1809)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:1908)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1585)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2120)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:900)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1590)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2556)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2530)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:545)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Unknown Source:0)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1192)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0$android-app-LoadedApk$ReceiverDispatcher$Args(LoadedApk.java:1790)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(Unknown Source:2)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:942)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:201)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:288)
+01-02 08:37:14.660   912   951 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-02 08:37:14.670  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:37:14.670  1503  1503 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-02 08:37:14.672  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.672  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in eco.
+01-02 08:37:14.672  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in ebn.
+01-02 08:37:14.672  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in een.
+01-02 08:37:14.672  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in csi.
+01-02 08:37:14.672  1503  1503 I InputMethodEntryManager: InputMethodEntryManager$5.onSuccess():845 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in eco
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in eco
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in ebn
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in ebn
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in een
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in een
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in csi
+01-02 08:37:14.673  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():124 Create keyboard group manager listenable future in csi
+01-02 08:37:14.673  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.673  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214027 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 1 ms
+01-02 08:37:14.674  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214024 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 0 ms
+01-02 08:37:14.674  1503  1503 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+01-02 08:37:14.674  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214034 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 0 ms
+01-02 08:37:14.674  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.674  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.674  1503  1696 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214033 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 0 ms
+01-02 08:37:14.674  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.674  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.674  1503  1503 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:393
+01-02 08:37:14.674  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_350_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+01-02 08:37:14.675  1503  1900 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: 2022081613
+01-02 08:37:14.686  1503  1900 I SP      : Syncing emoticon_content_description (2022081613) with slices: [7a635888cb828dfa2fc744b7b9b50f04], metadata: false
+01-02 08:37:14.687  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1155 update screenHeightWithoutNaviBar to: 2148
+01-02 08:37:14.697  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1161 update max height when insets changes
+01-02 08:37:14.703  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@5d6756a in: CREATED
+01-02 08:37:14.704  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1155 update screenHeightWithoutNaviBar to: 2280
+01-02 08:37:14.704  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.lambda$setDecorViewApplyWindowInsetsListener$10():1161 update max height when insets changes
+01-02 08:37:14.705  1503  1503 I DictionarySuperpacksManager: DictionarySuperpacksManager$1.onEnabledInputMethodEntriesChanged():61 onEnabledInputMethodEntriesChanged
+01-02 08:37:14.705  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in eco.
+01-02 08:37:14.705  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in ebn.
+01-02 08:37:14.705  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in een.
+01-02 08:37:14.705  1503  1503 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in csi.
+01-02 08:37:14.706  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@5d6756a in: STARTED
+01-02 08:37:14.708   756   756 I NoBackGesture: NavbarController: newConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.4 s.401 fontWeightAdjustment=0} mTaskbarDelegate initialized=false willApplyConfigToNavbars=false navBarCount=1
+01-02 08:37:14.709   756   756 I NoBackGesture: Config changed: newConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.4 s.401 fontWeightAdjustment=0} lastReportedConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w829dp h345dp 440dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2280, 1080) mAppBounds=Rect(0, 0 - 2280, 1014) mMaxBounds=Rect(0, 0 - 2280, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.328 fontWeightAdjustment=0}
+01-02 08:37:14.710   756   756 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+01-02 08:37:14.713   348   585 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:37:14.715  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@5d6756a in: RESUMED
+01-02 08:37:14.719  6111  6159 W Parcel  : Expecting binder but got null!
+01-02 08:37:14.721  1503  1900 I SP      : Registering content_cache.2022112214, url: https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022112214, current: 2022112214
+01-02 08:37:14.722   756   756 V MotionLayout: .(MotionLayout.java:48) transitionToStart
+01-02 08:37:14.726  1503  1900 I SP      : Sync for emoticon_content_description succeeded in 42 ms: no changes
+01-02 08:37:14.726  1503  1900 I SP      : GC for 'emoticon_content_description' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-02 08:37:14.727  1503  1900 I SP      : Syncing content_cache (2022112214) with slices: [e9a5a2de48a4f8b9a658b411bcfb375d, 8722425f4121ffdea802b1066df73991, fa1da98da1212aad6fb9a8efaff48148], metadata: true
+01-02 08:37:14.748   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaf9d0
+01-02 08:37:14.748   348   372 W TransactionTracing: Could not find layer handle 0x73def3aad390
+01-02 08:37:14.749   756   756 I NoBackGesture: Config changed: newConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.4 s.401 fontWeightAdjustment=0} lastReportedConfig={1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h781dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2214) mMaxBounds=Rect(0, 0 - 1080, 2280) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.4 s.401 fontWeightAdjustment=0}
+01-02 08:37:14.763   348   753 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:37:14.811  1503  1900 I SP      : Sync for content_cache succeeded in 85 ms: no changes
+01-02 08:37:14.811  1503  1900 I SP      : GC for 'content_cache' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-02 08:37:14.846   348   372 W TransactionTracing: Could not find layer handle 0x73def3aae650
+01-02 08:37:14.883   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaa6f0
+01-02 08:37:14.957   481   505 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+01-02 08:37:14.972  6440  6458 I .gms.persistent: Background young concurrent copying GC freed 174649(10067KB) AllocSpace objects, 28(1104KB) LOS objects, 37% free, 18MB/29MB, paused 52us,14us total 330.259ms
+01-02 08:37:14.980  6440  6460 W System  : A resource failed to call close.
+01-02 08:37:15.026   481   505 I LatencyTracker: ACTION_ROTATE_SCREEN latency=554
+01-02 08:37:15.027  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-02 08:37:15.030  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-02 08:37:15.031  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lofi.gamespace fieldId=-1 fieldName=null extras=null}, false)
+01-02 08:37:15.031  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-02 08:37:15.031  1503  1503 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-02 08:37:15.051   348   372 W TransactionTracing: Could not find layer handle 0x73def3aace50
+01-02 08:37:15.102   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab1590
+01-02 08:37:15.102   348   372 W TransactionTracing: Could not find layer handle 0x73def3aac1f0
+01-02 08:37:15.102   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0330
+01-02 08:37:15.102   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab13b0
+01-02 08:37:16.184  6111  6127 D UiDevice: Waiting ١٠٠٠٠ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E']].
+01-02 08:37:16.184  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:37:16.192  6111  6159 W Parcel  : Expecting binder but got null!
+01-02 08:37:16.247  6111  6127 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:37:16.347  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarHandle\E'].
+01-02 08:37:16.362  6111  6159 D EGL_emulation: app_time_stats: avg=378.27ms min=51.42ms max=1254.74ms count=4
+01-02 08:37:16.404  1623  2054 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:37:16.598   756   813 D EGL_emulation: app_time_stats: avg=881.00ms min=66.21ms max=1695.79ms count=2
+01-02 08:37:16.600  1623  2054 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:37:16.609   756   822 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:37:16.612   756   822 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:37:16.754   756   822 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:37:16.758   756   822 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:37:17.089   481   504 I system_server: Explicit concurrent copying GC freed 56702(2231KB) AllocSpace objects, 4(96KB) LOS objects, 49% free, 18MB/37MB, paused 51us,37us total 62.407ms
+01-02 08:37:17.344  6111  6127 D UiObject2: Clicking on (١٠١٤, ٧٩٦).
+01-02 08:37:17.360  1017  1017 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=297085, downTime=297085, deviceId=-1, source=0x1002, displayId=0, eventId=-241182030 }
+01-02 08:37:17.368   348   370 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:37:17.368   756   756 I LatencyTracker: ACTION_SHOW_BACK_ARROW latency=6
+01-02 08:37:17.372  1017  1017 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=1014.0, y[0]=796.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=297112, downTime=297085, deviceId=-1, source=0x1002, displayId=0, eventId=-260232562 }
+01-02 08:37:17.373   348   370 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+01-02 08:37:17.391  6111  6159 W Parcel  : Expecting binder but got null!
+01-02 08:37:17.404   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaf070
+01-02 08:37:17.419  6111  6127 W GestureController: Gestures took longer than expected (٧٥ms >> ١٦ms), device might be in a busy state.
+01-02 08:37:17.421  6111  6127 D UiDevice: Waiting ١٠٠٠٠ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E']].
+01-02 08:37:17.421  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:37:17.425   330   461 D AudioFlinger: mixer(0x743ca4f7f9a0) throttle end: throttle time(33)
+01-02 08:37:17.495   348   372 W TransactionTracing: Could not find layer handle 0x73def3aac1f0
+01-02 08:37:17.511  6111  6127 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=66, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((948,730,1080,862)), bounds=Rect(948, 730 - 1080, 862), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:37:17.545  6111  6127 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:37:17.645  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/sidebarPanel\E'].
+01-02 08:37:17.682  1623  2054 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-02 08:37:17.702   756   813 D EGL_emulation: app_time_stats: avg=216.30ms min=4.31ms max=753.91ms count=5
+01-02 08:37:17.703   756   822 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:37:17.705   756   822 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+01-02 08:37:18.785  6111  6127 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/15-arabic-sidebar.png
+01-02 08:37:18.833  8205  8205 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-02 08:37:18.841   127   127 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:37:18.841  8205  8208 I Gralloc4: mapper 4.x is not supported
+01-02 08:37:18.869  8205  8208 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:37:19.029  6111  6159 D EGL_emulation: app_time_stats: avg=781.58ms min=63.19ms max=1499.97ms count=2
+01-02 08:37:19.033  1624  2247 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:19.034  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:231): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:19.065  6111  6127 D UiDevice: Waiting ١٠٠٠٠ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/btnCalculator\E']].
+01-02 08:37:19.065  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/btnCalculator\E'].
+01-02 08:37:19.046  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:232): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:19.046  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:233): avc: denied { getattr } for comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:19.050  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:234): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:19.078  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:235): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:19.159  1624  2247 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/15-arabic-sidebar.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/15-arabic-sidebar.png
+01-02 08:37:19.161  1624  2247 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 81ms, 0 inserts 0 updates 0 deletes
+01-02 08:37:19.161  1624  2247 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:19.335  6111  6127 D UiObject2: Clicking on (٩٢٤, ٦٧٦).
+01-02 08:37:19.368  1017  1017 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=924.0, y[0]=676.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=299076, downTime=299076, deviceId=-1, source=0x1002, displayId=0, eventId=-163390943 }
+01-02 08:37:19.375  6111  6111 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+01-02 08:37:19.379  1017  1017 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=924.0, y[0]=676.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=299119, downTime=299076, deviceId=-1, source=0x1002, displayId=0, eventId=-632692554 }
+01-02 08:37:19.392  6111  6127 W GestureController: Gestures took longer than expected (٥٧ms >> ١٦ms), device might be in a busy state.
+01-02 08:37:19.392  6111  6127 D UiDevice: Waiting ١٠٠٠٠ms for SearchCondition[findObject=BySelector [RES='\Qcom.lofi.gamespace:id/calcDisplay\E']].
+01-02 08:37:19.392  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/calcDisplay\E'].
+01-02 08:37:19.437  6111  6159 W Parcel  : Expecting binder but got null!
+01-02 08:37:19.495  6111  6111 E RippleDrawable: The RippleDrawable.STYLE_PATTERNED animation is not supported for a non-hardware accelerated Canvas. Skipping animation.
+01-02 08:37:19.611  6111  6127 W UiDevice: Skipping null root node for window: AccessibilityWindowInfo[title=null, displayId=0, id=67, taskId=-1, type=TYPE_SYSTEM, layer=1, region=SkRegion((255,176,1080,2057)), bounds=Rect(255, 176 - 1080, 2057), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]
+01-02 08:37:19.612   481   843 W InputManager-JNI: Input channel object '6106e39 com.lofi.gamespace (client)' was disposed without first being removed with the input manager!
+01-02 08:37:19.644  6111  6127 D UiDevice: Node not found with selector: BySelector [RES='\Qcom.lofi.gamespace:id/calcDisplay\E'].
+01-02 08:37:19.645   348   372 W TransactionTracing: Could not find layer handle 0x73def3aaba70
+01-02 08:37:19.645   348   372 W TransactionTracing: Could not find layer handle 0x73def3aafc10
+01-02 08:37:19.647   348   372 W TransactionTracing: Could not find layer handle 0x73def3aad090
+01-02 08:37:19.661   348   372 W TransactionTracing: Could not find layer handle 0x73def3aafc10
+01-02 08:37:19.745  6111  6127 D UiDevice: Retrieving node with selector: BySelector [RES='\Qcom.lofi.gamespace:id/calcDisplay\E'].
+01-02 08:37:20.573  6111  6127 D UiDevice: Executing shell command: screencap -p /data/local/tmp/shots/16-arabic-calculator.png
+01-02 08:37:20.624  8216  8216 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-02 08:37:20.631   127   127 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-02 08:37:20.632  8216  8219 I Gralloc4: mapper 4.x is not supported
+01-02 08:37:20.657  8216  8219 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0
+01-02 08:37:20.811  1624  2247 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:20.821  6111  6127 D UiDevice: Executing shell command: cmd locale set-app-locales com.lofi.gamespace --locales en
+01-02 08:37:20.810  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:239): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:20.818  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:240): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:20.836  1624  2247 W ModernMediaScanner: Failed to visit /data/local/tmp/shots/16-arabic-calculator.png: java.nio.file.AccessDeniedException: /data/local/tmp/shots/16-arabic-calculator.png
+01-02 08:37:20.837  1624  2247 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 17ms, 0 inserts 0 updates 0 deletes
+01-02 08:37:20.837  1624  2247 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+01-02 08:37:20.818  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:241): avc: denied { getattr } for comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:20.818  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:242): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:20.862  6111  6127 D UiDevice: Setting orientation to natural.
+01-02 08:37:20.818  1624  1624 W com.google.android.providers.media.module: type=1400 audit(0.0:243): avc: denied { search } for comm=4173796E635461736B202331 name="tmp" dev="dm-34" ino=65538 scontext=u:r:mediaprovider_app:s0:c172,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.google.android.providers.media.module
+01-02 08:37:20.868  6111  6127 D UiDevice: Waiting 2000ms for Condition[displayRotation=0, displayId=0].
+01-02 08:37:20.872  6111  6127 D UiDevice: Pressing home button.
+01-02 08:37:20.875  6111  6159 W Parcel  : Expecting binder but got null!
+01-02 08:37:20.881   481  2266 W InputManager-JNI: Input channel object 'f279091 com.lofi.gamespace (client)' was disposed without first being removed with the input manager!
+01-02 08:37:20.907  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@5d6756a in: PAUSED
+01-02 08:37:20.909  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@5d6756a in: STOPPED
+01-02 08:37:20.912  6111  6111 D LifecycleMonitor: Lifecycle status change: com.lofi.gamespace.MainActivity@5d6756a in: DESTROYED
+01-02 08:37:20.923   481   499 W InputManager-JNI: Input channel object '8892079 com.lofi.gamespace/com.lofi.gamespace.MainActivity (client)' was disposed without first being removed with the input manager!
+01-02 08:37:20.925   348   372 W TransactionTracing: Could not find layer handle 0x73def3aadf90
+01-02 08:37:20.926   348   372 W TransactionTracing: Could not find layer handle 0x73def3aace50
+01-02 08:37:20.926   348   372 W TransactionTracing: Could not find layer handle 0x73def3aae590
+01-02 08:37:20.929   756   813 D EGL_emulation: app_time_stats: avg=1613.58ms min=33.47ms max=3193.70ms count=2
+01-02 08:37:20.934   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0030
+01-02 08:37:20.935   348   372 W TransactionTracing: Could not find layer handle 0x73def3ab0bd0
+01-02 08:37:20.936  6111  6127 I TestRunner: finished: arabicAndLandscape(com.lofi.gamespace.SmokeTest)

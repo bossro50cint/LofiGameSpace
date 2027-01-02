@@ -1,0 +1,8 @@
+Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+update over build 9: ok
+Performing Streamed Install
+Success
+clean install: ok

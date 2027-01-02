@@ -1,0 +1,5 @@
+--------- beginning of main
+01-02 08:39:16.611  5180  5180 I LofiTestGame: size 756x1396
+01-02 08:39:16.738  5217  5217 I LofiTestGame: full=1080 boosted=756
+01-02 08:39:17.278  5227  5227 I LofiTestGame: size 756x1396
+01-02 08:39:24.781  5309  5309 I LofiTestGame: fps=36
